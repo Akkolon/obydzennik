@@ -1,6 +1,6 @@
 using DG.Tweening;
 using UnityEngine;
-    1
+
 namespace Obydzennik
 {
     public sealed class Basket : MonoBehaviour
