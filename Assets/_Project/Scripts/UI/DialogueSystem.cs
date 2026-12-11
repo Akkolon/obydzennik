@@ -15,10 +15,11 @@ namespace Obydzennik
         private sealed class SpeakerView
         {
             public Speaker speaker;
-            public string displayName;
+            public string nameKey;
             public Sprite neutral;
             public Sprite happy;
             public Sprite worried;
+            [Min(0f)] public float voiceFrequency = Voice.MascotFrequency;
 
             public Sprite For(Emotion emotion) => emotion switch
             {
@@ -29,12 +30,12 @@ namespace Obydzennik
         }
 
         [SerializeField] private CanvasGroup group;
-        [SerializeField] private TMP_Text nameLabel;
+        [SerializeField] private LocalizedText nameLabel;
         [SerializeField] private TMP_Text textLabel;
         [SerializeField] private Image portrait;
+        [SerializeField] private GameObject continueMarker;
         [SerializeField] private List<SpeakerView> speakers = new();
         [SerializeField, Min(1f)] private float charactersPerSecond = 40f;
-        [SerializeField, Min(1)] private int typingSoundEvery = 3;
         [SerializeField, Min(0f)] private float fadeDuration = 0.25f;
 
         private Coroutine routine;
@@ -47,17 +48,19 @@ namespace Obydzennik
 
         private void Awake() => SetVisible(false, true);
 
-        public void Play(DialogueData data, Action completed)
+        public void Play(DialogueData data, Action completed) => Play(data != null ? data.lines : null, completed);
+
+        public void Play(IReadOnlyList<DialogueLine> lines, Action completed)
         {
             Skip();
             onComplete = completed;
-            if (data == null || data.lines.Count == 0)
+            if (lines == null || lines.Count == 0)
             {
                 Finish();
                 return;
             }
 
-            routine = StartCoroutine(Run(data));
+            routine = StartCoroutine(Run(lines));
         }
 
         public void Skip()
@@ -74,14 +77,20 @@ namespace Obydzennik
             else advance = true;
         }
 
-        private IEnumerator Run(DialogueData data)
+        private IEnumerator Run(IReadOnlyList<DialogueLine> lines)
         {
             SetVisible(true, false);
             yield return group.DOFade(1f, fadeDuration).SetLink(gameObject).WaitForCompletion();
-            foreach (var line in data.lines)
+            foreach (var line in lines)
             {
-                ShowSpeaker(line);
-                yield return TypeLine(line.text);
+                var view = speakers.Find(s => s.speaker == line.speaker);
+                ShowSpeaker(view, line.emotion);
+                if (continueMarker != null) continueMarker.SetActive(false);
+                typing = true;
+                skipTyping = false;
+                yield return Typewriter.Run(textLabel, line.Text, charactersPerSecond, view?.voiceFrequency ?? Voice.NarratorFrequency, () => skipTyping);
+                typing = false;
+                if (continueMarker != null) continueMarker.SetActive(true);
                 advance = false;
                 yield return new WaitUntil(() => advance);
                 AudioManager.PlaySfx(Sfx.Tap);
@@ -92,40 +101,16 @@ namespace Obydzennik
             Finish();
         }
 
-        private IEnumerator TypeLine(string text)
+        private void ShowSpeaker(SpeakerView view, Emotion emotion)
         {
-            textLabel.text = text;
-            textLabel.maxVisibleCharacters = 0;
-            textLabel.ForceMeshUpdate();
-            var total = textLabel.textInfo.characterCount;
-            var shown = 0f;
-            var lastSoundAt = 0;
-            typing = true;
-            skipTyping = false;
-            while (shown < total && !skipTyping)
+            if (nameLabel != null)
             {
-                shown += charactersPerSecond * Time.deltaTime;
-                var visible = Mathf.Min(total, Mathf.FloorToInt(shown));
-                textLabel.maxVisibleCharacters = visible;
-                if (visible - lastSoundAt >= typingSoundEvery)
-                {
-                    lastSoundAt = visible;
-                    AudioManager.PlaySfx(Sfx.Typing);
-                }
-
-                yield return null;
+                if (view != null && !string.IsNullOrWhiteSpace(view.nameKey)) nameLabel.SetKey(view.nameKey);
+                else nameLabel.SetRaw(string.Empty);
             }
 
-            textLabel.maxVisibleCharacters = total;
-            typing = false;
-        }
-
-        private void ShowSpeaker(DialogueLine line)
-        {
-            var view = speakers.Find(s => s.speaker == line.speaker);
-            if (nameLabel != null) nameLabel.text = view?.displayName ?? string.Empty;
             if (portrait == null) return;
-            var sprite = view?.For(line.emotion);
+            var sprite = view?.For(emotion);
             portrait.sprite = sprite;
             portrait.enabled = sprite != null;
         }

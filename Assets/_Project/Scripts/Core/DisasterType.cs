@@ -9,12 +9,14 @@ namespace Obydzennik
 
     public static class DisasterNames
     {
-        public static string Get(DisasterType type) => type switch
+        public static string Key(DisasterType type) => type switch
         {
-            DisasterType.Sickness => "Хворь",
-            DisasterType.CattlePlague => "Мор скота",
-            DisasterType.Drought => "Засуха",
+            DisasterType.Sickness => "disaster.sickness",
+            DisasterType.CattlePlague => "disaster.cattle",
+            DisasterType.Drought => "disaster.drought",
             _ => type.ToString()
         };
+
+        public static string Get(DisasterType type) => Loc.Get(Key(type));
     }
 }

@@ -5,21 +5,9 @@ namespace Obydzennik
 {
     public static class Juice
     {
-        private const string HapticsKey = "haptics_enabled";
-
-        public static bool HapticsEnabled
-        {
-            get => PlayerPrefs.GetInt(HapticsKey, 1) == 1;
-            set
-            {
-                PlayerPrefs.SetInt(HapticsKey, value ? 1 : 0);
-                PlayerPrefs.Save();
-            }
-        }
-
         public static void Vibrate()
         {
-            if (!HapticsEnabled) return;
+            if (!GameSettings.Haptics) return;
 #if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
             Handheld.Vibrate();
 #endif

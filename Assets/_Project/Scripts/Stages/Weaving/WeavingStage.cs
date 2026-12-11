@@ -7,6 +7,8 @@ namespace Obydzennik
 {
     public sealed class WeavingStage : StageBase
     {
+        public override ScoreCategory Category => ScoreCategory.Rhythm;
+
         [SerializeField] private RhythmEngine engine;
         [SerializeField] private Transform shuttle;
         [SerializeField] private SpriteRenderer shuttleThread;
@@ -22,7 +24,7 @@ namespace Obydzennik
         [SerializeField] private JudgementPopup popup;
         [SerializeField, Min(0.05f)] private float throwDuration = 0.22f;
         [SerializeField] private Transform rollTarget;
-        [SerializeField] private string hintLine = "Тапай в такт — челнок полетит!";
+        [SerializeField] private string hintKey = "weaving.hint";
 
         private readonly List<Color> rows = new();
         private readonly List<SpriteRenderer> rowViews = new();
@@ -72,8 +74,8 @@ namespace Obydzennik
             engine.NoteJudged += OnJudged;
             engine.Finished += OnFinished;
             AudioManager.StopMusic(0.3f);
-            Context.Mascot.Say(hintLine);
-            engine.Play(Level.weavingBeatMap);
+            Context.Mascot.Say(hintKey);
+            engine.Play(Level.weavingBeatMap, Context.Tuning.RhythmRate);
         }
 
         protected override void OnEnd()

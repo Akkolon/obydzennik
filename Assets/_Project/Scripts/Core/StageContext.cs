@@ -13,6 +13,8 @@ namespace Obydzennik
         public Transform HutRoot { get; set; }
         public SpriteRenderer Background { get; set; }
         public bool IsFirstLevel { get; set; }
+        public int LevelIndex { get; set; }
+        public LevelTuning Tuning { get; set; }
         public Color[] WovenRows { get; set; } = Array.Empty<Color>();
     }
 }

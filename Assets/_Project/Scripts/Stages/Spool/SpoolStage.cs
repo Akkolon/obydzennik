@@ -24,9 +24,13 @@ namespace Obydzennik
         [SerializeField] private Color warnColor = new(1f, 0.65f, 0.3f);
         [SerializeField] private AudioSource whirLoop;
         [SerializeField] private GameObject tiltHint;
+        [SerializeField] private GameObject swipeHint;
+        [SerializeField] private GameObject warnMarker;
         [SerializeField, Min(0f)] private float tiltHintDuration = 2.5f;
         [SerializeField] private Transform exitPoint;
-        [SerializeField] private string hintLine = "Держи цевку ровно — наклоняй телефон!";
+        [SerializeField] private string tiltKey = "spool.hint.tilt";
+        [SerializeField] private string swipeKey = "spool.hint.swipe";
+        [SerializeField] private string keysKey = "spool.hint.keys";
 
         private float progress;
         private float noiseSeed;
@@ -50,9 +54,18 @@ namespace Obydzennik
             tilt.enabled = true;
             tilt.Calibrate();
             UpdateWinding();
+            AudioManager.Route(whirLoop, AudioChannel.Sfx);
             if (whirLoop != null) whirLoop.Play();
-            Context.Mascot.Say(hintLine, 3f);
-            if (tiltHint != null) StartCoroutine(ShowTiltHint());
+            if (warnMarker != null) warnMarker.SetActive(false);
+            var swipe = tilt.ActiveSource == TiltInput.Source.Swipe;
+            Context.Mascot.Say(tilt.ActiveSource switch
+            {
+                TiltInput.Source.Sensor => tiltKey,
+                TiltInput.Source.Swipe => swipeKey,
+                _ => keysKey
+            }, 3f);
+            var hint = swipe ? swipeHint : tiltHint;
+            if (hint != null) StartCoroutine(ShowHint(hint));
             running = true;
         }
 
@@ -63,6 +76,8 @@ namespace Obydzennik
             tilt.enabled = false;
             if (whirLoop != null) whirLoop.Stop();
             if (tiltHint != null) tiltHint.SetActive(false);
+            if (swipeHint != null) swipeHint.SetActive(false);
+            if (warnMarker != null) warnMarker.SetActive(false);
         }
 
         private void Update()
@@ -71,7 +86,7 @@ namespace Obydzennik
 
             var calm = Mathf.Clamp01((Time.time - recoverStart) / recoverTime);
             var noise = Mathf.PerlinNoise(noiseSeed, Time.time * noiseSpeed) * 2f - 1f;
-            var drift = noise * (driftBase + driftGrowth * progress) * Level.spoolDriftStrength * calm;
+            var drift = noise * (driftBase + driftGrowth * progress) * Context.Tuning.SpoolDrift * calm;
             CurrentAngle = drift + tilt.Angle;
 
             var wobble = Mathf.Sin(Time.time * wobbleSpeed) * wobbleAmplitude;
@@ -86,7 +101,8 @@ namespace Obydzennik
 
             var safe = abs < safeAngle;
             spoolRenderer.color = safe ? normalColor : warnColor;
-            if (whirLoop != null) whirLoop.volume = safe ? 1f : 0.25f;
+            if (whirLoop != null) whirLoop.volume = (safe ? 1f : 0.25f) * AudioManager.Scale(AudioChannel.Sfx);
+            if (warnMarker != null) warnMarker.SetActive(!safe);
             if (!safe) return;
 
             progress = Mathf.Min(1f, progress + Time.deltaTime / Level.spoolDuration);
@@ -118,11 +134,11 @@ namespace Obydzennik
             RegisterHit();
         }
 
-        private IEnumerator ShowTiltHint()
+        private IEnumerator ShowHint(GameObject hint)
         {
-            tiltHint.SetActive(true);
+            hint.SetActive(true);
             yield return new WaitForSeconds(tiltHintDuration);
-            tiltHint.SetActive(false);
+            hint.SetActive(false);
         }
 
         private IEnumerator Finish()
@@ -131,6 +147,7 @@ namespace Obydzennik
             tilt.enabled = false;
             if (whirLoop != null) whirLoop.Stop();
             spoolRenderer.color = normalColor;
+            if (warnMarker != null) warnMarker.SetActive(false);
             RegisterHit();
             AudioManager.PlaySfx(Sfx.StageComplete);
             yield return spool.DOLocalRotate(Vector3.zero, 0.3f).SetLink(gameObject).WaitForCompletion();

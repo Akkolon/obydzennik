@@ -7,6 +7,8 @@ namespace Obydzennik
     public sealed class StageController : MonoBehaviour
     {
         [SerializeField] private LevelData fallbackLevel;
+        [SerializeField, Min(0)] private int previewLevelIndex;
+        [SerializeField] private DifficultySettings fallbackDifficulty = new();
         [SerializeField] private List<StageBase> stages = new();
         [SerializeField] private Basket goodBasket;
         [SerializeField] private Basket badBasket;
@@ -14,6 +16,8 @@ namespace Obydzennik
         [SerializeField] private Camera worldCamera;
         [SerializeField] private Transform hutRoot;
         [SerializeField] private SpriteRenderer background;
+        [SerializeField] private TowelProgress towel;
+        [SerializeField] private PauseMenu pauseMenu;
         [SerializeField] private ResultsScreen results;
         [SerializeField, Min(0)] private int startStageIndex;
         [SerializeField] private bool tutorialWithoutGameManager = true;
@@ -22,8 +26,11 @@ namespace Obydzennik
         private StageContext context;
         private LevelData level;
         private int current = -1;
+        private float elapsed;
+        private bool finished;
 
         public MissStats Stats => stats;
+        public float Elapsed => elapsed;
         public StageBase CurrentStage => current >= 0 && current < stages.Count ? stages[current] : null;
 
         private void Start()
@@ -36,6 +43,7 @@ namespace Obydzennik
                 return;
             }
 
+            var index = manager != null ? manager.CurrentLevelIndex : previewLevelIndex;
             context = new StageContext
             {
                 GoodBasket = goodBasket,
@@ -45,29 +53,43 @@ namespace Obydzennik
                 Camera = worldCamera != null ? worldCamera : Camera.main,
                 HutRoot = hutRoot,
                 Background = background,
-                IsFirstLevel = manager != null ? manager.CurrentLevelIndex == 0 : tutorialWithoutGameManager
+                LevelIndex = index,
+                Tuning = manager != null ? manager.CurrentTuning : fallbackDifficulty.TuningFor(index, level),
+                IsFirstLevel = manager != null ? index == 0 : tutorialWithoutGameManager
             };
+
+            Debug.Log($"[Level] #{index + 1}, сложность {context.Tuning.Difficulty:0.00}, кудель {context.Tuning.GoodTowCount}+{context.Tuning.BadTowCount}, " +
+                      $"колтунов {context.Tuning.KnotCount}, темп x{context.Tuning.RhythmRate:0.00}, крен x{context.Tuning.SpoolDrift:0.00}");
 
             if (background != null && level.hutBackground != null) background.sprite = level.hutBackground;
             foreach (var stage in stages) stage.gameObject.SetActive(false);
 
-            current = Mathf.Min(startStageIndex, stages.Count) - 1;
-            if (startStageIndex > 0)
+            if (towel != null) towel.ResetProgress();
+            var startAt = Mathf.Min(startStageIndex, stages.Count);
+            for (var i = 0; i < startAt; i++)
+            {
+                if (towel != null && stages[i].RevealsTowelPiece) towel.Reveal(true);
+            }
+
+            current = startAt - 1;
+            if (startAt > 0)
             {
                 goodBasket.ShowInstant();
                 badBasket.ShowInstant();
             }
 
+            if (pauseMenu != null) pauseMenu.Allowed = true;
             Next();
         }
 
         private void Update()
         {
-            if (!Debug.isDebugBuild) return;
-            var keyboard = Keyboard.current;
-            if (keyboard == null || !keyboard.nKey.wasPressedThisFrame) return;
             var stage = CurrentStage;
-            if (stage != null) stage.DebugSkip();
+            if (!finished && stage != null && stage.IsRunning && stage.CountsTime) elapsed += Time.deltaTime;
+
+            if (!Debug.isDebugBuild || stage == null) return;
+            var keyboard = Keyboard.current;
+            if (keyboard != null && keyboard.nKey.wasPressedThisFrame) stage.DebugSkip();
         }
 
         private void Next()
@@ -88,16 +110,20 @@ namespace Obydzennik
         {
             stage.Completed -= OnStageCompleted;
             Debug.Log($"[Stage] {stage.StageId} завершён: попаданий {result.Hits}, промахов {result.Misses}");
+            if (towel != null && stage.RevealsTowelPiece) towel.Reveal(false);
             Next();
         }
 
         private void Finish()
         {
-            var stars = stats.Stars();
-            var coins = stars * level.coinsPerStar;
+            finished = true;
+            if (pauseMenu != null) pauseMenu.Allowed = false;
+            var result = new LevelResult(stats.AccuracyFor(ScoreCategory.Tow), stats.AccuracyFor(ScoreCategory.Rhythm), elapsed);
             var manager = GameManager.Instance;
-            if (manager != null) manager.ReportLevelCompleted(stars, coins);
-            if (results != null) results.Show(stars, coins, manager != null && manager.HasNextLevel, level.villageColor);
+            var reward = manager != null
+                ? manager.CompleteLevel(result)
+                : Rewards.Calculate(context.LevelIndex, result, new RewardRules());
+            if (results != null) results.Show(result, reward);
         }
     }
 }

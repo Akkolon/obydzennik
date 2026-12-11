@@ -6,6 +6,7 @@ namespace Obydzennik
     public sealed class GameManager : MonoBehaviour
     {
         [SerializeField] private LevelCatalog catalog;
+        [SerializeField] private RewardRules rewards = new();
         [SerializeField] private string menuScene = "MainMenu";
         [SerializeField] private string levelScene = "Level";
         [SerializeField] private int targetFrameRate = 60;
@@ -13,9 +14,11 @@ namespace Obydzennik
         public static GameManager Instance { get; private set; }
 
         public LevelCatalog Catalog => catalog;
+        public RewardRules Rewards => rewards;
         public int CurrentLevelIndex { get; private set; }
         public LevelData CurrentLevel => catalog != null ? catalog.Get(CurrentLevelIndex) : null;
-        public bool HasNextLevel => catalog != null && CurrentLevelIndex + 1 < catalog.Count;
+        public LevelTuning CurrentTuning => catalog != null ? catalog.TuningFor(CurrentLevelIndex) : new DifficultySettings().TuningFor(CurrentLevelIndex, null);
+        public int LevelCount => catalog != null ? catalog.Count : 0;
 
         private void Awake()
         {
@@ -33,18 +36,25 @@ namespace Obydzennik
 
         public void StartLevel(int index)
         {
-            CurrentLevelIndex = catalog != null ? Mathf.Clamp(index, 0, Mathf.Max(0, catalog.Count - 1)) : 0;
+            CurrentLevelIndex = Mathf.Clamp(index, 0, Mathf.Max(0, LevelCount - 1));
+            GamePause.Set(false);
             SceneManager.LoadScene(levelScene);
         }
 
-        public void StartNextLevel()
+        public void RestartLevel() => StartLevel(CurrentLevelIndex);
+
+        public void OpenMenu()
         {
-            if (HasNextLevel) StartLevel(CurrentLevelIndex + 1);
-            else OpenMenu();
+            GamePause.Set(false);
+            SceneManager.LoadScene(menuScene);
         }
 
-        public void OpenMenu() => SceneManager.LoadScene(menuScene);
+        public RewardBreakdown CompleteLevel(LevelResult result) =>
+            Obydzennik.Rewards.Grant(CurrentLevelIndex, result, rewards);
 
-        public void ReportLevelCompleted(int stars, int coins) => SaveSystem.CompleteLevel(CurrentLevelIndex, stars, coins);
+        private void OnApplicationPause(bool paused)
+        {
+            if (paused) SaveSystem.Flush();
+        }
     }
 }

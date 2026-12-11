@@ -23,7 +23,9 @@ namespace Obydzennik
     {
         public Speaker speaker;
         public Emotion emotion;
-        [TextArea(2, 4)] public string text;
+        public string key;
+
+        public string Text => Loc.Get(key);
     }
 
     [CreateAssetMenu(menuName = "Obydzennik/Dialogue", fileName = "Dialogue")]

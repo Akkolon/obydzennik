@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using DG.Tweening;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -21,36 +20,49 @@ namespace Obydzennik
         [SerializeField] private Animator mascotAnimator;
         [SerializeField] private string runParameter = "Run";
         [SerializeField, Min(0.1f)] private float followSharpness = 6f;
-        [SerializeField] private LevelStartPopup popup;
-        [SerializeField] private TMP_Text coinsLabel;
+
+        [Header("Интерфейс")]
+        [SerializeField] private Button playButton;
+        [SerializeField] private LocalizedText playLabel;
+        [SerializeField] private Button kufarButton;
+        [SerializeField] private Button settingsButton;
+        [SerializeField] private KufarScreen kufar;
+        [SerializeField] private SettingsPanel settings;
         [SerializeField] private AudioClip music;
 
         private LevelCatalog catalog;
         private int standing;
+        private int selected;
         private bool running;
+        private bool starting;
 
         private void Start()
         {
+            playButton.onClick.AddListener(OnPlay);
+            if (kufarButton != null) kufarButton.onClick.AddListener(() => kufar.Open());
+            if (settingsButton != null) settingsButton.onClick.AddListener(() => settings.Open());
+            AudioManager.PlayMusic(music);
             if (nodes.Count == 0) return;
+
             catalog = GameManager.Instance != null ? GameManager.Instance.Catalog : null;
             var levelCount = catalog != null ? catalog.Count : 0;
             var lastCompleted = SaveSystem.LastCompletedIndex;
+            var maxIndex = Mathf.Max(0, Mathf.Min(nodes.Count, Mathf.Max(levelCount, 1)) - 1);
 
             for (var i = 0; i < nodes.Count; i++)
             {
                 var data = i < levelCount ? catalog.Get(i) : null;
                 var state = data == null || !SaveSystem.IsUnlocked(i)
                     ? LevelNode.State.Locked
-                    : i <= lastCompleted ? LevelNode.State.Completed : LevelNode.State.Current;
-                nodes[i].Setup(i, state, SaveSystem.GetStars(i), data != null ? data.disasterIcon : null, OnNodeClicked);
+                    : SaveSystem.IsCompleted(i) ? LevelNode.State.Completed : LevelNode.State.Available;
+                nodes[i].Setup(i, state, data != null ? data.disasterIcon : null, OnNodeClicked);
             }
 
-            standing = Mathf.Clamp(lastCompleted, 0, Mathf.Max(0, nodes.Count - 1));
+            standing = Mathf.Clamp(lastCompleted, 0, maxIndex);
+            Select(Mathf.Clamp(lastCompleted + 1, 0, maxIndex));
             PlaceCharacters(standing);
             Canvas.ForceUpdateCanvases();
-            ScrollTo(nodes[standing].Rect.anchoredPosition.y);
-            if (coinsLabel != null) coinsLabel.text = SaveSystem.Coins.ToString();
-            AudioManager.PlayMusic(music);
+            ScrollTo(nodes[selected].Rect.anchoredPosition.y);
         }
 
         private void Update()
@@ -60,9 +72,11 @@ namespace Obydzennik
             scroll.verticalNormalizedPosition = Mathf.Lerp(scroll.verticalNormalizedPosition, target, 1f - Mathf.Exp(-followSharpness * Time.deltaTime));
         }
 
+        private bool OverlayOpen => (kufar != null && kufar.IsOpen) || (settings != null && settings.IsOpen);
+
         private void OnNodeClicked(int index)
         {
-            if (running || popup.IsOpen) return;
+            if (running || starting || OverlayOpen) return;
             var node = nodes[index];
             if (node.CurrentState == LevelNode.State.Locked)
             {
@@ -71,9 +85,30 @@ namespace Obydzennik
             }
 
             AudioManager.PlaySfx(Sfx.Tap);
-            var data = catalog != null && index < catalog.Count ? catalog.Get(index) : null;
-            if (index == standing) popup.Show(index, data);
-            else RunTo(index, () => popup.Show(index, data));
+            Select(index);
+            if (index != standing) RunTo(index, null);
+        }
+
+        private void OnPlay()
+        {
+            if (running || starting || OverlayOpen || nodes.Count == 0) return;
+            AudioManager.PlaySfx(Sfx.Tap);
+            if (selected == standing) StartSelected();
+            else RunTo(selected, StartSelected);
+        }
+
+        private void StartSelected()
+        {
+            starting = true;
+            if (GameManager.Instance != null) GameManager.Instance.StartLevel(selected);
+            else Debug.LogWarning("LevelMap: нет GameManager — запусти игру со сцены Boot.");
+        }
+
+        private void Select(int index)
+        {
+            selected = index;
+            for (var i = 0; i < nodes.Count; i++) nodes[i].SetSelected(i == index);
+            if (playLabel != null) playLabel.SetKey("map.play", index + 1);
         }
 
         private void RunTo(int target, Action onArrive)
@@ -81,10 +116,12 @@ namespace Obydzennik
             running = true;
             SetRunning(heroineAnimator, true);
             SetRunning(mascotAnimator, true);
+            DOTween.Kill(heroine);
+            DOTween.Kill(mascot);
 
             var step = target > standing ? 1 : -1;
-            var heroSequence = DOTween.Sequence().SetLink(gameObject);
-            var mascotSequence = DOTween.Sequence().SetLink(gameObject).SetDelay(mascotDelay);
+            var heroSequence = DOTween.Sequence().SetLink(gameObject).SetTarget(heroine);
+            var mascotSequence = DOTween.Sequence().SetLink(gameObject).SetTarget(mascot).SetDelay(mascotDelay);
             var previous = nodes[standing].Rect.anchoredPosition;
             for (var i = standing + step; i != target + step; i += step)
             {

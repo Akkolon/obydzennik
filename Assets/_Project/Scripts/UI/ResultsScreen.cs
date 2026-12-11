@@ -10,81 +10,89 @@ namespace Obydzennik
     {
         [SerializeField] private CanvasGroup group;
         [SerializeField] private RectTransform panel;
-        [SerializeField] private Image[] stars;
-        [SerializeField] private Sprite starOn;
-        [SerializeField] private Sprite starOff;
-        [SerializeField] private TMP_Text praiseLabel;
-        [SerializeField] private TMP_Text coinsLabel;
-        [SerializeField] private Image villageImage;
-        [SerializeField] private Button nextButton;
-        [SerializeField] private Button menuButton;
-        [SerializeField] private string[] praiseByStars =
-        {
-            "Обряд завершён. Деревня спасена!",
-            "Добрая работа! Беда отступила.",
-            "Выдатна! Ты настоящая мастерица!"
-        };
+        [SerializeField] private LocalizedText phraseLabel;
+        [SerializeField] private RectTransform[] tiles;
+        [SerializeField] private TMP_Text towValue;
+        [SerializeField] private TMP_Text rhythmValue;
+        [SerializeField] private TMP_Text timeValue;
+        [SerializeField] private RectTransform yarnBadge;
+        [SerializeField] private TMP_Text yarnLabel;
+        [SerializeField] private GameObject giftRow;
+        [SerializeField] private LocalizedText giftLabel;
+        [SerializeField] private Button continueButton;
+        [SerializeField] private Button retryButton;
+        [SerializeField, Range(0f, 1f)] private float greatThreshold = 0.9f;
+        [SerializeField, Range(0f, 1f)] private float goodThreshold = 0.7f;
+        [SerializeField] private float mascotVoiceFrequency = Voice.MascotFrequency;
 
         private void Awake()
         {
-            group.alpha = 0f;
-            group.blocksRaycasts = false;
-            group.interactable = false;
-            nextButton.onClick.AddListener(OnNext);
-            menuButton.onClick.AddListener(OnMenu);
+            Panels.HideInstant(group);
+            continueButton.onClick.AddListener(OnContinue);
+            if (retryButton != null) retryButton.onClick.AddListener(OnRetry);
         }
 
-        public void Show(int starCount, int coins, bool hasNext, Sprite village)
+        public void Show(LevelResult result, RewardBreakdown reward)
         {
-            nextButton.gameObject.SetActive(hasNext);
-            if (villageImage != null)
+            var average = result.Average;
+            phraseLabel.SetKey(average >= greatThreshold ? "results.phrase.great" : average >= goodThreshold ? "results.phrase.good" : "results.phrase.ok");
+            towValue.text = LevelResult.FormatPercent(result.TowAccuracy);
+            rhythmValue.text = LevelResult.FormatPercent(result.RhythmAccuracy);
+            timeValue.text = LevelResult.FormatTime(result.Seconds);
+            yarnLabel.text = "+0";
+            if (giftRow != null) giftRow.SetActive(false);
+            foreach (var tile in tiles) tile.localScale = Vector3.zero;
+            yarnBadge.localScale = Vector3.zero;
+
+            var sequence = Panels.Open(group, panel, 0.35f).SetUpdate(false);
+            sequence.AppendCallback(SpeakPhrase);
+            foreach (var tile in tiles)
             {
-                villageImage.sprite = village;
-                villageImage.enabled = village != null;
+                sequence.AppendCallback(() => AudioManager.PlaySfx(Sfx.PopupOpen));
+                sequence.Append(tile.DOScale(1f, 0.25f).SetEase(Ease.OutBack));
             }
 
-            praiseLabel.text = praiseByStars[Mathf.Clamp(starCount - 1, 0, praiseByStars.Length - 1)];
-            coinsLabel.text = "+0";
-            foreach (var star in stars) star.sprite = starOff;
-
-            group.blocksRaycasts = true;
-            group.interactable = true;
-            panel.localScale = Vector3.one * 0.8f;
-
-            var sequence = DOTween.Sequence()
-                .SetLink(gameObject)
-                .Append(group.DOFade(1f, 0.3f))
-                .Join(panel.DOScale(1f, 0.35f).SetEase(Ease.OutBack));
-
-            for (var i = 0; i < stars.Length && i < starCount; i++)
+            sequence.Append(yarnBadge.DOScale(1f, 0.25f).SetEase(Ease.OutBack));
+            if (reward.Earned > 0)
             {
-                var star = stars[i];
-                sequence.AppendCallback(() =>
+                var shown = 0;
+                sequence.AppendCallback(() => AudioManager.PlaySfx(Sfx.Coins));
+                sequence.Append(DOTween.To(() => shown, value =>
                 {
-                    star.sprite = starOn;
-                    AudioManager.PlaySfx(Sfx.Star);
-                });
-                sequence.Append(star.rectTransform.DOPunchScale(Vector3.one * 0.4f, 0.3f, 6, 0.5f));
+                    shown = value;
+                    yarnLabel.text = $"+{value}";
+                }, reward.Earned, 0.8f));
             }
 
-            var shown = 0;
-            sequence.AppendCallback(() => AudioManager.PlaySfx(Sfx.Coins));
-            sequence.Append(DOTween.To(() => shown, v =>
+            if (reward.Gift <= 0 || giftRow == null) return;
+            sequence.AppendInterval(0.2f);
+            sequence.AppendCallback(() =>
             {
-                shown = v;
-                coinsLabel.text = $"+{v}";
-            }, coins, 0.8f));
+                giftRow.SetActive(true);
+                giftLabel.SetKey("results.gift", reward.Gift);
+                giftRow.transform.localScale = Vector3.zero;
+                giftRow.transform.DOScale(1f, 0.3f).SetEase(Ease.OutBack).SetLink(giftRow);
+                AudioManager.PlaySfx(Sfx.Purchase);
+            });
         }
 
-        private static void OnNext()
+        private void SpeakPhrase()
         {
-            if (GameManager.Instance != null) GameManager.Instance.StartNextLevel();
+            var label = phraseLabel.Label;
+            StartCoroutine(Typewriter.Run(label, label.text, 40f, mascotVoiceFrequency, null));
+        }
+
+        private static void OnContinue()
+        {
+            AudioManager.PlaySfx(Sfx.Tap);
+            if (GameManager.Instance != null) GameManager.Instance.OpenMenu();
             else SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
 
-        private static void OnMenu()
+        private static void OnRetry()
         {
-            if (GameManager.Instance != null) GameManager.Instance.OpenMenu();
+            AudioManager.PlaySfx(Sfx.Tap);
+            if (GameManager.Instance != null) GameManager.Instance.RestartLevel();
             else SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
     }

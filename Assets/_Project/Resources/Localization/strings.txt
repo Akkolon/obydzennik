@@ -1,0 +1,93 @@
+key	be	ru	en
+name.mascot	Берагіня	Берегиня	Guardian Spirit
+name.heroine	Дзяўчына	Девушка	Girl
+intro.skip	Прапусціць	Пропустить	Skip
+intro.1	У вёску прыйшла бяда — хвароба касіць людзей адна за адным.	В деревню пришла беда — хворь косит людей одного за другим.	Trouble has come to the village — a sickness is taking people one after another.
+intro.2	Не бойся. Я берагіня гэтых зямель.	Не бойся. Я хранительница этих земель.	Don't be afraid. I guard these lands.
+intro.3	Ёсць старадаўні абрад — абыдзённік. Ён адводзіць любую бяду.	Есть старый обряд — абыдзённик. Он отгоняет любую беду.	There is an ancient rite — the abydzionnik. It drives away any misfortune.
+intro.4	За адны суткі трэба напрасці нітку, саткаць палатно і паднесці яго.	За одни сутки нужно спрясть нить, соткать полотно и поднести его.	In a single day we must spin the thread, weave the cloth and carry it out.
+intro.5	Пачнём з малога — прыбяром у хаце. Я буду побач!	Начнём с малого — приберёмся в хате. Я буду рядом!	Let's start small — tidy up the hut. I'll be right here!
+story.cattle.1	Мор прыйшоў на статак — каровы слабеюць і не п'юць.	Мор пришёл на стадо — коровы слабеют и не пьют.	A plague has struck the herd — the cows are weak and will not drink.
+story.cattle.2	Саткём абыдзённік — і статак зноў акрыяе.	Соткём абыдзённик — и стадо снова окрепнет.	Let's weave the abydzionnik — and the herd will grow strong again.
+story.drought.1	Даўно не было дажджу — зямля трэскаецца, а крыніца мялее.	Давно не было дождя — земля трескается, а криница мелеет.	There has been no rain for ages — the earth cracks and the spring runs dry.
+story.drought.2	Абыдзённік дапаможа: пранясём яго да крыніцы і паклічам дождж.	Абыдзённик поможет: отнесём его к кринице и позовём дождь.	The abydzionnik will help: we'll carry it to the spring and call the rain.
+village.zalesse	Вёска Залессе	Деревня Залесье	Zalesse village
+village.luzhki	Вёска Лужкі	Деревня Лужки	Luzhki village
+village.krynitsa	Вёска Крынічы	Деревня Криницы	Krynitsy village
+disaster.sickness	Хвароба	Хворь	Sickness
+disaster.cattle	Мор жывёлы	Мор скота	Cattle plague
+disaster.drought	Засуха	Засуха	Drought
+cleaning.start	Спачатку прыбяром у хаце.	Сначала приберёмся в хате.	First, let's tidy the hut.
+cleaning.tutorial	Дай дапамагу! Мэбль можна перасоўваць.	Давай помогу! Мебель можно двигать.	Let me help! Furniture can be moved.
+sorting.tutorial	Гладкая кудзеля — у кошык з кружком, калючая — у кошык з крыжыкам.	Гладкая кудель — в корзину с кружком, колючая — в корзину с крестиком.	Smooth tow goes in the basket with the circle, spiky tow in the basket with the cross.
+sorting.wrong.1	Прыгледзься — тут саломіна!	Присмотрись — тут солома!	Look closer — that's straw!
+sorting.wrong.2	Гэтая кудзеля нікуды не варта.	Эта кудель никуда не годится.	This tow is no good at all.
+sorting.wrong.3	Не туды!	Не туда!	Wrong way!
+sorting.good	Добрая	Хорошая	Good
+sorting.bad	Дрэнная	Плохая	Bad
+combing.hint	Павольна, зверху ўніз!	Медленно, сверху вниз!	Slowly, from the top down!
+combing.order	Пачынай з канцоў — спачатку расчэсвай ніжнія калтуны.	Начинай с кончиков — распутывай нижние колтуны первыми.	Start from the tips — untangle the lowest knots first.
+spinning.hint	Націскай у такт музыцы!	Тапай в такт музыке!	Tap to the beat!
+weaving.hint	Націскай у такт — чаўнок паляціць!	Тапай в такт — челнок полетит!	Tap to the beat — the shuttle will fly!
+spool.hint.tilt	Трымай цэўку роўна — нахіляй тэлефон!	Держи цевку ровно — наклоняй телефон!	Keep the bobbin straight — tilt your phone!
+spool.hint.swipe	Трымай цэўку роўна — свайпай улева і ўправа!	Держи цевку ровно — свайпай влево и вправо!	Keep the bobbin straight — swipe left and right!
+spool.hint.keys	Трымай цэўку роўна — стрэлкі ← →!	Держи цевку ровно — стрелки ← →!	Keep the bobbin straight — arrow keys ← →!
+judge.perfect	Выдатна!	Отлично!	Perfect!
+judge.good	Добра!	Хорошо!	Good!
+judge.miss	Міма	Мимо	Miss
+fact.one_day	Ці ведаеш? Абыдзённік трэба было зрабіць за адзін дзень — ад ільну да гатовага палатна.	Знаешь ли ты? Абыдзённик нужно было сделать за один день — от льна до готового полотна.	Did you know? The abydzionnik had to be made in a single day — from raw flax to finished cloth.
+fact.together	Ці ведаеш? Абыдзённік рабілі ўсёй вёскай: адны жанчыны пралі, другія ткалі.	Знаешь ли ты? Абыдзённик делали всей деревней: одни женщины пряли, другие ткали.	Did you know? The whole village made it together: some women spun, others wove.
+fact.flax	Ці ведаеш? Лён здаўна лічыцца адным з сімвалаў Беларусі.	Знаешь ли ты? Лён издавна считается одним из символов Беларуси.	Did you know? Flax has long been seen as one of the symbols of Belarus.
+fact.red	Ці ведаеш? Чырвоны колер у вышыўцы лічыўся ахоўным — ён засцерагаў ад бяды.	Знаешь ли ты? Красный цвет в вышивке считался защитным — он берёг от беды.	Did you know? Red in embroidery was believed to protect from misfortune.
+fact.comb	Ці ведаеш? Перад прадзеннем лён часалі грабянём, каб прыбраць кастрыцу і калтуны.	Знаешь ли ты? Перед прядением лён чесали гребнем, чтобы убрать кострику и колтуны.	Did you know? Before spinning, flax was combed to remove shives and tangles.
+fact.loom	Ці ведаеш? Ткацкі станок па-беларуску завецца «кросны».	Знаешь ли ты? Ткацкий станок по-белорусски называется «кросны».	Did you know? A loom is called “krosny” in Belarusian.
+fact.towel_life	Ці ведаеш? Рушнік суправаджаў чалавека ўсё жыццё — ад нараджэння да вяселля.	Знаешь ли ты? Рушник сопровождал человека всю жизнь — от рождения до свадьбы.	Did you know? A rushnik accompanied a person throughout life — from birth to wedding.
+fact.bobbin	Ці ведаеш? Цэўка — трубачка, на якую намотваюць нітку для чаўнака.	Знаешь ли ты? Цевка — трубочка, на которую наматывают нить для челнока.	Did you know? A bobbin is a small tube that holds the thread for the shuttle.
+fact.spindle	Ці ведаеш? Нітку пралі на верацяне — невялікай драўлянай палачцы.	Знаешь ли ты? Нить пряли на веретене — небольшой деревянной палочке.	Did you know? Thread was spun on a spindle — a small wooden stick.
+fact.women	Ці ведаеш? У беларускіх вёсках прадзенне і ткацтва былі жаночай справай.	Знаешь ли ты? В белорусских деревнях прядение и ткачество были женским делом.	Did you know? In Belarusian villages spinning and weaving were women's work.
+results.title	Бяда адступіла!	Беда отступила!	The trouble is gone!
+results.tile.tow	Кудзеля	Кудель	Tow
+results.tile.rhythm	Рытм	Ритм	Rhythm
+results.tile.time	Час	Время	Time
+results.next	Далей	Дальше	Next
+results.retry	Яшчэ раз	Ещё раз	Retry
+results.phrase.great	Выдатная праца! Вёска ўратавана.	Отличная работа! Деревня спасена.	Wonderful work! The village is saved.
+results.phrase.good	Добра! Але можна яшчэ чысцей.	Хорошо! Но можно ещё чище.	Well done! You can do it even cleaner.
+results.phrase.ok	Бяда адступіла. Паспрабуем яшчэ — будзе лепш!	Беда отступила. Попробуем ещё — выйдет лучше!	The trouble is gone. Let's try again — we'll do better!
+results.gift	Падарунак ад берагіні: +{0}	Подарок от берегини: +{0}	A gift from the guardian: +{0}
+map.play	Пачаць узровень {0}	Играть уровень {0}	Play level {0}
+map.kufar	Куфар	Куфар	Kufar
+map.settings	Налады	Настройки	Settings
+kufar.title	Куфар	Куфар	Kufar
+kufar.tab.hair	Валасы	Волосы	Hair
+kufar.tab.eyes	Вочы	Глаза	Eyes
+kufar.tab.top	Верх	Верх	Top
+kufar.tab.bottom	Ніз	Низ	Bottom
+kufar.item.equipped	Надзета	Надето	Worn
+kufar.item.owned	Ёсць	Есть	Owned
+kufar.item.free	Бясплатна	Бесплатно	Free
+kufar.item.price	{0}	{0}	{0}
+kufar.action.buy	Купіць за {0}	Купить за {0}	Buy for {0}
+kufar.action.equip	Надзець	Надеть	Wear
+kufar.action.equipped	Надзета	Надето	Worn
+kufar.action.need	Трэба яшчэ {0}	Нужно ещё {0}	{0} more needed
+purchase.title	Абнова!	Обновка!	New outfit!
+purchase.equip	Надзець	Надеть	Wear
+purchase.more	Выбраць яшчэ	Выбрать ещё	Pick more
+pause.title	Паўза	Пауза	Paused
+pause.resume	Працягнуць	Продолжить	Resume
+pause.settings	Налады	Настройки	Settings
+pause.restart	Пачаць нанова	Начать заново	Restart
+pause.map	На карту	На карту	To map
+settings.title	Налады	Настройки	Settings
+settings.music	Музыка	Музыка	Music
+settings.sfx	Гукі	Звуки	Sounds
+settings.voice	Голас	Голос	Voice
+settings.language	Мова	Язык	Language
+settings.control	Кіраванне цэўкай	Управление цевкой	Bobbin control
+settings.control.tilt	Нахіл	Наклон	Tilt
+settings.control.swipe	Свайп	Свайп	Swipe
+settings.no_sensor	На гэтай прыладзе няма датчыка нахілу — працуе свайп	На этом устройстве нет датчика наклона — работает свайп	No tilt sensor on this device — swipe is used
+settings.haptics	Вібрацыя	Вибрация	Vibration
+settings.calibration	Затрымка гуку	Задержка звука	Audio delay
+settings.close	Гатова	Готово	Done

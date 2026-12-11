@@ -6,6 +6,9 @@ namespace Obydzennik
 {
     public sealed class FinaleStage : StageBase
     {
+        public override bool RevealsTowelPiece => false;
+        public override bool CountsTime => false;
+
         [Serializable]
         private sealed class Variant
         {

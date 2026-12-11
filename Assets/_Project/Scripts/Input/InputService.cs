@@ -95,19 +95,19 @@ namespace Obydzennik
         private void OnFingerDown(Finger finger)
         {
             var position = finger.screenPosition;
-            var overUI = IsOverUI(position);
-            if (!Locked && !overUI) AnyFingerDown?.Invoke(position);
+            var blocked = Locked || GamePause.IsPaused || IsOverUI(position);
+            if (!blocked) AnyFingerDown?.Invoke(position);
             if (active != null) return;
             active = finger;
             startPosition = position;
             startTime = Time.unscaledTime;
-            ignoreActive = Locked || overUI;
+            ignoreActive = blocked;
             if (!ignoreActive) PointerDown?.Invoke(position);
         }
 
         private void OnFingerMove(Finger finger)
         {
-            if (finger != active || ignoreActive) return;
+            if (finger != active || ignoreActive || GamePause.IsPaused) return;
             PointerMoved?.Invoke(finger.screenPosition);
         }
 

@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ed60ed1baef65b4292d5d91d6a84ff5, type: 3}
+  m_Name: WardrobeCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.WardrobeCatalog
+  items:
+  - id: hair_01
+    slot: 0
+    sprite: {fileID: 21300000, guid: 2e037917605702241a91d0066ecbf3bf, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: f012ef154df60a146bb22d73438e22b9, type: 3}
+    price: 0
+    isDefault: 1
+  - id: eyes_01
+    slot: 1
+    sprite: {fileID: 21300000, guid: 7b8a5236d47c7c0428ae17196373e573, type: 3}
+    tint: {r: 0.4, g: 0.26, b: 0.16, a: 1}
+    icon: {fileID: 21300000, guid: c4805c7462d52764ebca4227d8805e8c, type: 3}
+    price: 0
+    isDefault: 1
+  - id: top_01
+    slot: 2
+    sprite: {fileID: 21300000, guid: e261adc0d7ddd30408598003bf28f747, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: b18ad95a2528d3b4fad22ac63d7812ff, type: 3}
+    price: 0
+    isDefault: 1
+  - id: bottom_01
+    slot: 3
+    sprite: {fileID: 21300000, guid: 6a7b1c1c82c6e4241a20469bbd7b2343, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: d08aa2d0e72a2f84088315ca1e1fc6be, type: 3}
+    price: 0
+    isDefault: 1
+  - id: hair_02
+    slot: 0
+    sprite: {fileID: 21300000, guid: 5d8df60639abafe4085c4fc79086770a, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: 5205dd38a25401f48a720c9b9d9e1922, type: 3}
+    price: 40
+    isDefault: 0
+  - id: eyes_02
+    slot: 1
+    sprite: {fileID: 21300000, guid: 7b8a5236d47c7c0428ae17196373e573, type: 3}
+    tint: {r: 0.3, g: 0.5, b: 0.85, a: 1}
+    icon: {fileID: 21300000, guid: c4805c7462d52764ebca4227d8805e8c, type: 3}
+    price: 0
+    isDefault: 0
+  - id: top_02
+    slot: 2
+    sprite: {fileID: 21300000, guid: 26826eb811f646540bfd08a8bbd44f61, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: f1bc7f246d20fac4e8c7d3396e3d001f, type: 3}
+    price: 60
+    isDefault: 0
+  - id: bottom_02
+    slot: 3
+    sprite: {fileID: 21300000, guid: ece94e170040607408a9590a1a4591d8, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: 48379e7635cbb834b94c747acd8d04ae, type: 3}
+    price: 60
+    isDefault: 0
+  - id: hair_03
+    slot: 0
+    sprite: {fileID: 21300000, guid: 8922f97025851ba47964a0ad7ea47248, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: 3592c610aa635b4439e65fce2b218481, type: 3}
+    price: 40
+    isDefault: 0
+  - id: eyes_03
+    slot: 1
+    sprite: {fileID: 21300000, guid: 7b8a5236d47c7c0428ae17196373e573, type: 3}
+    tint: {r: 0.3, g: 0.65, b: 0.4, a: 1}
+    icon: {fileID: 21300000, guid: c4805c7462d52764ebca4227d8805e8c, type: 3}
+    price: 0
+    isDefault: 0
+  - id: top_03
+    slot: 2
+    sprite: {fileID: 21300000, guid: 03a189167d1f49a47871adde5101ae7d, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: 06611f782ca411d4ba7f2c41ab538137, type: 3}
+    price: 60
+    isDefault: 0
+  - id: bottom_03
+    slot: 3
+    sprite: {fileID: 21300000, guid: 22a66937030d38a44b89fca8e8610e66, type: 3}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    icon: {fileID: 21300000, guid: 036890bc57701334f9f0cc1837c1ae0e, type: 3}
+    price: 60
+    isDefault: 0

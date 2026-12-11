@@ -7,6 +7,8 @@ namespace Obydzennik
 {
     public sealed class SortingStage : StageBase
     {
+        public override ScoreCategory Category => ScoreCategory.Tow;
+
         [SerializeField] private TowBundle bundlePrefab;
         [SerializeField] private Sprite[] goodSprites;
         [SerializeField] private Sprite[] badSprites;
@@ -22,8 +24,8 @@ namespace Obydzennik
         [SerializeField, Min(1f)] private float frontScale = 1.6f;
         [SerializeField] private Vector3 badRetreatOffset = new(0f, 1.2f, 0f);
         [SerializeField, Min(0.1f)] private float outroDuration = 0.6f;
-        [SerializeField] private string tutorialLine = "Хорошую кудель — в корзину с лентой, плохую — в другую.";
-        [SerializeField] private string[] wrongLines = { "Присмотрись — тут солома!", "Эта кудель никуда не годится.", "Не туда!" };
+        [SerializeField] private string tutorialKey = "sorting.tutorial";
+        [SerializeField] private string[] wrongKeys = { "sorting.wrong.1", "sorting.wrong.2", "sorting.wrong.3" };
 
         private readonly List<TowBundle> stack = new();
         private bool rejecting;
@@ -58,8 +60,8 @@ namespace Obydzennik
         private void BuildStack()
         {
             var kinds = new List<bool>();
-            for (var i = 0; i < Level.goodTowCount; i++) kinds.Add(true);
-            for (var i = 0; i < Level.badTowCount; i++) kinds.Add(false);
+            for (var i = 0; i < Context.Tuning.GoodTowCount; i++) kinds.Add(true);
+            for (var i = 0; i < Context.Tuning.BadTowCount; i++) kinds.Add(false);
             Shuffle(kinds);
             if (Context.IsFirstLevel) PutGoodThenBadFirst(kinds);
 
@@ -86,7 +88,7 @@ namespace Obydzennik
         private IEnumerator Tutorial()
         {
             tutorialActive = true;
-            Context.Mascot.Say(tutorialLine, 4f);
+            Context.Mascot.Say(tutorialKey, 4f);
             yield return new WaitForSeconds(0.9f);
             if (!tutorialActive || stack.Count == 0) yield break;
             var target = stack[0].IsGood ? Context.GoodBasket : Context.BadBasket;
@@ -137,7 +139,7 @@ namespace Obydzennik
             RegisterMiss();
             AudioManager.PlaySfx(Sfx.Error);
             Juice.Vibrate();
-            if (wrongLines.Length > 0) Context.Mascot.Say(wrongLines[Random.Range(0, wrongLines.Length)], 1.5f);
+            if (wrongKeys.Length > 0) Context.Mascot.Say(wrongKeys[Random.Range(0, wrongKeys.Length)], 1.5f);
             bundle.Reject(basket.MouthPosition, stackPoint.position, rejectDuration).OnComplete(() => rejecting = false);
         }
 

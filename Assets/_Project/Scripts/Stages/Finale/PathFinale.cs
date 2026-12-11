@@ -25,6 +25,9 @@ namespace Obydzennik
         [SerializeField] private SpriteRenderer[] grayLayers;
         [SerializeField, Min(0f)] private float revealDelay = 1f;
         [SerializeField, Min(0.1f)] private float revealDuration = 1.5f;
+        [SerializeField] private ParticleSystem[] effects;
+        [SerializeField, Min(0f)] private float effectsAt = 1f;
+        [SerializeField] private string effectsSfx;
         [SerializeField] private TowelView towel;
         [SerializeField] private string startSfx = Sfx.Blessing;
         [SerializeField, Min(0f)] private float endHold = 0.8f;
@@ -54,6 +57,19 @@ namespace Obydzennik
             foreach (var layer in grayLayers)
             {
                 if (layer != null) sequence.Insert(revealDelay, layer.DOFade(0f, revealDuration));
+            }
+
+            if (effects is { Length: > 0 })
+            {
+                sequence.InsertCallback(effectsAt, () =>
+                {
+                    foreach (var effect in effects)
+                    {
+                        if (effect != null) effect.Play();
+                    }
+
+                    if (!string.IsNullOrWhiteSpace(effectsSfx)) AudioManager.PlaySfx(effectsSfx);
+                });
             }
 
             sequence.AppendInterval(endHold);

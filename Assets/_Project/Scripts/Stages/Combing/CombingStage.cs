@@ -28,7 +28,10 @@ namespace Obydzennik
         [SerializeField, Min(0.1f)] private float threadLength = 6f;
         [SerializeField, Min(0.1f)] private float threadGrowDuration = 0.8f;
         [SerializeField] private AudioSource rustleLoop;
-        [SerializeField] private string hintLine = "Медленно, сверху вниз!";
+        [SerializeField] private string hintKey = "combing.hint";
+        [SerializeField] private string orderKey = "combing.order";
+        [SerializeField] private bool orderFromTips = true;
+        [SerializeField, Min(0.1f)] private float orderHintInterval = 4f;
 
         private readonly List<Knot> knots = new();
         private Vector3 towStart;
@@ -38,6 +41,7 @@ namespace Obydzennik
         private bool finished;
         private bool skipNextCheck;
         private float stuckUntil;
+        private float nextOrderHint;
 
         protected override void OnBegin()
         {
@@ -51,6 +55,7 @@ namespace Obydzennik
             finished = false;
             dragging = false;
             stuckUntil = 0f;
+            nextOrderHint = 0f;
             towRenderer.sprite = tangledSprite;
             comb.gameObject.SetActive(false);
             thread.drawMode = SpriteDrawMode.Tiled;
@@ -63,7 +68,8 @@ namespace Obydzennik
             input.PointerDown += OnDown;
             input.PointerMoved += OnMove;
             input.PointerUp += OnUp;
-            Context.Mascot.Say(hintLine);
+            AudioManager.Route(rustleLoop, AudioChannel.Sfx);
+            Context.Mascot.Say(hintKey);
         }
 
         protected override void OnEnd()
@@ -81,7 +87,7 @@ namespace Obydzennik
             }
 
             knots.Clear();
-            var count = Mathf.Min(Level.knotCount, knotSlots.Length);
+            var count = Mathf.Min(Context.Tuning.KnotCount, knotSlots.Length);
             foreach (var slot in knotSlots.OrderBy(_ => Random.value).Take(count))
             {
                 var knot = Instantiate(knotPrefab, slot.position, Quaternion.identity, towRenderer.transform);
@@ -90,6 +96,7 @@ namespace Obydzennik
             }
 
             if (knots.Count == 0) Debug.LogWarning("CombingStage: нет слотов для колтунов (knotSlots).");
+            RefreshReady();
         }
 
         private void OnDown(Vector2 screen)
@@ -121,7 +128,7 @@ namespace Obydzennik
             var delta = to - from;
             var speed = delta.magnitude / Mathf.Max(Time.deltaTime, 0.0001f);
             comb.position = to;
-            if (rustleLoop != null) rustleLoop.volume = Mathf.Clamp01(speed / maxCombSpeed);
+            if (rustleLoop != null) rustleLoop.volume = Mathf.Clamp01(speed / maxCombSpeed) * AudioManager.Scale(AudioChannel.Sfx);
 
             if (skipNextCheck)
             {
@@ -131,21 +138,48 @@ namespace Obydzennik
 
             if (delta.y >= -0.001f) return;
 
-            foreach (var knot in knots)
-            {
-                if (!knot.CanBeHit || DistanceToSegment(knot.transform.position, from, to) > knotRadius) continue;
-                if (speed > maxCombSpeed)
-                {
-                    Stick(knot);
-                    return;
-                }
+            var touched = knots
+                .Where(k => k.CanBeHit && DistanceToSegment(k.transform.position, from, to) <= knotRadius)
+                .OrderByDescending(k => k.transform.position.y)
+                .FirstOrDefault();
+            if (touched == null) return;
 
-                knot.CombOnce();
-                RegisterHit();
-                if (!knots.TrueForAll(k => k.IsUntied)) continue;
-                StartCoroutine(Finish());
+            if (orderFromTips && touched != LowestKnot())
+            {
+                Block(touched);
                 return;
             }
+
+            if (speed > maxCombSpeed)
+            {
+                Stick(touched);
+                return;
+            }
+
+            touched.CombOnce();
+            RegisterHit();
+            RefreshReady();
+            if (knots.TrueForAll(k => k.IsUntied)) StartCoroutine(Finish());
+        }
+
+        private Knot LowestKnot() =>
+            knots.Where(k => !k.IsUntied).OrderBy(k => k.transform.position.y).FirstOrDefault();
+
+        private void RefreshReady()
+        {
+            var lowest = orderFromTips ? LowestKnot() : null;
+            foreach (var knot in knots) knot.SetReady(!orderFromTips || knot == lowest);
+        }
+
+        private void Block(Knot knot)
+        {
+            stuckUntil = Time.time + 0.25f;
+            skipNextCheck = true;
+            comb.position = new Vector3(comb.position.x, knot.transform.position.y + knotRadius, comb.position.z);
+            AudioManager.PlaySfx(Sfx.CombStuck);
+            if (Time.time < nextOrderHint) return;
+            nextOrderHint = Time.time + orderHintInterval;
+            Context.Mascot.Say(orderKey, 2f);
         }
 
         private void Stick(Knot knot)

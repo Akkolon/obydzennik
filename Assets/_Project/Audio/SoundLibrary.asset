@@ -105,3 +105,19 @@ MonoBehaviour:
     clips: []
     volume: 1
     pitchJitter: 0.05
+  - key: towel_piece
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: rain
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: purchase
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: equip
+    clips: []
+    volume: 1
+    pitchJitter: 0.05

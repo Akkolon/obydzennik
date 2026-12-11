@@ -10,6 +10,7 @@ namespace Obydzennik
         [SerializeField] private ParticleSystem fibersPrefab;
         [SerializeField, Min(0.05f)] private float hitCooldown = 0.25f;
 
+        private Tween pulse;
         private int strength;
         private float nextHitTime;
 
@@ -21,6 +22,16 @@ namespace Obydzennik
             strength = Mathf.Max(1, stages?.Length ?? 1);
             nextHitTime = 0f;
             ApplySprite();
+        }
+
+        public void SetReady(bool ready)
+        {
+            pulse.KillSafe();
+            if (IsUntied) return;
+            body.color = ready ? Color.white : new Color(0.7f, 0.7f, 0.7f, 0.85f);
+            transform.localScale = Vector3.one;
+            if (!ready) return;
+            pulse = transform.DOScale(1.12f, 0.5f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
         }
 
         public void Cooldown(float seconds) => nextHitTime = Time.time + seconds;
@@ -39,6 +50,7 @@ namespace Obydzennik
 
             if (IsUntied)
             {
+                pulse.KillSafe();
                 DOTween.Sequence()
                     .SetLink(gameObject)
                     .Append(transform.DOScale(0f, 0.2f).SetEase(Ease.InBack))
@@ -48,6 +60,8 @@ namespace Obydzennik
             }
 
             ApplySprite();
+            pulse.KillSafe();
+            transform.localScale = Vector3.one;
             transform.DOComplete();
             transform.DOPunchScale(Vector3.one * 0.2f, 0.2f, 6, 0.5f).SetLink(gameObject);
         }
