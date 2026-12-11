@@ -15,7 +15,7 @@ namespace Obydzennik
             if (engine == null || !engine.IsPlaying) return;
             var unit = Screen.height * 0.03f;
             style ??= new GUIStyle(GUI.skin.label) { fontSize = Mathf.RoundToInt(unit * 0.7f) };
-            var text = $"t = {engine.SongTime:F2} c   сложность: {engine.Difficulty.Current}\n" +
+            var text = $"t = {engine.SongTime:F2} c   темп x{engine.Rate:0.00}   сложность: {engine.Difficulty.Current}\n" +
                        $"последний удар: {engine.LastOffset * 1000d:+0;-0;0} мс   калибровка: {RhythmCalibration.OffsetMs} мс";
             GUI.Label(new Rect(unit, unit, Screen.width - unit * 2f, unit * 3f), text, style);
             if (GUI.Button(new Rect(unit, unit * 3.5f, unit * 4f, unit * 1.5f), "-10 мс")) Shift(-10);

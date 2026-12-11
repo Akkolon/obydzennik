@@ -8,6 +8,9 @@ namespace Obydzennik
 {
     public sealed class IntroStage : StageBase
     {
+        public override bool RevealsTowelPiece => false;
+        public override bool CountsTime => false;
+
         [SerializeField] private DialogueSystem dialogue;
         [SerializeField] private CanvasGroup slidesGroup;
         [SerializeField] private Image slideImage;
@@ -77,9 +80,22 @@ namespace Obydzennik
                 .WaitForCompletion();
 
             var done = false;
-            dialogue.Play(Level.intro, () => done = true);
+            dialogue.Play(BuildLines(), () => done = true);
             yield return new WaitUntil(() => done);
             Complete(StageResult.Empty);
+        }
+
+        private List<DialogueLine> BuildLines()
+        {
+            var lines = new List<DialogueLine>();
+            if (Level.intro != null) lines.AddRange(Level.intro.lines);
+            var fact = Level.FactFor(Context.LevelIndex);
+            if (!string.IsNullOrWhiteSpace(fact))
+            {
+                lines.Add(new DialogueLine { speaker = Speaker.Mascot, emotion = Emotion.Happy, key = fact });
+            }
+
+            return lines;
         }
 
         private void Skip()

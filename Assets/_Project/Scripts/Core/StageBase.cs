@@ -13,6 +13,10 @@ namespace Obydzennik
         public string StageId => string.IsNullOrWhiteSpace(stageId) ? GetType().Name : stageId.Trim();
         public bool IsRunning { get; private set; }
 
+        public virtual ScoreCategory Category => ScoreCategory.None;
+        public virtual bool RevealsTowelPiece => true;
+        public virtual bool CountsTime => true;
+
         protected LevelData Level { get; private set; }
         protected StageContext Context { get; private set; }
 
@@ -47,8 +51,8 @@ namespace Obydzennik
             if (deactivateOnComplete) gameObject.SetActive(false);
         }
 
-        protected void RegisterHit() => Context.Stats.RegisterHit(StageId);
+        protected void RegisterHit() => Context.Stats.RegisterHit(StageId, Category);
 
-        protected void RegisterMiss() => Context.Stats.RegisterMiss(StageId);
+        protected void RegisterMiss() => Context.Stats.RegisterMiss(StageId, Category);
     }
 }

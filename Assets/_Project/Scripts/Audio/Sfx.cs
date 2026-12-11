@@ -3,12 +3,11 @@ namespace Obydzennik
     public static class Sfx
     {
         public const string Tap = "tap";
-        public const string Typing = "typing";
         public const string PopupOpen = "popup_open";
-        public const string Star = "star";
         public const string Coins = "coins";
         public const string Error = "error";
         public const string StageComplete = "stage_complete";
+        public const string TowelPiece = "towel_piece";
         public const string MascotAppear = "mascot_appear";
         public const string Poof = "poof";
         public const string FurnitureMove = "furniture_move";
@@ -25,5 +24,8 @@ namespace Obydzennik
         public const string Beater = "beater";
         public const string Blessing = "blessing";
         public const string Moo = "moo";
+        public const string Rain = "rain";
+        public const string Purchase = "purchase";
+        public const string Equip = "equip";
     }
 }

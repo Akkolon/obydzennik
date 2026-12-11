@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88795c47297e53c45aa5975f2bbbfd6e, type: 3}
+  m_Name: Level_03
+  m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.LevelData
+  titleKey: village.krynitsa
+  disaster: 2
+  disasterIcon: {fileID: 0}
+  villageGray: {fileID: 21300000, guid: ac71fb17669d71143b6571f351c67bda, type: 3}
+  villageColor: {fileID: 21300000, guid: 5daf7fe7a83e78645a9705b1876a563c, type: 3}
+  intro: {fileID: 11400000, guid: e1e648e64e46ac54e85d516e3f34da9c, type: 2}
+  factKeys:
+  - fact.spindle
+  - fact.women
+  - fact.flax
+  - fact.one_day
+  hutBackground: {fileID: 21300000, guid: b2964d235cac3564eb4d3a35852db4a9, type: 3}
+  clutterLayout: {fileID: 0}
+  overrideDifficulty: 0
+  difficulty: 0
+  spoolDuration: 20
+  spinningBeatMap: {fileID: 11400000, guid: cbee4075045adb54ea0697fc3183e5a3, type: 2}
+  weavingBeatMap: {fileID: 11400000, guid: 4fbbc0a6ac724434db05fa6328613a22, type: 2}
+  rowsToWeave: 24
+  stripePattern:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 0.75, g: 0.1, b: 0.1, a: 1}
+  - {r: 0.75, g: 0.1, b: 0.1, a: 1}

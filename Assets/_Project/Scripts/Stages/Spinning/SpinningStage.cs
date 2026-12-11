@@ -7,6 +7,8 @@ namespace Obydzennik
 {
     public sealed class SpinningStage : StageBase
     {
+        public override ScoreCategory Category => ScoreCategory.Rhythm;
+
         [SerializeField] private RhythmEngine engine;
         [SerializeField] private RhythmNoteView notePrefab;
         [SerializeField] private Transform noteSpawn;
@@ -20,7 +22,7 @@ namespace Obydzennik
         [SerializeField] private float goodStep = 0.15f;
         [SerializeField] private float missStep = 0.3f;
         [SerializeField] private float emptyTapStep = 0.1f;
-        [SerializeField] private string hintLine = "Тапай в такт музыке!";
+        [SerializeField] private string hintKey = "spinning.hint";
 
         private readonly Dictionary<RhythmNote, RhythmNoteView> views = new();
         private float length;
@@ -43,8 +45,8 @@ namespace Obydzennik
             engine.EmptyTap += OnEmptyTap;
             engine.Finished += OnFinished;
             AudioManager.StopMusic(0.3f);
-            Context.Mascot.Say(hintLine);
-            engine.Play(Level.spinningBeatMap);
+            Context.Mascot.Say(hintKey);
+            engine.Play(Level.spinningBeatMap, Context.Tuning.RhythmRate);
         }
 
         protected override void OnEnd()

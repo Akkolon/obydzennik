@@ -11,7 +11,7 @@ namespace Obydzennik
         public enum State
         {
             Locked,
-            Current,
+            Available,
             Completed
         }
 
@@ -21,12 +21,12 @@ namespace Obydzennik
         [SerializeField] private GameObject lockIcon;
         [SerializeField] private TMP_Text numberLabel;
         [SerializeField] private Sprite lockedSprite;
-        [SerializeField] private Sprite currentSprite;
+        [SerializeField] private Sprite availableSprite;
         [SerializeField] private Sprite completedSprite;
-        [SerializeField] private Image[] stars;
-        [SerializeField] private Sprite starOn;
-        [SerializeField] private Sprite starOff;
-        [SerializeField] private RectTransform shakeTarget;
+        [SerializeField] private GameObject towBonusMark;
+        [SerializeField] private GameObject rhythmBonusMark;
+        [SerializeField] private GameObject selectionGlow;
+        [SerializeField] private RectTransform animatedRoot;
 
         private Tween pulse;
         private Tween shake;
@@ -34,14 +34,16 @@ namespace Obydzennik
         public RectTransform Rect => (RectTransform)transform;
         public State CurrentState { get; private set; }
 
-        public void Setup(int index, State state, int starCount, Sprite disasterIcon, Action<int> onClick)
+        private RectTransform AnimatedRoot => animatedRoot != null ? animatedRoot : Rect;
+
+        public void Setup(int index, State state, Sprite disasterIcon, Action<int> onClick)
         {
             CurrentState = state;
             if (numberLabel != null) numberLabel.text = (index + 1).ToString();
             background.sprite = state switch
             {
                 State.Locked => lockedSprite,
-                State.Current => currentSprite,
+                State.Available => availableSprite,
                 _ => completedSprite
             };
 
@@ -52,31 +54,28 @@ namespace Obydzennik
             }
 
             if (lockIcon != null) lockIcon.SetActive(state == State.Locked);
-            for (var i = 0; i < stars.Length; i++)
-            {
-                stars[i].gameObject.SetActive(state == State.Completed);
-                stars[i].sprite = i < starCount ? starOn : starOff;
-            }
+            if (towBonusMark != null) towBonusMark.SetActive(SaveSystem.HasTowBonus(index));
+            if (rhythmBonusMark != null) rhythmBonusMark.SetActive(SaveSystem.HasRhythmBonus(index));
 
             button.onClick.RemoveAllListeners();
             button.onClick.AddListener(() => onClick(index));
+            SetSelected(false);
+        }
 
+        public void SetSelected(bool selected)
+        {
             pulse.KillSafe();
-            var target = PulseTarget;
-            target.localScale = Vector3.one;
-            if (state == State.Current)
-            {
-                pulse = target.DOScale(1.08f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
-            }
+            AnimatedRoot.localScale = Vector3.one;
+            if (selectionGlow != null) selectionGlow.SetActive(selected);
+            if (!selected) return;
+            pulse = AnimatedRoot.DOScale(1.08f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
         }
 
         public void ShakeLocked()
         {
             shake.KillSafe(true);
-            shake = PulseTarget.DOShakeAnchorPos(0.3f, 12f, 20).SetLink(gameObject);
+            shake = AnimatedRoot.DOShakeAnchorPos(0.3f, 12f, 20).SetLink(gameObject);
             AudioManager.PlaySfx(Sfx.Error);
         }
-
-        private RectTransform PulseTarget => shakeTarget != null ? shakeTarget : Rect;
     }
 }

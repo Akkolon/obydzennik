@@ -13,8 +13,8 @@ namespace Obydzennik
         [SerializeField] private AudioClip music;
         [SerializeField, Min(0f)] private float basketDropDelay = 0.2f;
         [SerializeField, Min(0f)] private float finishPause = 0.4f;
-        [SerializeField] private string startLine = "Сначала приберёмся в хате.";
-        [SerializeField] private string tutorialLine = "Давай помогу! Мебель можно двигать.";
+        [SerializeField] private string startKey = "cleaning.start";
+        [SerializeField] private string tutorialKey = "cleaning.tutorial";
 
         private readonly List<Clutter> clutter = new();
         private readonly List<Movable> movables = new();
@@ -67,7 +67,7 @@ namespace Obydzennik
             InputService.Instance.Tapped += OnTap;
             Context.Mascot.WatchIdle(NextHintTarget);
             if (Context.IsFirstLevel && movables.Any(m => m.Hidden.Count > 0)) StartCoroutine(Tutorial());
-            else Context.Mascot.Say(startLine);
+            else Context.Mascot.Say(startKey);
         }
 
         protected override void OnEnd()
@@ -83,7 +83,7 @@ namespace Obydzennik
         {
             inputLocked = true;
             var movable = movables.First(m => m.Hidden.Count > 0);
-            Context.Mascot.Say(tutorialLine, 3f);
+            Context.Mascot.Say(tutorialKey, 3f);
             yield return new WaitForSeconds(0.8f);
             movable.Shift();
             yield return new WaitForSeconds(movable.Duration + 0.1f);

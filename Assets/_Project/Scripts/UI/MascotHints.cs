@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
@@ -13,9 +14,12 @@ namespace Obydzennik
         [SerializeField] private TMP_Text bubbleText;
         [SerializeField] private Transform pointer;
         [SerializeField, Min(0.5f)] private float defaultSayDuration = 2.5f;
+        [SerializeField, Min(1f)] private float charactersPerSecond = 45f;
+        [SerializeField, Min(0f)] private float voiceFrequency = Voice.MascotFrequency;
         [SerializeField, Min(1f)] private float idleHintDelay = 6f;
         [SerializeField, Min(1f)] private float pulseScale = 1.12f;
 
+        private Coroutine sayRoutine;
         private Tween bubbleTween;
         private Tween pointerTween;
         private Tween pulseTween;
@@ -52,26 +56,23 @@ namespace Obydzennik
         {
             chibiTween.KillSafe();
             chibiTween = chibiGroup.DOFade(show ? 1f : 0f, 0.3f).SetLink(gameObject);
-            if (!show) bubbleGroup.alpha = 0f;
+            if (!show) HideBubble();
         }
 
-        public void Say(string text, float duration = -1f)
+        public void Say(string key, float duration = -1f) => SayText(Loc.Get(key), duration);
+
+        public void SayText(string text, float duration = -1f)
         {
             if (string.IsNullOrWhiteSpace(text)) return;
-            bubbleTween.KillSafe();
-            bubbleText.text = text;
+            StopSaying();
             chibiRoot.DOComplete();
             chibiRoot.DOPunchScale(Vector3.one * 0.08f, 0.25f, 6, 0.5f).SetLink(gameObject);
-            bubbleTween = DOTween.Sequence()
-                .SetLink(gameObject)
-                .Append(bubbleGroup.DOFade(1f, 0.2f))
-                .AppendInterval(duration > 0f ? duration : defaultSayDuration)
-                .Append(bubbleGroup.DOFade(0f, 0.25f));
+            sayRoutine = StartCoroutine(SayRoutine(text, duration > 0f ? duration : defaultSayDuration));
         }
 
         public void HideBubble()
         {
-            bubbleTween.KillSafe();
+            StopSaying();
             bubbleGroup.alpha = 0f;
         }
 
@@ -136,6 +137,22 @@ namespace Obydzennik
         {
             idleTarget = null;
             StopPulse();
+        }
+
+        private IEnumerator SayRoutine(string text, float hold)
+        {
+            bubbleTween = bubbleGroup.DOFade(1f, 0.2f).SetLink(gameObject);
+            yield return Typewriter.Run(bubbleText, text, charactersPerSecond, voiceFrequency, null);
+            yield return new WaitForSeconds(hold);
+            bubbleTween = bubbleGroup.DOFade(0f, 0.25f).SetLink(gameObject);
+            sayRoutine = null;
+        }
+
+        private void StopSaying()
+        {
+            if (sayRoutine != null) StopCoroutine(sayRoutine);
+            sayRoutine = null;
+            bubbleTween.KillSafe();
         }
 
         private void RestorePulse()
