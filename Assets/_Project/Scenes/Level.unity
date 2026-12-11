@@ -1353,7 +1353,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.FinaleStage
   stageId: 
-  deactivateOnComplete: 1
+  deactivateOnComplete: 0
   variants: []
   fallback: {fileID: 0}
   hideDuringFinale: []
@@ -1481,15 +1481,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.StageController
   fallbackLevel: {fileID: 0}
-  stages:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  stages: []
   goodBasket: {fileID: 0}
   badBasket: {fileID: 0}
   mascot: {fileID: 0}
