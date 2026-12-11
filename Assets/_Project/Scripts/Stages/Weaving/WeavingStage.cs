@@ -1,0 +1,214 @@
+using System.Collections;
+using System.Collections.Generic;
+using DG.Tweening;
+using UnityEngine;
+
+namespace Obydzennik
+{
+    public sealed class WeavingStage : StageBase
+    {
+        [SerializeField] private RhythmEngine engine;
+        [SerializeField] private Transform shuttle;
+        [SerializeField] private SpriteRenderer shuttleThread;
+        [SerializeField] private Transform leftEdge;
+        [SerializeField] private Transform rightEdge;
+        [SerializeField] private Transform clothRoot;
+        [SerializeField] private SpriteRenderer rowPrefab;
+        [SerializeField, Min(0.1f)] private float rowWidth = 8f;
+        [SerializeField, Min(0.01f)] private float rowHeight = 0.14f;
+        [SerializeField] private Transform beater;
+        [SerializeField] private Transform approachRing;
+        [SerializeField, Min(1f)] private float ringStartScale = 2.5f;
+        [SerializeField] private JudgementPopup popup;
+        [SerializeField, Min(0.05f)] private float throwDuration = 0.22f;
+        [SerializeField] private Transform rollTarget;
+        [SerializeField] private string hintLine = "Тапай в такт — челнок полетит!";
+
+        private readonly List<Color> rows = new();
+        private readonly List<SpriteRenderer> rowViews = new();
+        private readonly List<RhythmNote> active = new();
+        private Vector3 clothStart;
+        private Vector3 clothScale;
+        private bool startCaptured;
+        private bool atLeft;
+        private bool finishing;
+        private int patternIndex;
+        private Tween shuttleTween;
+
+        protected override void OnBegin()
+        {
+            if (!startCaptured)
+            {
+                clothStart = clothRoot.localPosition;
+                clothScale = clothRoot.localScale;
+                startCaptured = true;
+            }
+
+            if (Level.weavingBeatMap == null)
+            {
+                Debug.LogWarning("WeavingStage: в LevelData не задан weavingBeatMap.");
+                Complete(StageResult.Empty);
+                return;
+            }
+
+            foreach (var view in rowViews)
+            {
+                if (view != null) Destroy(view.gameObject);
+            }
+
+            rowViews.Clear();
+            rows.Clear();
+            active.Clear();
+            patternIndex = 0;
+            atLeft = true;
+            finishing = false;
+            clothRoot.localPosition = clothStart;
+            clothRoot.localScale = clothScale;
+            shuttle.position = leftEdge.position;
+            shuttleThread.color = CurrentColor();
+            if (approachRing != null) approachRing.gameObject.SetActive(false);
+
+            engine.NoteSpawned += OnSpawned;
+            engine.NoteJudged += OnJudged;
+            engine.Finished += OnFinished;
+            AudioManager.StopMusic(0.3f);
+            Context.Mascot.Say(hintLine);
+            engine.Play(Level.weavingBeatMap);
+        }
+
+        protected override void OnEnd()
+        {
+            StopAllCoroutines();
+            Unsubscribe();
+            engine.Stop();
+            popup.Hide();
+            if (approachRing != null) approachRing.gameObject.SetActive(false);
+            Context.WovenRows = rows.ToArray();
+        }
+
+        private void Update()
+        {
+            if (approachRing == null) return;
+            if (!engine.IsPlaying || active.Count == 0)
+            {
+                approachRing.gameObject.SetActive(false);
+                return;
+            }
+
+            var progress = Mathf.Clamp01(1f - (float)(engine.TimeUntil(active[0]) / engine.ApproachTime));
+            approachRing.gameObject.SetActive(true);
+            approachRing.position = shuttle.position;
+            approachRing.localScale = Vector3.one * Mathf.Lerp(ringStartScale, 1f, progress);
+        }
+
+        private void OnSpawned(RhythmNote note) => active.Add(note);
+
+        private void OnJudged(RhythmNote note, Judgement judgement, double offset)
+        {
+            active.Remove(note);
+            if (finishing) return;
+            popup.Show(judgement);
+            if (judgement == Judgement.Miss)
+            {
+                RegisterMiss();
+                FailThrow();
+                return;
+            }
+
+            RegisterHit();
+            Throw();
+            AddRow();
+        }
+
+        private void Throw()
+        {
+            shuttleTween.KillSafe(true);
+            var target = atLeft ? rightEdge.position : leftEdge.position;
+            atLeft = !atLeft;
+            AudioManager.PlaySfx(Sfx.Shuttle);
+            shuttleTween = DOTween.Sequence()
+                .SetLink(gameObject)
+                .Append(shuttle.DOMove(target, throwDuration).SetEase(Ease.OutQuad))
+                .AppendCallback(Beat);
+        }
+
+        private void FailThrow()
+        {
+            shuttleTween.KillSafe(true);
+            var home = atLeft ? leftEdge.position : rightEdge.position;
+            var middle = Vector3.Lerp(leftEdge.position, rightEdge.position, 0.5f);
+            AudioManager.PlaySfx(Sfx.RhythmMiss);
+            Juice.Vibrate();
+            shuttleTween = DOTween.Sequence()
+                .SetLink(gameObject)
+                .Append(shuttle.DOMove(middle, throwDuration * 0.8f).SetEase(Ease.OutQuad))
+                .Append(shuttle.DOMove(home, throwDuration * 0.5f).SetEase(Ease.InQuad));
+        }
+
+        private void Beat()
+        {
+            if (beater != null)
+            {
+                beater.DOComplete();
+                beater.DOPunchPosition(Vector3.down * 0.15f, 0.15f, 6, 0.5f).SetLink(beater.gameObject);
+            }
+
+            AudioManager.PlaySfx(Sfx.Beater);
+        }
+
+        private void AddRow()
+        {
+            var color = CurrentColor();
+            rows.Add(color);
+            var row = Instantiate(rowPrefab, clothRoot);
+            row.drawMode = SpriteDrawMode.Sliced;
+            row.size = new Vector2(rowWidth, rowHeight);
+            row.color = color;
+            row.transform.localPosition = new Vector3(0f, (rows.Count - 1) * rowHeight, 0f);
+            row.transform.localScale = new Vector3(0f, 1f, 1f);
+            row.transform.DOScaleX(1f, throwDuration).SetLink(row.gameObject);
+            rowViews.Add(row);
+            clothRoot.DOLocalMoveY(clothStart.y - rows.Count * rowHeight, 0.15f).SetLink(gameObject);
+
+            patternIndex++;
+            var nextColor = CurrentColor();
+            if (nextColor != color)
+            {
+                shuttleThread.color = nextColor;
+                shuttleThread.transform.DOComplete();
+                shuttleThread.transform.DOPunchScale(Vector3.one * 0.3f, 0.25f, 6, 0.5f).SetLink(shuttleThread.gameObject);
+            }
+
+            if (rows.Count >= Level.rowsToWeave) StartCoroutine(Finish());
+        }
+
+        private Color CurrentColor() =>
+            Level.stripePattern is { Length: > 0 } pattern ? pattern[patternIndex % pattern.Length] : Color.white;
+
+        private void OnFinished() => StartCoroutine(Finish());
+
+        private IEnumerator Finish()
+        {
+            if (finishing) yield break;
+            finishing = true;
+            Unsubscribe();
+            engine.Stop();
+            Context.WovenRows = rows.ToArray();
+            AudioManager.PlaySfx(Sfx.StageComplete);
+            yield return new WaitForSeconds(0.4f);
+            var sequence = DOTween.Sequence()
+                .SetLink(gameObject)
+                .Append(clothRoot.DOScaleY(clothScale.y * 0.15f, 0.5f).SetEase(Ease.InCubic));
+            if (rollTarget != null) sequence.Join(clothRoot.DOMove(rollTarget.position, 0.5f));
+            yield return sequence.WaitForCompletion();
+            Complete();
+        }
+
+        private void Unsubscribe()
+        {
+            engine.NoteSpawned -= OnSpawned;
+            engine.NoteJudged -= OnJudged;
+            engine.Finished -= OnFinished;
+        }
+    }
+}

@@ -1,0 +1,61 @@
+using DG.Tweening;
+using UnityEngine;
+
+namespace Obydzennik
+{
+    public sealed class Knot : MonoBehaviour
+    {
+        [SerializeField] private SpriteRenderer body;
+        [SerializeField] private Sprite[] stages;
+        [SerializeField] private ParticleSystem fibersPrefab;
+        [SerializeField, Min(0.05f)] private float hitCooldown = 0.25f;
+
+        private int strength;
+        private float nextHitTime;
+
+        public bool IsUntied => strength <= 0;
+        public bool CanBeHit => !IsUntied && Time.time >= nextHitTime;
+
+        public void Setup()
+        {
+            strength = Mathf.Max(1, stages?.Length ?? 1);
+            nextHitTime = 0f;
+            ApplySprite();
+        }
+
+        public void Cooldown(float seconds) => nextHitTime = Time.time + seconds;
+
+        public void CombOnce()
+        {
+            if (IsUntied) return;
+            strength--;
+            Cooldown(hitCooldown);
+            AudioManager.PlaySfx(Sfx.KnotUntie);
+            if (fibersPrefab != null)
+            {
+                var fibers = Instantiate(fibersPrefab, transform.position, Quaternion.identity);
+                Destroy(fibers.gameObject, 2f);
+            }
+
+            if (IsUntied)
+            {
+                DOTween.Sequence()
+                    .SetLink(gameObject)
+                    .Append(transform.DOScale(0f, 0.2f).SetEase(Ease.InBack))
+                    .Join(body.DOFade(0f, 0.2f))
+                    .OnComplete(() => gameObject.SetActive(false));
+                return;
+            }
+
+            ApplySprite();
+            transform.DOComplete();
+            transform.DOPunchScale(Vector3.one * 0.2f, 0.2f, 6, 0.5f).SetLink(gameObject);
+        }
+
+        private void ApplySprite()
+        {
+            if (stages == null || stages.Length == 0) return;
+            body.sprite = stages[Mathf.Clamp(stages.Length - strength, 0, stages.Length - 1)];
+        }
+    }
+}

@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba6d0f976dd13f44492e42ea81bf8bf3, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.SoundLibrary
+  entries:
+  - key: tap
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: typing
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: popup_open
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: star
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: coins
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: error
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: stage_complete
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: mascot_appear
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: poof
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: furniture_move
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: basket_land
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: tow_throw
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: tow_land
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: knot_untie
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: comb_stuck
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: thread_pull
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: rhythm_hit
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: rhythm_miss
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: thread_snap
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: shuttle
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: beater
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: blessing
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
+  - key: moo
+    clips: []
+    volume: 1
+    pitchJitter: 0.05
