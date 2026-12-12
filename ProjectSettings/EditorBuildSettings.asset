@@ -5,14 +5,17 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/Boot.unity
     guid: f177b2c0bd2e59147b865a12b6a12cd2
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/MainMenu.unity
     guid: fc73c547a611dd649aa88c57d5ccfd14
-  - enabled: 1
+  - enabled: 0
     path: Assets/_Project/Scenes/Level.unity
-    guid: dfc40c0a6f5728a4ea39784b7e6e305d
+    guid: 2a1e59da37251ea4995ea08257d0d0aa
+  - enabled: 1
+    path: Assets/_Project/Scenes/Sandbox/Sandbox_Dev2.unity
+    guid: 15c877326b7c6284db99c4ca3a4259c1
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
