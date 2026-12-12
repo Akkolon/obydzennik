@@ -571,6 +571,7 @@ GameObject:
   - component: {fileID: 838084566}
   - component: {fileID: 838084565}
   - component: {fileID: 838084568}
+  - component: {fileID: 838084569}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -696,6 +697,22 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &838084569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 838084564}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56666c5a40171f54783dd416a44f42bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.Physics2DRaycaster
+  m_EventMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_MaxRayIntersections: 0
 --- !u!4 &850489623 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4594862509935398097, guid: 99ffe3bbff13b634e99a1c526b7b86de, type: 3}
@@ -940,6 +957,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0771c26b3bd80c04b89a719c3ec1efd6, type: 3}
+--- !u!114 &1455518130 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8699520286380505183, guid: f7ec3fa93206b504490355e092355eb2, type: 3}
+  m_PrefabInstance: {fileID: 1841570475}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0840263ff258274484ae5b275704d03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.TiltInput
 --- !u!212 &1556543160 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 170571875637341786, guid: d00c63b19c1fd3a438d9532714ab3782, type: 3}
@@ -1125,6 +1153,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 300029265781930409, guid: f7ec3fa93206b504490355e092355eb2, type: 3}
+      propertyPath: tilt
+      value: 
+      objectReference: {fileID: 1455518130}
     - target: {fileID: 3282453958320198848, guid: f7ec3fa93206b504490355e092355eb2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1377,6 +1409,10 @@ PrefabInstance:
       propertyPath: exitPoint
       value: 
       objectReference: {fileID: 20771637}
+    - target: {fileID: 3323631011713845732, guid: 99ffe3bbff13b634e99a1c526b7b86de, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3323631011713845732, guid: 99ffe3bbff13b634e99a1c526b7b86de, type: 3}
       propertyPath: knotPrefab
       value: 
