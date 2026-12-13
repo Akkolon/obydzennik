@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83a041ca32e0a684f8e034f4388b097e, type: 3}
   m_Name: Spinning_01
   m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.BeatMap
-  clip: {fileID: 0}
-  bpm: 100
+  clip: {fileID: 8300000, guid: 648297cf16c247949832fd83cd5a4005, type: 3}
+  bpm: 110
   firstBeatOffset: 0
   beatsPerBar: 4
   skipBars: 1
