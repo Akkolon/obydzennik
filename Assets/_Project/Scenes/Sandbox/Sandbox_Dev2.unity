@@ -1411,7 +1411,7 @@ PrefabInstance:
       objectReference: {fileID: 20771637}
     - target: {fileID: 3323631011713845732, guid: 99ffe3bbff13b634e99a1c526b7b86de, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3323631011713845732, guid: 99ffe3bbff13b634e99a1c526b7b86de, type: 3}
       propertyPath: knotPrefab
