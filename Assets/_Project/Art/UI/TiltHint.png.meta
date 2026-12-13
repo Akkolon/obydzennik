@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: 22d85e06613ff5249ab3b8246619cf66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4194621777688164129
+    second: TiltHint_0
+  - first:
+      213: 8417629402769470796
+    second: TiltHint_1
+  - first:
+      213: -347785107101845598
+    second: TiltHint_2
+  - first:
+      213: -1693566617383641275
+    second: TiltHint_3
+  - first:
+      213: 1978475626706219838
+    second: TiltHint_4
+  - first:
+      213: 5115543205903391901
+    second: TiltHint_5
+  - first:
+      213: 7737025163976766062
+    second: TiltHint_6
+  - first:
+      213: 8291231650667788428
+    second: TiltHint_7
+  - first:
+      213: -8688051836987528213
+    second: TiltHint_8
+  - first:
+      213: -4856634922271187373
+    second: TiltHint_9
+  - first:
+      213: 5595606908790361523
+    second: TiltHint_10
+  - first:
+      213: 8584718660559755353
+    second: TiltHint_11
+  - first:
+      213: 8285521925193634666
+    second: TiltHint_12
+  - first:
+      213: -3707996783518544707
+    second: TiltHint_13
+  - first:
+      213: -5601606657122987139
+    second: TiltHint_14
+  - first:
+      213: 5315744943427189095
+    second: TiltHint_15
+  - first:
+      213: -4812189323231450711
+    second: TiltHint_16
+  - first:
+      213: -1340462604612098439
+    second: TiltHint_17
+  - first:
+      213: -4673086364178102000
+    second: TiltHint_18
+  - first:
+      213: 4684388584202468551
+    second: TiltHint_19
+  - first:
+      213: 2296849740754994815
+    second: TiltHint_20
+  - first:
+      213: -3381461282554287831
+    second: TiltHint_21
+  - first:
+      213: -6285502741111174699
+    second: TiltHint_22
+  - first:
+      213: 1963038870790856
+    second: TiltHint_23
+  - first:
+      213: -2839683429138461449
+    second: TiltHint_24
+  - first:
+      213: 5649573776637757296
+    second: TiltHint_25
+  - first:
+      213: -4041321963273244223
+    second: TiltHint_26
+  - first:
+      213: 497429460730501895
+    second: TiltHint_27
+  - first:
+      213: -1423979963587514866
+    second: TiltHint_28
+  - first:
+      213: -4151330321057634998
+    second: TiltHint_29
+  - first:
+      213: 2226493299042226317
+    second: TiltHint_30
+  - first:
+      213: -6622614896597439880
+    second: TiltHint_31
+  - first:
+      213: -6750719445260423330
+    second: TiltHint_32
+  - first:
+      213: -1958286475783964979
+    second: TiltHint_33
+  - first:
+      213: 7292861636497700108
+    second: TiltHint_34
+  - first:
+      213: -5829066998682666415
+    second: TiltHint_35
+  - first:
+      213: 7127796021706753712
+    second: TiltHint_36
+  - first:
+      213: -490889535206248773
+    second: TiltHint_37
+  - first:
+      213: 8756155723773041687
+    second: TiltHint_38
+  - first:
+      213: -5221799916042893926
+    second: TiltHint_39
+  - first:
+      213: 2099233167759501018
+    second: TiltHint_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TiltHint_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 564
+        width: 133
+        height: 460
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd887cd97b5b9c5c0800000000000000
+      internalID: -4194621777688164129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_1
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 899
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4535f2e75d61d470800000000000000
+      internalID: 8417629402769470796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_2
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 992
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7f509a94b6c2bf0800000000000000
+      internalID: -347785107101845598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_3
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 1007
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f5367622e3f78e0800000000000000
+      internalID: -1693566617383641275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_4
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1015
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33b79e9915f47b10800000000000000
+      internalID: 1978475626706219838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_5
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 1010
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cd805417f0ef640800000000000000
+      internalID: 5115543205903391901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_6
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1016
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f715e46f6f5b60800000000000000
+      internalID: 7737025163976766062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_7
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 1018
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c887788e14f501370800000000000000
+      internalID: 8291231650667788428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_8
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 997
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebad22b2e6dd6780800000000000000
+      internalID: -8688051836987528213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 991
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ed44e0544c99cb0800000000000000
+      internalID: -4856634922271187373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_10
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 999
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bdcb2536d697ad40800000000000000
+      internalID: 5595606908790361523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_11
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1002
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958d453532c032770800000000000000
+      internalID: 8584718660559755353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_12
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1001
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6390e9da461cf270800000000000000
+      internalID: 8285521925193634666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_13
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 994
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc061a329c8a8cc0800000000000000
+      internalID: -3707996783518544707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_14
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 974
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7398b68c681342b0800000000000000
+      internalID: -5601606657122987139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_15
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 976
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7697e8dacd155c940800000000000000
+      internalID: 5315744943427189095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_16
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 979
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9acdc7e4ba73db0800000000000000
+      internalID: -4812189323231450711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_17
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 967
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976a669fc58b56de0800000000000000
+      internalID: -1340462604612098439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_18
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 970
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019417af5bcd52fb0800000000000000
+      internalID: -4673086364178102000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_19
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 965
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc784f299a420140800000000000000
+      internalID: 4684388584202468551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_20
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 969
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7646248bac00ef10800000000000000
+      internalID: 2296849740754994815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_21
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 972
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9296d9711e2a211d0800000000000000
+      internalID: -3381461282554287831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_22
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 964
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d903591f8865c8a0800000000000000
+      internalID: -6285502741111174699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_23
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 959
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2e29a9f59f60000800000000000000
+      internalID: 1963038870790856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_24
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 959
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc83ab67fa6798d0800000000000000
+      internalID: -2839683429138461449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_25
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 958
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0770bd8ca61576e40800000000000000
+      internalID: 5649573776637757296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_26
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 957
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c13d1416175ae7c0800000000000000
+      internalID: -4041321963273244223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_27
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 955
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bd7a3857937e600800000000000000
+      internalID: 497429460730501895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_28
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 953
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea71784c10d3ce0800000000000000
+      internalID: -1423979963587514866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_29
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 953
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a452d0451138366c0800000000000000
+      internalID: -4151330321057634998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_30
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 955
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d801338ebd716ee10800000000000000
+      internalID: 2226493299042226317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_31
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 947
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a6914f6deb714a0800000000000000
+      internalID: -6622614896597439880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 128
+        height: 563
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f2eee6e60a052a0800000000000000
+      internalID: -6750719445260423330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_33
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 535
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6f17263d4c2d4e0800000000000000
+      internalID: -1958286475783964979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_34
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 520
+        width: 40
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05f487e403753560800000000000000
+      internalID: 7292861636497700108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_35
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 353
+        width: 189
+        height: 418
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a319bc27efa1fa0800000000000000
+      internalID: -5829066998682666415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_36
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 353
+        width: 179
+        height: 419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6064197b40be260800000000000000
+      internalID: 7127796021706753712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_37
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 520
+        width: 39
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe231e81920039f0800000000000000
+      internalID: -490889535206248773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_38
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 479
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cde791d3d148970800000000000000
+      internalID: 8756155723773041687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_39
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 479
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a95491484a07887b0800000000000000
+      internalID: -5221799916042893926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TiltHint_40
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 2
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6e501a179f12d10800000000000000
+      internalID: 2099233167759501018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TiltHint_0: -4194621777688164129
+      TiltHint_1: 8417629402769470796
+      TiltHint_10: 5595606908790361523
+      TiltHint_11: 8584718660559755353
+      TiltHint_12: 8285521925193634666
+      TiltHint_13: -3707996783518544707
+      TiltHint_14: -5601606657122987139
+      TiltHint_15: 5315744943427189095
+      TiltHint_16: -4812189323231450711
+      TiltHint_17: -1340462604612098439
+      TiltHint_18: -4673086364178102000
+      TiltHint_19: 4684388584202468551
+      TiltHint_2: -347785107101845598
+      TiltHint_20: 2296849740754994815
+      TiltHint_21: -3381461282554287831
+      TiltHint_22: -6285502741111174699
+      TiltHint_23: 1963038870790856
+      TiltHint_24: -2839683429138461449
+      TiltHint_25: 5649573776637757296
+      TiltHint_26: -4041321963273244223
+      TiltHint_27: 497429460730501895
+      TiltHint_28: -1423979963587514866
+      TiltHint_29: -4151330321057634998
+      TiltHint_3: -1693566617383641275
+      TiltHint_30: 2226493299042226317
+      TiltHint_31: -6622614896597439880
+      TiltHint_32: -6750719445260423330
+      TiltHint_33: -1958286475783964979
+      TiltHint_34: 7292861636497700108
+      TiltHint_35: -5829066998682666415
+      TiltHint_36: 7127796021706753712
+      TiltHint_37: -490889535206248773
+      TiltHint_38: 8756155723773041687
+      TiltHint_39: -5221799916042893926
+      TiltHint_4: 1978475626706219838
+      TiltHint_40: 2099233167759501018
+      TiltHint_5: 5115543205903391901
+      TiltHint_6: 7737025163976766062
+      TiltHint_7: 8291231650667788428
+      TiltHint_8: -8688051836987528213
+      TiltHint_9: -4856634922271187373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

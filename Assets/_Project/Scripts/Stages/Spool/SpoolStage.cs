@@ -14,9 +14,11 @@ namespace Obydzennik
         [SerializeField, Min(1f)] private float safeAngle = 15f;
         [SerializeField, Min(2f)] private float slipAngle = 35f;
         [SerializeField, Range(0f, 0.5f)] private float slipPenalty = 0.1f;
-        [SerializeField, Min(0f)] private float driftBase = 10f;
-        [SerializeField, Min(0f)] private float driftGrowth = 18f;
-        [SerializeField, Min(0.01f)] private float noiseSpeed = 0.35f;
+        [SerializeField, Min(1f)] private float driftSpeed = 14f;
+        [SerializeField, Min(0f)] private float driftSpeedGrowth = 8f;
+        [SerializeField, Min(1f)] private float maxDrift = 40f;
+        [SerializeField, Min(0.5f)] private float minTurnInterval = 2f;
+        [SerializeField, Min(0.5f)] private float maxTurnInterval = 4f;
         [SerializeField, Min(0.1f)] private float recoverTime = 1.2f;
         [SerializeField, Min(0f)] private float wobbleAmplitude = 2f;
         [SerializeField, Min(0f)] private float wobbleSpeed = 9f;
@@ -33,7 +35,9 @@ namespace Obydzennik
         [SerializeField] private string keysKey = "spool.hint.keys";
 
         private float progress;
-        private float noiseSeed;
+        private float drift;
+        private float side;
+        private float nextTurnTime;
         private float recoverStart;
         private bool running;
         private int shownStage;
@@ -47,8 +51,7 @@ namespace Obydzennik
             progress = 0f;
             shownStage = -1;
             bestStage = 0;
-            noiseSeed = Random.Range(0f, 1000f);
-            recoverStart = Time.time;
+            ResetDrift();
             spool.localRotation = Quaternion.identity;
             spoolRenderer.color = normalColor;
             tilt.enabled = true;
@@ -84,16 +87,15 @@ namespace Obydzennik
         {
             if (!running) return;
 
-            var calm = Mathf.Clamp01((Time.time - recoverStart) / recoverTime);
-            var noise = Mathf.PerlinNoise(noiseSeed, Time.time * noiseSpeed) * 2f - 1f;
-            var drift = noise * (driftBase + driftGrowth * progress) * Context.Tuning.SpoolDrift * calm;
+            var recovering = Time.time < recoverStart + recoverTime;
+            if (!recovering) UpdateDrift();
             CurrentAngle = drift + tilt.Angle;
 
             var wobble = Mathf.Sin(Time.time * wobbleSpeed) * wobbleAmplitude;
             spool.localRotation = Quaternion.Euler(0f, 0f, -(CurrentAngle + wobble));
 
             var abs = Mathf.Abs(CurrentAngle);
-            if (abs >= slipAngle && calm >= 1f)
+            if (abs >= slipAngle && !recovering)
             {
                 Slip();
                 return;
@@ -103,7 +105,7 @@ namespace Obydzennik
             spoolRenderer.color = safe ? normalColor : warnColor;
             if (whirLoop != null) whirLoop.volume = (safe ? 1f : 0.25f) * AudioManager.Scale(AudioChannel.Sfx);
             if (warnMarker != null) warnMarker.SetActive(!safe);
-            if (!safe) return;
+            if (!safe || recovering) return;
 
             progress = Mathf.Min(1f, progress + Time.deltaTime / Level.spoolDuration);
             UpdateWinding();
@@ -113,14 +115,36 @@ namespace Obydzennik
         private void Slip()
         {
             progress = Mathf.Max(0f, progress - slipPenalty);
-            recoverStart = Time.time;
-            noiseSeed += 37f;
+            ResetDrift();
+            tilt.ResetManual();
             RegisterMiss();
             AudioManager.PlaySfx(Sfx.ThreadSnap);
             Juice.Vibrate();
             Juice.Shake(0.1f, 0.2f);
             UpdateWinding();
         }
+
+        private void ResetDrift()
+        {
+            drift = 0f;
+            side = Random.value < 0.5f ? -1f : 1f;
+            recoverStart = Time.time;
+            ScheduleTurn();
+        }
+
+        private void UpdateDrift()
+        {
+            if (Time.time >= nextTurnTime && tilt.Angle * side <= -safeAngle * 0.5f)
+            {
+                side = -side;
+                ScheduleTurn();
+            }
+
+            var speed = (driftSpeed + driftSpeedGrowth * progress) * Context.Tuning.SpoolDrift;
+            drift = Mathf.MoveTowards(drift, side * maxDrift, speed * Time.deltaTime);
+        }
+
+        private void ScheduleTurn() => nextTurnTime = Time.time + recoverTime + Random.Range(minTurnInterval, maxTurnInterval);
 
         private void UpdateWinding()
         {

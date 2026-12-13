@@ -1,0 +1,3889 @@
+fileFormatVersion: 2
+guid: 0b98b9f1cf4e8ca47a50bfbcfc4a5302
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4580691974432617055
+    second: WarnMarker_0
+  - first:
+      213: 1593418333843680377
+    second: WarnMarker_1
+  - first:
+      213: -8103106209165117552
+    second: WarnMarker_2
+  - first:
+      213: -2436286047074867550
+    second: WarnMarker_3
+  - first:
+      213: -611209725729218131
+    second: WarnMarker_4
+  - first:
+      213: 2120350358983342883
+    second: WarnMarker_5
+  - first:
+      213: 5537992114000563440
+    second: WarnMarker_6
+  - first:
+      213: 7286913662670166242
+    second: WarnMarker_7
+  - first:
+      213: -715258773717059717
+    second: WarnMarker_8
+  - first:
+      213: 223181872890395242
+    second: WarnMarker_9
+  - first:
+      213: -7312825772539907129
+    second: WarnMarker_10
+  - first:
+      213: 7611515674073815792
+    second: WarnMarker_11
+  - first:
+      213: -7040235018816622041
+    second: WarnMarker_12
+  - first:
+      213: -6797361814827320365
+    second: WarnMarker_13
+  - first:
+      213: -4044201354349815627
+    second: WarnMarker_14
+  - first:
+      213: -9131860182146754131
+    second: WarnMarker_15
+  - first:
+      213: 3429612963338118179
+    second: WarnMarker_16
+  - first:
+      213: -5555761737762016772
+    second: WarnMarker_17
+  - first:
+      213: 4151717651451740740
+    second: WarnMarker_18
+  - first:
+      213: 7426221425326511565
+    second: WarnMarker_19
+  - first:
+      213: -3107089195483254731
+    second: WarnMarker_20
+  - first:
+      213: 768404618077235275
+    second: WarnMarker_21
+  - first:
+      213: -8127228298468224234
+    second: WarnMarker_22
+  - first:
+      213: -1856068190507669115
+    second: WarnMarker_23
+  - first:
+      213: 2482707751191631745
+    second: WarnMarker_24
+  - first:
+      213: 4172347145836282894
+    second: WarnMarker_25
+  - first:
+      213: 5600912617296521568
+    second: WarnMarker_26
+  - first:
+      213: 2955406391497599058
+    second: WarnMarker_27
+  - first:
+      213: 4590491201007164513
+    second: WarnMarker_28
+  - first:
+      213: -5874076230288663445
+    second: WarnMarker_29
+  - first:
+      213: 6175279180063403114
+    second: WarnMarker_30
+  - first:
+      213: 9099252044743372936
+    second: WarnMarker_31
+  - first:
+      213: -2474413079038704054
+    second: WarnMarker_32
+  - first:
+      213: -3472886750728433743
+    second: WarnMarker_33
+  - first:
+      213: 4936239691650705962
+    second: WarnMarker_34
+  - first:
+      213: 2421516797739513841
+    second: WarnMarker_35
+  - first:
+      213: -6462253657032152757
+    second: WarnMarker_36
+  - first:
+      213: 7355144211505520461
+    second: WarnMarker_37
+  - first:
+      213: 6500452730638222755
+    second: WarnMarker_38
+  - first:
+      213: -6092268176815241408
+    second: WarnMarker_39
+  - first:
+      213: 7152072218922119504
+    second: WarnMarker_40
+  - first:
+      213: -6217235830579659734
+    second: WarnMarker_41
+  - first:
+      213: 1548112314388526649
+    second: WarnMarker_42
+  - first:
+      213: -4971124511157022165
+    second: WarnMarker_43
+  - first:
+      213: -8663660227801751887
+    second: WarnMarker_44
+  - first:
+      213: -2566472759965725702
+    second: WarnMarker_45
+  - first:
+      213: 3204866435147716163
+    second: WarnMarker_46
+  - first:
+      213: -3549961216129313549
+    second: WarnMarker_47
+  - first:
+      213: 1950216928838890387
+    second: WarnMarker_48
+  - first:
+      213: -8151624539325948685
+    second: WarnMarker_49
+  - first:
+      213: 6810416152780453398
+    second: WarnMarker_50
+  - first:
+      213: -1282201819355808435
+    second: WarnMarker_51
+  - first:
+      213: -903729190847120829
+    second: WarnMarker_52
+  - first:
+      213: 3947626093044533909
+    second: WarnMarker_53
+  - first:
+      213: -7339516097846737379
+    second: WarnMarker_54
+  - first:
+      213: -1772554272767357248
+    second: WarnMarker_55
+  - first:
+      213: 3181682048860685161
+    second: WarnMarker_56
+  - first:
+      213: 3112202380945654037
+    second: WarnMarker_57
+  - first:
+      213: 2629661460276388583
+    second: WarnMarker_58
+  - first:
+      213: -7707965682272694599
+    second: WarnMarker_59
+  - first:
+      213: -3762778081297454356
+    second: WarnMarker_60
+  - first:
+      213: -6981903540765426393
+    second: WarnMarker_61
+  - first:
+      213: 8478137828208311093
+    second: WarnMarker_62
+  - first:
+      213: 7343895288995685485
+    second: WarnMarker_63
+  - first:
+      213: 3634757303446319786
+    second: WarnMarker_64
+  - first:
+      213: -2695012547829972060
+    second: WarnMarker_65
+  - first:
+      213: 5890293463645218070
+    second: WarnMarker_66
+  - first:
+      213: 3739350497480970109
+    second: WarnMarker_67
+  - first:
+      213: -8851355435283119023
+    second: WarnMarker_68
+  - first:
+      213: -6422548418564625363
+    second: WarnMarker_69
+  - first:
+      213: 6449361282769837688
+    second: WarnMarker_70
+  - first:
+      213: 199372791820441321
+    second: WarnMarker_71
+  - first:
+      213: -1349837326487333424
+    second: WarnMarker_72
+  - first:
+      213: 4569282712418342071
+    second: WarnMarker_73
+  - first:
+      213: -8775256382699635605
+    second: WarnMarker_74
+  - first:
+      213: -2418115638753234701
+    second: WarnMarker_75
+  - first:
+      213: -2618347334265092663
+    second: WarnMarker_76
+  - first:
+      213: -4771469450657171484
+    second: WarnMarker_77
+  - first:
+      213: 6905413653149270598
+    second: WarnMarker_78
+  - first:
+      213: 2860848322813096552
+    second: WarnMarker_79
+  - first:
+      213: -2428510209079158783
+    second: WarnMarker_80
+  - first:
+      213: -5859263136232967920
+    second: WarnMarker_81
+  - first:
+      213: 1232161013515063445
+    second: WarnMarker_82
+  - first:
+      213: -3899561858628550994
+    second: WarnMarker_83
+  - first:
+      213: -3882961427699895824
+    second: WarnMarker_84
+  - first:
+      213: -7072024878015577738
+    second: WarnMarker_85
+  - first:
+      213: -6424264385338112384
+    second: WarnMarker_86
+  - first:
+      213: -9098762929429701154
+    second: WarnMarker_87
+  - first:
+      213: 8032627347952153326
+    second: WarnMarker_88
+  - first:
+      213: 8813340058513539172
+    second: WarnMarker_89
+  - first:
+      213: -764695558078192806
+    second: WarnMarker_90
+  - first:
+      213: -5826723914200274245
+    second: WarnMarker_91
+  - first:
+      213: 6000175277459936954
+    second: WarnMarker_92
+  - first:
+      213: 5346792656803715452
+    second: WarnMarker_93
+  - first:
+      213: -8165719466569243282
+    second: WarnMarker_94
+  - first:
+      213: 3114637647190930752
+    second: WarnMarker_95
+  - first:
+      213: 5957735123825769034
+    second: WarnMarker_96
+  - first:
+      213: 4010652273352012372
+    second: WarnMarker_97
+  - first:
+      213: -5273902419746972448
+    second: WarnMarker_98
+  - first:
+      213: 6292824918576798191
+    second: WarnMarker_99
+  - first:
+      213: 3425675452869996574
+    second: WarnMarker_100
+  - first:
+      213: 464667539144165759
+    second: WarnMarker_101
+  - first:
+      213: 6969636458841728407
+    second: WarnMarker_102
+  - first:
+      213: 6657456518771844798
+    second: WarnMarker_103
+  - first:
+      213: 9143936492914425570
+    second: WarnMarker_104
+  - first:
+      213: -1891833441146704553
+    second: WarnMarker_105
+  - first:
+      213: -8803015318202886617
+    second: WarnMarker_106
+  - first:
+      213: -5344356543427341728
+    second: WarnMarker_107
+  - first:
+      213: -59499584162636822
+    second: WarnMarker_108
+  - first:
+      213: 5707860507442319946
+    second: WarnMarker_109
+  - first:
+      213: 251142864393838587
+    second: WarnMarker_110
+  - first:
+      213: 8971278165493345772
+    second: WarnMarker_111
+  - first:
+      213: 7988576979732317146
+    second: WarnMarker_112
+  - first:
+      213: -6419134529883241147
+    second: WarnMarker_113
+  - first:
+      213: -309864163236059890
+    second: WarnMarker_114
+  - first:
+      213: 2399305522182601646
+    second: WarnMarker_115
+  - first:
+      213: 4135045891242957067
+    second: WarnMarker_116
+  - first:
+      213: -9159748302226884391
+    second: WarnMarker_117
+  - first:
+      213: 2384792349092975850
+    second: WarnMarker_118
+  - first:
+      213: -2583395179247448236
+    second: WarnMarker_119
+  - first:
+      213: -5687128523769429154
+    second: WarnMarker_120
+  - first:
+      213: -6391421709185131920
+    second: WarnMarker_121
+  - first:
+      213: 1612808866202710201
+    second: WarnMarker_122
+  - first:
+      213: -1940600421814611354
+    second: WarnMarker_123
+  - first:
+      213: -1687605519280499539
+    second: WarnMarker_124
+  - first:
+      213: -1938080274634432109
+    second: WarnMarker_125
+  - first:
+      213: -8393297237551653861
+    second: WarnMarker_126
+  - first:
+      213: 3294283906317660092
+    second: WarnMarker_127
+  - first:
+      213: 5116680544141268684
+    second: WarnMarker_128
+  - first:
+      213: 1152344399696080347
+    second: WarnMarker_129
+  - first:
+      213: -9186613805216778119
+    second: WarnMarker_130
+  - first:
+      213: 3859164806307887072
+    second: WarnMarker_131
+  - first:
+      213: -5987079195034988894
+    second: WarnMarker_132
+  - first:
+      213: -4175813294123551407
+    second: WarnMarker_133
+  - first:
+      213: -8441767903506219391
+    second: WarnMarker_134
+  - first:
+      213: -719961305321617876
+    second: WarnMarker_135
+  - first:
+      213: -11384053231387947
+    second: WarnMarker_136
+  - first:
+      213: 9153353333574564622
+    second: WarnMarker_137
+  - first:
+      213: 8958700265299652027
+    second: WarnMarker_138
+  - first:
+      213: -5468055237603256474
+    second: WarnMarker_139
+  - first:
+      213: -6506428514541451930
+    second: WarnMarker_140
+  - first:
+      213: -2914978514773698430
+    second: WarnMarker_141
+  - first:
+      213: 4550543405736139290
+    second: WarnMarker_142
+  - first:
+      213: -64107568848367500
+    second: WarnMarker_143
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WarnMarker_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad06763bec1e60c0800000000000000
+      internalID: -4580691974432617055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_1
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 131
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ce8574885fc1610800000000000000
+      internalID: 1593418333843680377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_2
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 133
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0977379b5dbfb8f80800000000000000
+      internalID: -8103106209165117552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_3
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 122
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6acd88fb2903ed0800000000000000
+      internalID: -2436286047074867550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_4
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da165a62efb8487f0800000000000000
+      internalID: -611209725729218131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_5
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 106
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32bf29ada6ffc6d10800000000000000
+      internalID: 2120350358983342883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_6
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 109
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc0be37c76eadc40800000000000000
+      internalID: 5537992114000563440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_7
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 108
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e855645e51502560800000000000000
+      internalID: 7286913662670166242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_8
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 105
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77fc165fe3e216f0800000000000000
+      internalID: -715258773717059717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_9
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 106
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a30fd1bb6e81300800000000000000
+      internalID: 223181872890395242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_10
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 90
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3ff6374bf938a90800000000000000
+      internalID: -7312825772539907129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_11
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 100
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fadc739d2981a960800000000000000
+      internalID: 7611515674073815792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_12
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 100
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7227b281d8f0c4e90800000000000000
+      internalID: -7040235018816622041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_13
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 102
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dbb961817beaa1a0800000000000000
+      internalID: -6797361814827320365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_14
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 95
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b853d99b4c10e7c0800000000000000
+      internalID: -4044201354349815627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_15
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 98
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9db980c8d154180800000000000000
+      internalID: -9131860182146754131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_16
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 86
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324e7dcb1de689f20800000000000000
+      internalID: 3429612963338118179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_17
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1fcfb9228f5e2b0800000000000000
+      internalID: -5555761737762016772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_18
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 105
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442008e053ddd9930800000000000000
+      internalID: 4151717651451740740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_19
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 90
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc55bff5a0d3f0760800000000000000
+      internalID: 7426221425326511565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_20
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 96
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53034c9b6d661e4d0800000000000000
+      internalID: -3107089195483254731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_21
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 88
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b486340ddebe9aa00800000000000000
+      internalID: 768404618077235275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_22
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 96
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6139c452ce8463f80800000000000000
+      internalID: -8127228298468224234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_23
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 95
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58963e980dbed36e0800000000000000
+      internalID: -1856068190507669115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_24
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 94
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187d2e6bb89547220800000000000000
+      internalID: 2482707751191631745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_25
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 95
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04cf238f9727e930800000000000000
+      internalID: 4172347145836282894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_26
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 82
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06966fbb9507abd40800000000000000
+      internalID: 5600912617296521568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_27
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 74
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25822246476b30920800000000000000
+      internalID: 2955406391497599058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_28
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 84
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c96940d63b4bf30800000000000000
+      internalID: 4590491201007164513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_29
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 80
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c141e6ac61b7ea0800000000000000
+      internalID: -5874076230288663445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_30
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 59
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c6b8c32bff2b550800000000000000
+      internalID: 6175279180063403114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_31
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880fca85689074e70800000000000000
+      internalID: 9099252044743372936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_32
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 82
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4641542a6e19add0800000000000000
+      internalID: -2474413079038704054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_33
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 81
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bfcbad76e3ddcfc0800000000000000
+      internalID: -3472886750728433743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_34
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 76
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a2603a8db018440800000000000000
+      internalID: 4936239691650705962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_35
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 70
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7b7e2a2b4fa9120800000000000000
+      internalID: 2421516797739513841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_36
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 58
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49212499867156a0800000000000000
+      internalID: -6462253657032152757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_37
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f9e8ee0b8b21660800000000000000
+      internalID: 7355144211505520461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_38
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 62
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5c8e0515f363a50800000000000000
+      internalID: 6500452730638222755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_39
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 79
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047c2841f5ae37ba0800000000000000
+      internalID: -6092268176815241408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051fac03ac3414360800000000000000
+      internalID: 7152072218922119504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cf771d3f0f7b9a0800000000000000
+      internalID: -6217235830579659734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_42
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 68
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936398b92fffb7510800000000000000
+      internalID: 1548112314388526649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_43
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 61
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b229f326894030bb0800000000000000
+      internalID: -4971124511157022165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_44
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 69
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be5233ccee74c780800000000000000
+      internalID: -8663660227801751887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_45
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 35
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbc6806f9e026cd0800000000000000
+      internalID: -2566472759965725702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_46
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 68
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3465d8bea09f97c20800000000000000
+      internalID: 3204866435147716163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_47
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 73
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4d23a15110cbec0800000000000000
+      internalID: -3549961216129313549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_48
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393356ec6ff801b10800000000000000
+      internalID: 1950216928838890387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_49
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 63
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc9e1fabac9fde80800000000000000
+      internalID: -8151624539325948685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_50
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 54
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616bf076865738e50800000000000000
+      internalID: 6810416152780453398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_51
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 70
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dffea1d34b43ee0800000000000000
+      internalID: -1282201819355808435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_52
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 62
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34af76ec61f4573f0800000000000000
+      internalID: -903729190847120829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_53
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 66
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a8bf52409c8c630800000000000000
+      internalID: 3947626093044533909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_54
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 53
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d168594defcc42a90800000000000000
+      internalID: -7339516097846737379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_55
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 57
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cec992c74f9667e0800000000000000
+      internalID: -1772554272767357248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_56
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 56
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963049657fa972c20800000000000000
+      internalID: 3181682048860685161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_57
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 59
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51104698393c03b20800000000000000
+      internalID: 3112202380945654037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_58
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 53
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e22f436a2f6e7420800000000000000
+      internalID: 2629661460276388583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_59
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 62
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be0c3fec0ec70590800000000000000
+      internalID: -7707965682272694599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_60
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 56
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaa3a7654de7cbc0800000000000000
+      internalID: -3762778081297454356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_61
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 63
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d72aca8bb4b1f90800000000000000
+      internalID: -6981903540765426393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_62
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 55
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b78278f6568a570800000000000000
+      internalID: 8478137828208311093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_63
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 57
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64a0401bd1cae560800000000000000
+      internalID: 7343895288995685485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_64
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 40
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2bcac7280417230800000000000000
+      internalID: 3634757303446319786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_65
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 58
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3cf55dd54699ad0800000000000000
+      internalID: -2695012547829972060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_66
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 51
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615e06372b68eb150800000000000000
+      internalID: 5890293463645218070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_67
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 57
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f880d2777d4e330800000000000000
+      internalID: 3739350497480970109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_68
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 43
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1540a3bc02ba92580800000000000000
+      internalID: -8851355435283119023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_69
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 40
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c65becd368ed6a0800000000000000
+      internalID: -6422548418564625363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_70
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 51
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e57af9aebb08950800000000000000
+      internalID: 6449361282769837688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_71
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 47
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6d5527f7054c200800000000000000
+      internalID: 199372791820441321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_72
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 51
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d5d8227a1a644de0800000000000000
+      internalID: -1349837326487333424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_73
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b45708fa6a596f30800000000000000
+      internalID: 4569282712418342071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_74
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 46
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c753030d6083680800000000000000
+      internalID: -8775256382699635605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_75
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 37
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0fb4663a0217ed0800000000000000
+      internalID: -2418115638753234701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_76
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 39
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5c98ad8f2c9abd0800000000000000
+      internalID: -2618347334265092663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_77
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 50
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e773f0a0d558cdb0800000000000000
+      internalID: -4771469450657171484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_78
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 46
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642481f8125f4df50800000000000000
+      internalID: 6905413653149270598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862fb856466c3b720800000000000000
+      internalID: 2860848322813096552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_80
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 26
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1085d66e4d23c4ed0800000000000000
+      internalID: -2428510209079158783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_81
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 41
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011fa47a837bfaea0800000000000000
+      internalID: -5859263136232967920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_82
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 30
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59096acd9e3891110800000000000000
+      internalID: 1232161013515063445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_83
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 25
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae78cc7629f1e9c0800000000000000
+      internalID: -3899561858628550994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_84
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 37
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f177618723fc1ac0800000000000000
+      internalID: -3882961427699895824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_85
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 32
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6710827b7de1bdd90800000000000000
+      internalID: -7072024878015577738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_86
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0868ab8249d68d6a0800000000000000
+      internalID: -6424264385338112384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_87
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd99dfa253bab180800000000000000
+      internalID: -9098762929429701154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_88
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 39
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2b6c7a300a97f60800000000000000
+      internalID: 8032627347952153326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_89
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 32
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4608b6096164f4a70800000000000000
+      internalID: 8813340058513539172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_90
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 11
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a532e6301714365f0800000000000000
+      internalID: -764695558078192806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_91
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 37
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbaa1d9a871532fa0800000000000000
+      internalID: -5826723914200274245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_92
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab69413ef97e44350800000000000000
+      internalID: 6000175277459936954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_93
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 37
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79d374c79f933a40800000000000000
+      internalID: 5346792656803715452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_94
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 32
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65e5a3b8698dae80800000000000000
+      internalID: -8165719466569243282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_95
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 32
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045bfd4207a693b20800000000000000
+      internalID: 3114637647190930752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_96
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 36
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ab08997802ea250800000000000000
+      internalID: 5957735123825769034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_97
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 32
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45272c64ef2b8a730800000000000000
+      internalID: 4010652273352012372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_98
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 15
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec98ea01b55fc6b0800000000000000
+      internalID: -5273902419746972448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_99
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 28
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe91f713cea945750800000000000000
+      internalID: 6292824918576798191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_100
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e107714aca17a8f20800000000000000
+      internalID: 3425675452869996574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_101
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 30
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79c7593aa4d27600800000000000000
+      internalID: 464667539144165759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_102
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 26
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7956fdebe6f19b060800000000000000
+      internalID: 6969636458841728407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_103
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb6210d5e69046c50800000000000000
+      internalID: 6657456518771844798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_104
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee35ec2bc9c5ee70800000000000000
+      internalID: 9143936492914425570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_105
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dee36328bdeb5e0800000000000000
+      internalID: -1891833441146704553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_106
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 28
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726d13e553865d580800000000000000
+      internalID: -8803015318202886617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_107
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 18
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0629af31a0805d5b0800000000000000
+      internalID: -5344356543427341728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_108
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 32
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebd3b5817d9c2ff0800000000000000
+      internalID: -59499584162636822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_109
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 20
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a429495d3e4663f40800000000000000
+      internalID: 5707860507442319946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff9114ca1d3c7300800000000000000
+      internalID: 251142864393838587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_111
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cede27ba5f1608c70800000000000000
+      internalID: 8971278165493345772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_112
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3cec110702dde60800000000000000
+      internalID: 7988576979732317146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_113
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 9
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5458dd4b727aae6a0800000000000000
+      internalID: -6419134529883241147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_114
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 21
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e05e0bd6f2423bbf0800000000000000
+      internalID: -309864163236059890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_115
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 25
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eabb35d09ab0c4120800000000000000
+      internalID: 2399305522182601646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_116
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 13
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0999756452a26930800000000000000
+      internalID: 4135045891242957067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_117
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 10
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d877c5137902e080800000000000000
+      internalID: -9159748302226884391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_118
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae491ce910c781120800000000000000
+      internalID: 2384792349092975850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_119
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 18
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fcf7a95cfe52cd0800000000000000
+      internalID: -2583395179247448236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_120
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 16
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e534bb44db24311b0800000000000000
+      internalID: -5687128523769429154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_121
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 14
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07adc4691db1d47a0800000000000000
+      internalID: -6391421709185131920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_122
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 11
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0fc986e19d16610800000000000000
+      internalID: 1612808866202710201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_123
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66254c6b23a9115e0800000000000000
+      internalID: -1940600421814611354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_124
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 9
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da41c46b8bb6498e0800000000000000
+      internalID: -1687605519280499539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_125
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 10
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3912934324e8a15e0800000000000000
+      internalID: -1938080274634432109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_126
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 17
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c577dc1a4058b80800000000000000
+      internalID: -8393297237551653861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_127
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 15
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfa95942c5a7bd20800000000000000
+      internalID: 3294283906317660092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_128
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 10
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc651b678d9120740800000000000000
+      internalID: 5116680544141268684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_129
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 0
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddabca4023fdff00800000000000000
+      internalID: 1152344399696080347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_130
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 2
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978ba5bba67928080800000000000000
+      internalID: -9186613805216778119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_131
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7bba1d1f18e8530800000000000000
+      internalID: 3859164806307887072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_132
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 6
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aecec9613f99eca0800000000000000
+      internalID: -5987079195034988894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_133
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1557963fee78c06c0800000000000000
+      internalID: -4175813294123551407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_134
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18eb73371d0d8da80800000000000000
+      internalID: -8441767903506219391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_135
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 2
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c264740e10f2206f0800000000000000
+      internalID: -719961305321617876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_136
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 3
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daf90f834e87dff0800000000000000
+      internalID: -11384053231387947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_137
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 9
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b795f3c5e370f70800000000000000
+      internalID: 9153353333574564622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_138
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 5
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd22621d62b35c70800000000000000
+      internalID: 8958700265299652027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_139
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 4
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667917e7bb09d14b0800000000000000
+      internalID: -5468055237603256474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_140
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665c8421db584b5a0800000000000000
+      internalID: -6506428514541451930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_141
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 0
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288940b2c7aeb87d0800000000000000
+      internalID: -2914978514773698430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_142
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 0
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a16e12e17c62f30800000000000000
+      internalID: 4550543405736139290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WarnMarker_143
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 0
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470116b718e3c1ff0800000000000000
+      internalID: -64107568848367500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WarnMarker_0: -4580691974432617055
+      WarnMarker_1: 1593418333843680377
+      WarnMarker_10: -7312825772539907129
+      WarnMarker_100: 3425675452869996574
+      WarnMarker_101: 464667539144165759
+      WarnMarker_102: 6969636458841728407
+      WarnMarker_103: 6657456518771844798
+      WarnMarker_104: 9143936492914425570
+      WarnMarker_105: -1891833441146704553
+      WarnMarker_106: -8803015318202886617
+      WarnMarker_107: -5344356543427341728
+      WarnMarker_108: -59499584162636822
+      WarnMarker_109: 5707860507442319946
+      WarnMarker_11: 7611515674073815792
+      WarnMarker_110: 251142864393838587
+      WarnMarker_111: 8971278165493345772
+      WarnMarker_112: 7988576979732317146
+      WarnMarker_113: -6419134529883241147
+      WarnMarker_114: -309864163236059890
+      WarnMarker_115: 2399305522182601646
+      WarnMarker_116: 4135045891242957067
+      WarnMarker_117: -9159748302226884391
+      WarnMarker_118: 2384792349092975850
+      WarnMarker_119: -2583395179247448236
+      WarnMarker_12: -7040235018816622041
+      WarnMarker_120: -5687128523769429154
+      WarnMarker_121: -6391421709185131920
+      WarnMarker_122: 1612808866202710201
+      WarnMarker_123: -1940600421814611354
+      WarnMarker_124: -1687605519280499539
+      WarnMarker_125: -1938080274634432109
+      WarnMarker_126: -8393297237551653861
+      WarnMarker_127: 3294283906317660092
+      WarnMarker_128: 5116680544141268684
+      WarnMarker_129: 1152344399696080347
+      WarnMarker_13: -6797361814827320365
+      WarnMarker_130: -9186613805216778119
+      WarnMarker_131: 3859164806307887072
+      WarnMarker_132: -5987079195034988894
+      WarnMarker_133: -4175813294123551407
+      WarnMarker_134: -8441767903506219391
+      WarnMarker_135: -719961305321617876
+      WarnMarker_136: -11384053231387947
+      WarnMarker_137: 9153353333574564622
+      WarnMarker_138: 8958700265299652027
+      WarnMarker_139: -5468055237603256474
+      WarnMarker_14: -4044201354349815627
+      WarnMarker_140: -6506428514541451930
+      WarnMarker_141: -2914978514773698430
+      WarnMarker_142: 4550543405736139290
+      WarnMarker_143: -64107568848367500
+      WarnMarker_15: -9131860182146754131
+      WarnMarker_16: 3429612963338118179
+      WarnMarker_17: -5555761737762016772
+      WarnMarker_18: 4151717651451740740
+      WarnMarker_19: 7426221425326511565
+      WarnMarker_2: -8103106209165117552
+      WarnMarker_20: -3107089195483254731
+      WarnMarker_21: 768404618077235275
+      WarnMarker_22: -8127228298468224234
+      WarnMarker_23: -1856068190507669115
+      WarnMarker_24: 2482707751191631745
+      WarnMarker_25: 4172347145836282894
+      WarnMarker_26: 5600912617296521568
+      WarnMarker_27: 2955406391497599058
+      WarnMarker_28: 4590491201007164513
+      WarnMarker_29: -5874076230288663445
+      WarnMarker_3: -2436286047074867550
+      WarnMarker_30: 6175279180063403114
+      WarnMarker_31: 9099252044743372936
+      WarnMarker_32: -2474413079038704054
+      WarnMarker_33: -3472886750728433743
+      WarnMarker_34: 4936239691650705962
+      WarnMarker_35: 2421516797739513841
+      WarnMarker_36: -6462253657032152757
+      WarnMarker_37: 7355144211505520461
+      WarnMarker_38: 6500452730638222755
+      WarnMarker_39: -6092268176815241408
+      WarnMarker_4: -611209725729218131
+      WarnMarker_40: 7152072218922119504
+      WarnMarker_41: -6217235830579659734
+      WarnMarker_42: 1548112314388526649
+      WarnMarker_43: -4971124511157022165
+      WarnMarker_44: -8663660227801751887
+      WarnMarker_45: -2566472759965725702
+      WarnMarker_46: 3204866435147716163
+      WarnMarker_47: -3549961216129313549
+      WarnMarker_48: 1950216928838890387
+      WarnMarker_49: -8151624539325948685
+      WarnMarker_5: 2120350358983342883
+      WarnMarker_50: 6810416152780453398
+      WarnMarker_51: -1282201819355808435
+      WarnMarker_52: -903729190847120829
+      WarnMarker_53: 3947626093044533909
+      WarnMarker_54: -7339516097846737379
+      WarnMarker_55: -1772554272767357248
+      WarnMarker_56: 3181682048860685161
+      WarnMarker_57: 3112202380945654037
+      WarnMarker_58: 2629661460276388583
+      WarnMarker_59: -7707965682272694599
+      WarnMarker_6: 5537992114000563440
+      WarnMarker_60: -3762778081297454356
+      WarnMarker_61: -6981903540765426393
+      WarnMarker_62: 8478137828208311093
+      WarnMarker_63: 7343895288995685485
+      WarnMarker_64: 3634757303446319786
+      WarnMarker_65: -2695012547829972060
+      WarnMarker_66: 5890293463645218070
+      WarnMarker_67: 3739350497480970109
+      WarnMarker_68: -8851355435283119023
+      WarnMarker_69: -6422548418564625363
+      WarnMarker_7: 7286913662670166242
+      WarnMarker_70: 6449361282769837688
+      WarnMarker_71: 199372791820441321
+      WarnMarker_72: -1349837326487333424
+      WarnMarker_73: 4569282712418342071
+      WarnMarker_74: -8775256382699635605
+      WarnMarker_75: -2418115638753234701
+      WarnMarker_76: -2618347334265092663
+      WarnMarker_77: -4771469450657171484
+      WarnMarker_78: 6905413653149270598
+      WarnMarker_79: 2860848322813096552
+      WarnMarker_8: -715258773717059717
+      WarnMarker_80: -2428510209079158783
+      WarnMarker_81: -5859263136232967920
+      WarnMarker_82: 1232161013515063445
+      WarnMarker_83: -3899561858628550994
+      WarnMarker_84: -3882961427699895824
+      WarnMarker_85: -7072024878015577738
+      WarnMarker_86: -6424264385338112384
+      WarnMarker_87: -9098762929429701154
+      WarnMarker_88: 8032627347952153326
+      WarnMarker_89: 8813340058513539172
+      WarnMarker_9: 223181872890395242
+      WarnMarker_90: -764695558078192806
+      WarnMarker_91: -5826723914200274245
+      WarnMarker_92: 6000175277459936954
+      WarnMarker_93: 5346792656803715452
+      WarnMarker_94: -8165719466569243282
+      WarnMarker_95: 3114637647190930752
+      WarnMarker_96: 5957735123825769034
+      WarnMarker_97: 4010652273352012372
+      WarnMarker_98: -5273902419746972448
+      WarnMarker_99: 6292824918576798191
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

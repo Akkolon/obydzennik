@@ -12,13 +12,17 @@ namespace Obydzennik
         [SerializeField] private RhythmEngine engine;
         [SerializeField] private Transform shuttle;
         [SerializeField] private SpriteRenderer shuttleThread;
+        [SerializeField] private Sprite redThreadSprite;
+        [SerializeField] private Sprite whiteThreadSprite;
         [SerializeField] private Transform leftEdge;
         [SerializeField] private Transform rightEdge;
         [SerializeField] private Transform clothRoot;
         [SerializeField] private SpriteRenderer rowPrefab;
-        [SerializeField, Min(0.1f)] private float rowWidth = 8f;
+        [SerializeField] private Sprite redRowSprite;
+        [SerializeField] private Sprite whiteRowSprite;
         [SerializeField, Min(0.01f)] private float rowHeight = 0.14f;
         [SerializeField] private Transform beater;
+        [SerializeField] private Transform targetRing;
         [SerializeField] private Transform approachRing;
         [SerializeField, Min(1f)] private float ringStartScale = 2.5f;
         [SerializeField] private JudgementPopup popup;
@@ -67,8 +71,8 @@ namespace Obydzennik
             clothRoot.localPosition = clothStart;
             clothRoot.localScale = clothScale;
             shuttle.position = leftEdge.position;
-            shuttleThread.color = CurrentColor();
-            if (approachRing != null) approachRing.gameObject.SetActive(false);
+            ShowThread(CurrentColor());
+            HideRings();
 
             engine.NoteSpawned += OnSpawned;
             engine.NoteJudged += OnJudged;
@@ -84,23 +88,23 @@ namespace Obydzennik
             Unsubscribe();
             engine.Stop();
             popup.Hide();
-            if (approachRing != null) approachRing.gameObject.SetActive(false);
+            HideRings();
             Context.WovenRows = rows.ToArray();
         }
 
         private void Update()
         {
-            if (approachRing == null) return;
             if (!engine.IsPlaying || active.Count == 0)
             {
                 approachRing.gameObject.SetActive(false);
                 return;
             }
 
-            var progress = Mathf.Clamp01(1f - (float)(engine.TimeUntil(active[0]) / engine.ApproachTime));
+            var progress = Mathf.Max(0f, 1f - (float)(engine.TimeUntil(active[0]) / engine.ApproachTime));
+            targetRing.gameObject.SetActive(true);
             approachRing.gameObject.SetActive(true);
-            approachRing.position = shuttle.position;
-            approachRing.localScale = Vector3.one * Mathf.Lerp(ringStartScale, 1f, progress);
+            approachRing.position = targetRing.position;
+            approachRing.localScale = targetRing.localScale * Mathf.LerpUnclamped(ringStartScale, 1f, progress);
         }
 
         private void OnSpawned(RhythmNote note) => active.Add(note);
@@ -163,12 +167,13 @@ namespace Obydzennik
             var color = CurrentColor();
             rows.Add(color);
             var row = Instantiate(rowPrefab, clothRoot);
-            row.drawMode = SpriteDrawMode.Sliced;
-            row.size = new Vector2(rowWidth, rowHeight);
-            row.color = color;
+            row.drawMode = SpriteDrawMode.Simple;
+            row.sprite = IsRed(color) ? redRowSprite : whiteRowSprite;
+            row.color = Color.white;
             row.transform.localPosition = new Vector3(0f, (rows.Count - 1) * rowHeight, 0f);
-            row.transform.localScale = new Vector3(0f, 1f, 1f);
-            row.transform.DOScaleX(1f, throwDuration).SetLink(row.gameObject);
+            var scale = rowPrefab.transform.localScale;
+            row.transform.localScale = new Vector3(0f, scale.y, scale.z);
+            row.transform.DOScaleX(scale.x, throwDuration).SetLink(row.gameObject);
             rowViews.Add(row);
             clothRoot.DOLocalMoveY(clothStart.y - rows.Count * rowHeight, 0.15f).SetLink(gameObject);
 
@@ -176,13 +181,21 @@ namespace Obydzennik
             var nextColor = CurrentColor();
             if (nextColor != color)
             {
-                shuttleThread.color = nextColor;
+                ShowThread(nextColor);
                 shuttleThread.transform.DOComplete();
                 shuttleThread.transform.DOPunchScale(Vector3.one * 0.3f, 0.25f, 6, 0.5f).SetLink(shuttleThread.gameObject);
             }
 
             if (rows.Count >= Level.rowsToWeave) StartCoroutine(Finish());
         }
+
+        private void ShowThread(Color color)
+        {
+            shuttleThread.sprite = IsRed(color) ? redThreadSprite : whiteThreadSprite;
+            shuttleThread.color = Color.white;
+        }
+
+        private static bool IsRed(Color color) => color.r - color.g > 0.3f;
 
         private Color CurrentColor() =>
             Level.stripePattern is { Length: > 0 } pattern ? pattern[patternIndex % pattern.Length] : Color.white;
@@ -195,6 +208,7 @@ namespace Obydzennik
             finishing = true;
             Unsubscribe();
             engine.Stop();
+            HideRings();
             Context.WovenRows = rows.ToArray();
             AudioManager.PlaySfx(Sfx.StageComplete);
             yield return new WaitForSeconds(0.4f);
@@ -204,6 +218,12 @@ namespace Obydzennik
             if (rollTarget != null) sequence.Join(clothRoot.DOMove(rollTarget.position, 0.5f));
             yield return sequence.WaitForCompletion();
             Complete();
+        }
+
+        private void HideRings()
+        {
+            targetRing.gameObject.SetActive(false);
+            approachRing.gameObject.SetActive(false);
         }
 
         private void Unsubscribe()

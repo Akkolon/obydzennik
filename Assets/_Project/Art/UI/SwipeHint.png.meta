@@ -1,0 +1,2719 @@
+fileFormatVersion: 2
+guid: 624ed908cae737746844ed348685fd86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4552434161172933919
+    second: SwipeHint_0
+  - first:
+      213: -9213511367418577474
+    second: SwipeHint_1
+  - first:
+      213: -595459531621891802
+    second: SwipeHint_2
+  - first:
+      213: 7343813388291901556
+    second: SwipeHint_3
+  - first:
+      213: 78522902704590942
+    second: SwipeHint_4
+  - first:
+      213: 2799443035510405182
+    second: SwipeHint_5
+  - first:
+      213: -8949293037318447084
+    second: SwipeHint_6
+  - first:
+      213: -5813237324432545211
+    second: SwipeHint_7
+  - first:
+      213: -537028959711650526
+    second: SwipeHint_8
+  - first:
+      213: 3092298729239636525
+    second: SwipeHint_9
+  - first:
+      213: 6166101553594917100
+    second: SwipeHint_10
+  - first:
+      213: -8314626193978463231
+    second: SwipeHint_11
+  - first:
+      213: 4564711867091521105
+    second: SwipeHint_12
+  - first:
+      213: 3330139902913302889
+    second: SwipeHint_13
+  - first:
+      213: 7209770260456619730
+    second: SwipeHint_14
+  - first:
+      213: 5906891186530034790
+    second: SwipeHint_15
+  - first:
+      213: -2241007738497858232
+    second: SwipeHint_16
+  - first:
+      213: 5763337808290051083
+    second: SwipeHint_17
+  - first:
+      213: 574113627243216092
+    second: SwipeHint_18
+  - first:
+      213: 7999317006317788927
+    second: SwipeHint_19
+  - first:
+      213: 8138909319550016792
+    second: SwipeHint_20
+  - first:
+      213: -5677360782783248653
+    second: SwipeHint_21
+  - first:
+      213: 4000813080780834664
+    second: SwipeHint_22
+  - first:
+      213: 2371081311048295681
+    second: SwipeHint_23
+  - first:
+      213: -828565939875597909
+    second: SwipeHint_24
+  - first:
+      213: -7160927405535264767
+    second: SwipeHint_25
+  - first:
+      213: 3377298445022441256
+    second: SwipeHint_26
+  - first:
+      213: -207223106508928297
+    second: SwipeHint_27
+  - first:
+      213: 7208192892745990092
+    second: SwipeHint_28
+  - first:
+      213: 8277363806888800441
+    second: SwipeHint_29
+  - first:
+      213: -2959828425910863962
+    second: SwipeHint_30
+  - first:
+      213: -6635843963373758385
+    second: SwipeHint_31
+  - first:
+      213: 1844359180603055719
+    second: SwipeHint_32
+  - first:
+      213: -3007785622493152343
+    second: SwipeHint_33
+  - first:
+      213: -371332367581466771
+    second: SwipeHint_34
+  - first:
+      213: -7816954597655627699
+    second: SwipeHint_35
+  - first:
+      213: -3409712027982896613
+    second: SwipeHint_36
+  - first:
+      213: 305147185134265085
+    second: SwipeHint_37
+  - first:
+      213: -913910391149765764
+    second: SwipeHint_38
+  - first:
+      213: -7235055222648052591
+    second: SwipeHint_39
+  - first:
+      213: -3385634715150817489
+    second: SwipeHint_40
+  - first:
+      213: -1602769077617808395
+    second: SwipeHint_41
+  - first:
+      213: 811263638399181634
+    second: SwipeHint_42
+  - first:
+      213: 8650228870940920085
+    second: SwipeHint_43
+  - first:
+      213: 6157836616419411097
+    second: SwipeHint_44
+  - first:
+      213: -947050853069744196
+    second: SwipeHint_45
+  - first:
+      213: -709221846029977951
+    second: SwipeHint_46
+  - first:
+      213: -9124203206770438371
+    second: SwipeHint_47
+  - first:
+      213: -4195288570236450853
+    second: SwipeHint_48
+  - first:
+      213: 1760732643321035748
+    second: SwipeHint_49
+  - first:
+      213: 2465244923015613948
+    second: SwipeHint_50
+  - first:
+      213: -1218081115973196856
+    second: SwipeHint_51
+  - first:
+      213: 6565502794513825861
+    second: SwipeHint_52
+  - first:
+      213: -51497386345668020
+    second: SwipeHint_53
+  - first:
+      213: 2719463222967762694
+    second: SwipeHint_54
+  - first:
+      213: 4976909392022063629
+    second: SwipeHint_55
+  - first:
+      213: -5311373868834891449
+    second: SwipeHint_56
+  - first:
+      213: 413279613127856233
+    second: SwipeHint_57
+  - first:
+      213: -4238889223320344047
+    second: SwipeHint_58
+  - first:
+      213: 8580769931595508387
+    second: SwipeHint_59
+  - first:
+      213: -7112324544787613540
+    second: SwipeHint_60
+  - first:
+      213: -756856607302921609
+    second: SwipeHint_61
+  - first:
+      213: 7006801593706947462
+    second: SwipeHint_62
+  - first:
+      213: 1376534809825264124
+    second: SwipeHint_63
+  - first:
+      213: -4519946455896340615
+    second: SwipeHint_64
+  - first:
+      213: -1681241398485925160
+    second: SwipeHint_65
+  - first:
+      213: 8171356680518952556
+    second: SwipeHint_66
+  - first:
+      213: -5325031606041510586
+    second: SwipeHint_67
+  - first:
+      213: -5598420508921793316
+    second: SwipeHint_68
+  - first:
+      213: 5042276680402793258
+    second: SwipeHint_69
+  - first:
+      213: 6451825755587449542
+    second: SwipeHint_70
+  - first:
+      213: -1365099074801356133
+    second: SwipeHint_71
+  - first:
+      213: 7978306312027553783
+    second: SwipeHint_72
+  - first:
+      213: -5503543726280972661
+    second: SwipeHint_73
+  - first:
+      213: 3294980111817038759
+    second: SwipeHint_74
+  - first:
+      213: 8173825267465163213
+    second: SwipeHint_75
+  - first:
+      213: -6401102979964196678
+    second: SwipeHint_76
+  - first:
+      213: 1921366264785338639
+    second: SwipeHint_77
+  - first:
+      213: -5673244758405107898
+    second: SwipeHint_78
+  - first:
+      213: -4019429633056435900
+    second: SwipeHint_79
+  - first:
+      213: -7936826780618213787
+    second: SwipeHint_80
+  - first:
+      213: 8913863236194522704
+    second: SwipeHint_81
+  - first:
+      213: 9124966369595900991
+    second: SwipeHint_82
+  - first:
+      213: -365315345701451357
+    second: SwipeHint_83
+  - first:
+      213: -7233408258691935704
+    second: SwipeHint_84
+  - first:
+      213: -5072079995031161260
+    second: SwipeHint_85
+  - first:
+      213: 5413518201632443965
+    second: SwipeHint_86
+  - first:
+      213: 4791093443776876426
+    second: SwipeHint_87
+  - first:
+      213: -214994171452189181
+    second: SwipeHint_88
+  - first:
+      213: 756768432026435649
+    second: SwipeHint_89
+  - first:
+      213: 2582101297989363205
+    second: SwipeHint_90
+  - first:
+      213: 1703867740067569853
+    second: SwipeHint_91
+  - first:
+      213: 7596103049435046505
+    second: SwipeHint_92
+  - first:
+      213: -3627918364693931678
+    second: SwipeHint_93
+  - first:
+      213: -5551592591149293976
+    second: SwipeHint_94
+  - first:
+      213: 8902191624998704668
+    second: SwipeHint_95
+  - first:
+      213: -5670172864959645345
+    second: SwipeHint_96
+  - first:
+      213: -9210874125051640268
+    second: SwipeHint_97
+  - first:
+      213: 2194811849627550831
+    second: SwipeHint_98
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SwipeHint_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e21fef004182d0c0800000000000000
+      internalID: -4552434161172933919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 91
+        height: 662
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdfdf20a38032080800000000000000
+      internalID: -9213511367418577474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_2
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1019
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6218e8bf5b08cb7f0800000000000000
+      internalID: -595459531621891802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_3
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 906
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47885e11e577ae560800000000000000
+      internalID: 7343813388291901556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 896
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50907af928f61100800000000000000
+      internalID: 78522902704590942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_5
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 896
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f984db9e99d620800000000000000
+      internalID: 2799443035510405182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_6
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 896
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410e1cfd569bdc380800000000000000
+      internalID: -8949293037318447084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_7
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 880
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54ae72a047b335fa0800000000000000
+      internalID: -5813237324432545211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_8
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 866
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d1a46a1071c88f0800000000000000
+      internalID: -537028959711650526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_9
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 865
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a68bf7f4d0aea20800000000000000
+      internalID: 3092298729239636525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_10
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 864
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0620f81b4629550800000000000000
+      internalID: 6166101553594917100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_11
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 865
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c61c387838c9c80800000000000000
+      internalID: -8314626193978463231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_12
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 831
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e000c124d195f30800000000000000
+      internalID: 4564711867091521105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_13
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 753
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961508d0998073e20800000000000000
+      internalID: 3330139902913302889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_14
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 739
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de31b65adf3e0460800000000000000
+      internalID: 7209770260456619730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_15
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 736
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6642204fc3e79f150800000000000000
+      internalID: 5906891186530034790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_16
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 712
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8450fefc55756e0e0800000000000000
+      internalID: -2241007738497858232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_17
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 722
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04f4bf733d7bff40800000000000000
+      internalID: 5763337808290051083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 718
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdcfa8c5d49a7f700800000000000000
+      internalID: 574113627243216092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_19
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 714
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe105f5f68430f60800000000000000
+      internalID: 7999317006317788927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_20
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 704
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d15e287e633f070800000000000000
+      internalID: 8138909319550016792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_21
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 705
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f68870b276f531b0800000000000000
+      internalID: -5677360782783248653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_22
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 701
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8678dacbc4eb58730800000000000000
+      internalID: 4000813080780834664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_23
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 689
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105e99ec3e5c7e020800000000000000
+      internalID: 2371081311048295681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_24
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 696
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba13ab8eaa75084f0800000000000000
+      internalID: -828565939875597909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_25
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 686
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10006b207764f9c90800000000000000
+      internalID: -7160927405535264767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_26
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 696
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82faa04ca039ede20800000000000000
+      internalID: 3377298445022441256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 695
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da484bbeabcf1df0800000000000000
+      internalID: -207223106508928297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_28
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 695
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfbe9cce35a80460800000000000000
+      internalID: 7208192892745990092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_29
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 687
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0384ae68a1fd270800000000000000
+      internalID: 8277363806888800441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_30
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 628
+        width: 56
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7ba7d7ab39ce6d0800000000000000
+      internalID: -2959828425910863962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_31
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 642
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48df22d21fb8e3a0800000000000000
+      internalID: -6635843963373758385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_32
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 646
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e531627ea789910800000000000000
+      internalID: 1844359180603055719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_33
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 620
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abb4ca89e23246d0800000000000000
+      internalID: -3007785622493152343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_34
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 628
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fa3b8dd23c8daf0800000000000000
+      internalID: -371332367581466771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_35
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 631
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48316d9539948390800000000000000
+      internalID: -7816954597655627699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_36
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 621
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12e3b9d9f44ea0d0800000000000000
+      internalID: -3409712027982896613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_37
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 620
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df263268fb91c3400800000000000000
+      internalID: 305147185134265085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_38
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 588
+        width: 42
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bdaf267532153f0800000000000000
+      internalID: -913910391149765764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_39
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 623
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1946ab3ab9be79b90800000000000000
+      internalID: -7235055222648052591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_40
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 586
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2764381a2fc301d0800000000000000
+      internalID: -3385634715150817489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_41
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 613
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb2c970402d1c9e0800000000000000
+      internalID: -1602769077617808395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_42
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 604
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24369f91bff224b00800000000000000
+      internalID: 811263638399181634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_43
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 606
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5190346c359cb0870800000000000000
+      internalID: 8650228870940920085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_44
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 606
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994829ae6c7057550800000000000000
+      internalID: 6157836616419411097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_45
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 597
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb71c8e44466bd2f0800000000000000
+      internalID: -947050853069744196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_46
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 589
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6bf681d765826f0800000000000000
+      internalID: -709221846029977951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_47
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 584
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fc7f98681506180800000000000000
+      internalID: -9124203206770438371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_48
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 595
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7ccc0e54757c5c0800000000000000
+      internalID: -4195288570236450853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_49
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 578
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebb595a2016f6810800000000000000
+      internalID: 1760732643321035748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_50
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 583
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd4ea0323f463220800000000000000
+      internalID: 2465244923015613948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_51
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 570
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c36ecebda1881fe0800000000000000
+      internalID: -1218081115973196856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_52
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 584
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540c4de810a5d1b50800000000000000
+      internalID: 6565502794513825861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_53
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 573
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c426104666b094ff0800000000000000
+      internalID: -51497386345668020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_54
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 581
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60f7bb894697db520800000000000000
+      internalID: 2719463222967762694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_55
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 580
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ac7c629b8811540800000000000000
+      internalID: 4976909392022063629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_56
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 576
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749ddce6b953a46b0800000000000000
+      internalID: -5311373868834891449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_57
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 562
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96095655e934cb500800000000000000
+      internalID: 413279613127856233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_58
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 576
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a62c1c5b07c25c0800000000000000
+      internalID: -4238889223320344047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_59
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 565
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa6a183ac4051770800000000000000
+      internalID: 8580769931595508387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_60
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 560
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9874ac5282fb4d90800000000000000
+      internalID: -7112324544787613540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_61
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 539
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7725dc7fcea1f75f0800000000000000
+      internalID: -756856607302921609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_62
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 549
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6832b840de82d3160800000000000000
+      internalID: 7006801593706947462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_63
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 556
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf14898cd1f6a1310800000000000000
+      internalID: 1376534809825264124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_64
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 520
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977438465ace541c0800000000000000
+      internalID: -4519946455896340615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_65
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 530
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2c09d0bd70ba8e0800000000000000
+      internalID: -1681241398485925160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_66
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 516
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66e8537b9d766170800000000000000
+      internalID: 8171356680518952556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_67
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 512
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64dfa20b7ffa916b0800000000000000
+      internalID: -5325031606041510586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_68
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 454
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd47476753a6e42b0800000000000000
+      internalID: -5598420508921793316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_69
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 226
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23f4aafce3c9f540800000000000000
+      internalID: 5042276680402793258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_70
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 196
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2918a675d798950800000000000000
+      internalID: 6451825755587449542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_71
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 156
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b923043cf913e0de0800000000000000
+      internalID: -1365099074801356133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_72
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 170
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ffb8a5e153a8be60800000000000000
+      internalID: 7978306312027553783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_73
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 176
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b866135d32c7f93b0800000000000000
+      internalID: -5503543726280972661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_74
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 162
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abd4d244fe1abd20800000000000000
+      internalID: 3294980111817038759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_75
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 162
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc19f5326c24f6170800000000000000
+      internalID: 8173825267465163213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_76
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 145
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab82a8411c6ba27a0800000000000000
+      internalID: -6401102979964196678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_77
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 124
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0103ff10701aaa10800000000000000
+      internalID: 1921366264785338639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_78
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 133
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64faa6b43f59441b0800000000000000
+      internalID: -5673244758405107898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_79
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 129
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4411ef96b0e1838c0800000000000000
+      internalID: -4019429633056435900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_80
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 113
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566b179181abad190800000000000000
+      internalID: -7936826780618213787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_81
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 111
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056d9c9b26764bb70800000000000000
+      internalID: 8913863236194522704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_82
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 117
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f344627219462ae70800000000000000
+      internalID: 9124966369595900991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_83
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 118
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9477ce0a32eeaf0800000000000000
+      internalID: -365315345701451357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_84
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 95
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8225a415385cd9b90800000000000000
+      internalID: -7233408258691935704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_85
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 106
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4567dc71e1a5c99b0800000000000000
+      internalID: -5072079995031161260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_86
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 107
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ec9615f1ea02b40800000000000000
+      internalID: 5413518201632443965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_87
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 98
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f06025a126d7240800000000000000
+      internalID: 4791093443776876426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_88
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 88
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30610dda0ff240df0800000000000000
+      internalID: -214994171452189181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_89
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1404a2021e4908a00800000000000000
+      internalID: 756768432026435649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_90
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 80
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5062bb0337775d320800000000000000
+      internalID: 2582101297989363205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_91
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 70
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0a9fe9eaa55a710800000000000000
+      internalID: 1703867740067569853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_92
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 63
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96266d24a77ca6960800000000000000
+      internalID: 7596103049435046505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_93
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 64
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2695d46087b07adc0800000000000000
+      internalID: -3627918364693931678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_94
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 32
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e1bd2b3f7c4f2b0800000000000000
+      internalID: -5551592591149293976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_95
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c16518afd10fa8b70800000000000000
+      internalID: 8902191624998704668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_96
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 31
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59750932df7f41b0800000000000000
+      internalID: -5670172864959645345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_97
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 24
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436c579d8c66c2080800000000000000
+      internalID: -9210874125051640268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SwipeHint_98
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 0
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f644ed5afb9857e10800000000000000
+      internalID: 2194811849627550831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SwipeHint_0: -4552434161172933919
+      SwipeHint_1: -9213511367418577474
+      SwipeHint_10: 6166101553594917100
+      SwipeHint_11: -8314626193978463231
+      SwipeHint_12: 4564711867091521105
+      SwipeHint_13: 3330139902913302889
+      SwipeHint_14: 7209770260456619730
+      SwipeHint_15: 5906891186530034790
+      SwipeHint_16: -2241007738497858232
+      SwipeHint_17: 5763337808290051083
+      SwipeHint_18: 574113627243216092
+      SwipeHint_19: 7999317006317788927
+      SwipeHint_2: -595459531621891802
+      SwipeHint_20: 8138909319550016792
+      SwipeHint_21: -5677360782783248653
+      SwipeHint_22: 4000813080780834664
+      SwipeHint_23: 2371081311048295681
+      SwipeHint_24: -828565939875597909
+      SwipeHint_25: -7160927405535264767
+      SwipeHint_26: 3377298445022441256
+      SwipeHint_27: -207223106508928297
+      SwipeHint_28: 7208192892745990092
+      SwipeHint_29: 8277363806888800441
+      SwipeHint_3: 7343813388291901556
+      SwipeHint_30: -2959828425910863962
+      SwipeHint_31: -6635843963373758385
+      SwipeHint_32: 1844359180603055719
+      SwipeHint_33: -3007785622493152343
+      SwipeHint_34: -371332367581466771
+      SwipeHint_35: -7816954597655627699
+      SwipeHint_36: -3409712027982896613
+      SwipeHint_37: 305147185134265085
+      SwipeHint_38: -913910391149765764
+      SwipeHint_39: -7235055222648052591
+      SwipeHint_4: 78522902704590942
+      SwipeHint_40: -3385634715150817489
+      SwipeHint_41: -1602769077617808395
+      SwipeHint_42: 811263638399181634
+      SwipeHint_43: 8650228870940920085
+      SwipeHint_44: 6157836616419411097
+      SwipeHint_45: -947050853069744196
+      SwipeHint_46: -709221846029977951
+      SwipeHint_47: -9124203206770438371
+      SwipeHint_48: -4195288570236450853
+      SwipeHint_49: 1760732643321035748
+      SwipeHint_5: 2799443035510405182
+      SwipeHint_50: 2465244923015613948
+      SwipeHint_51: -1218081115973196856
+      SwipeHint_52: 6565502794513825861
+      SwipeHint_53: -51497386345668020
+      SwipeHint_54: 2719463222967762694
+      SwipeHint_55: 4976909392022063629
+      SwipeHint_56: -5311373868834891449
+      SwipeHint_57: 413279613127856233
+      SwipeHint_58: -4238889223320344047
+      SwipeHint_59: 8580769931595508387
+      SwipeHint_6: -8949293037318447084
+      SwipeHint_60: -7112324544787613540
+      SwipeHint_61: -756856607302921609
+      SwipeHint_62: 7006801593706947462
+      SwipeHint_63: 1376534809825264124
+      SwipeHint_64: -4519946455896340615
+      SwipeHint_65: -1681241398485925160
+      SwipeHint_66: 8171356680518952556
+      SwipeHint_67: -5325031606041510586
+      SwipeHint_68: -5598420508921793316
+      SwipeHint_69: 5042276680402793258
+      SwipeHint_7: -5813237324432545211
+      SwipeHint_70: 6451825755587449542
+      SwipeHint_71: -1365099074801356133
+      SwipeHint_72: 7978306312027553783
+      SwipeHint_73: -5503543726280972661
+      SwipeHint_74: 3294980111817038759
+      SwipeHint_75: 8173825267465163213
+      SwipeHint_76: -6401102979964196678
+      SwipeHint_77: 1921366264785338639
+      SwipeHint_78: -5673244758405107898
+      SwipeHint_79: -4019429633056435900
+      SwipeHint_8: -537028959711650526
+      SwipeHint_80: -7936826780618213787
+      SwipeHint_81: 8913863236194522704
+      SwipeHint_82: 9124966369595900991
+      SwipeHint_83: -365315345701451357
+      SwipeHint_84: -7233408258691935704
+      SwipeHint_85: -5072079995031161260
+      SwipeHint_86: 5413518201632443965
+      SwipeHint_87: 4791093443776876426
+      SwipeHint_88: -214994171452189181
+      SwipeHint_89: 756768432026435649
+      SwipeHint_9: 3092298729239636525
+      SwipeHint_90: 2582101297989363205
+      SwipeHint_91: 1703867740067569853
+      SwipeHint_92: 7596103049435046505
+      SwipeHint_93: -3627918364693931678
+      SwipeHint_94: -5551592591149293976
+      SwipeHint_95: 8902191624998704668
+      SwipeHint_96: -5670172864959645345
+      SwipeHint_97: -9210874125051640268
+      SwipeHint_98: 2194811849627550831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

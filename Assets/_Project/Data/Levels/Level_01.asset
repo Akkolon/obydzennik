@@ -23,7 +23,7 @@ MonoBehaviour:
   - fact.together
   - fact.flax
   - fact.red
-  hutBackground: {fileID: 21300000, guid: b2964d235cac3564eb4d3a35852db4a9, type: 3}
+  hutBackground: {fileID: -8635233584502960418, guid: dcfd62492d6a9d44f9a009d1e7564cff, type: 3}
   clutterLayout: {fileID: 0}
   overrideDifficulty: 0
   difficulty: 0
@@ -33,8 +33,4 @@ MonoBehaviour:
   rowsToWeave: 24
   stripePattern:
   - {r: 1, g: 1, b: 1, a: 1}
-  - {r: 1, g: 1, b: 1, a: 1}
-  - {r: 1, g: 1, b: 1, a: 1}
-  - {r: 1, g: 1, b: 1, a: 1}
-  - {r: 0.75, g: 0.1, b: 0.1, a: 1}
-  - {r: 0.75, g: 0.1, b: 0.1, a: 1}
+  - {r: 1, g: 0, b: 0, a: 1}

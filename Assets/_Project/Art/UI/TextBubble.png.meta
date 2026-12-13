@@ -1,0 +1,5241 @@
+fileFormatVersion: 2
+guid: 2300604cddf4dcb46825c76c20281d53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6500167644975341284
+    second: TextBubble_0
+  - first:
+      213: 2336563320270688246
+    second: TextBubble_1
+  - first:
+      213: 1753182177219515238
+    second: TextBubble_2
+  - first:
+      213: 6454559462523034489
+    second: TextBubble_3
+  - first:
+      213: -8001463399579987833
+    second: TextBubble_4
+  - first:
+      213: -4063330857735631428
+    second: TextBubble_5
+  - first:
+      213: 6683706734166583308
+    second: TextBubble_6
+  - first:
+      213: -5911435734396418354
+    second: TextBubble_7
+  - first:
+      213: 555389293497638604
+    second: TextBubble_8
+  - first:
+      213: 231073115849434914
+    second: TextBubble_9
+  - first:
+      213: 6968664570504542336
+    second: TextBubble_10
+  - first:
+      213: 5299280673820364199
+    second: TextBubble_11
+  - first:
+      213: -8736627528867884526
+    second: TextBubble_12
+  - first:
+      213: -2128494904477083344
+    second: TextBubble_13
+  - first:
+      213: -4440914793013709204
+    second: TextBubble_14
+  - first:
+      213: -1519050427330754455
+    second: TextBubble_15
+  - first:
+      213: 1856117392288583276
+    second: TextBubble_16
+  - first:
+      213: -8110454806891233335
+    second: TextBubble_17
+  - first:
+      213: -4684107072317823689
+    second: TextBubble_18
+  - first:
+      213: -5398085843900400783
+    second: TextBubble_19
+  - first:
+      213: 7658837342981788244
+    second: TextBubble_20
+  - first:
+      213: 87497035839870132
+    second: TextBubble_21
+  - first:
+      213: 8750515256252410871
+    second: TextBubble_22
+  - first:
+      213: 4428156154171603344
+    second: TextBubble_23
+  - first:
+      213: -7341017872012296442
+    second: TextBubble_24
+  - first:
+      213: 3090609758648638323
+    second: TextBubble_25
+  - first:
+      213: -7628113630915000306
+    second: TextBubble_26
+  - first:
+      213: 4260839737863267536
+    second: TextBubble_27
+  - first:
+      213: -8247721990256655468
+    second: TextBubble_28
+  - first:
+      213: -3780259709844399317
+    second: TextBubble_29
+  - first:
+      213: -3653792809685492721
+    second: TextBubble_30
+  - first:
+      213: 8659773192644406477
+    second: TextBubble_31
+  - first:
+      213: 4435204104141034390
+    second: TextBubble_32
+  - first:
+      213: 1472642387702688950
+    second: TextBubble_33
+  - first:
+      213: 5312891460528505547
+    second: TextBubble_34
+  - first:
+      213: -6106230626612192204
+    second: TextBubble_35
+  - first:
+      213: 4821118149493855143
+    second: TextBubble_36
+  - first:
+      213: 1806869960076324717
+    second: TextBubble_37
+  - first:
+      213: -2587722697575751855
+    second: TextBubble_38
+  - first:
+      213: -1818861646526823353
+    second: TextBubble_39
+  - first:
+      213: -7411147662711762139
+    second: TextBubble_40
+  - first:
+      213: -6469484582011285322
+    second: TextBubble_41
+  - first:
+      213: -2975775780003617620
+    second: TextBubble_42
+  - first:
+      213: 2081301794007251368
+    second: TextBubble_43
+  - first:
+      213: 4295991789384439487
+    second: TextBubble_44
+  - first:
+      213: -1782164899675930197
+    second: TextBubble_45
+  - first:
+      213: -897576598668115176
+    second: TextBubble_46
+  - first:
+      213: 6145534300608372911
+    second: TextBubble_47
+  - first:
+      213: -7359867622134114042
+    second: TextBubble_48
+  - first:
+      213: -2900270901019735154
+    second: TextBubble_49
+  - first:
+      213: -4853925596879784657
+    second: TextBubble_50
+  - first:
+      213: 714340596713270182
+    second: TextBubble_51
+  - first:
+      213: -5574738097927240015
+    second: TextBubble_52
+  - first:
+      213: 1976595734417005942
+    second: TextBubble_53
+  - first:
+      213: -8209461181970538408
+    second: TextBubble_54
+  - first:
+      213: 3638108738940194315
+    second: TextBubble_55
+  - first:
+      213: -7109592065658599613
+    second: TextBubble_56
+  - first:
+      213: -1157444376745611250
+    second: TextBubble_57
+  - first:
+      213: -8297098813510015259
+    second: TextBubble_58
+  - first:
+      213: 4071379606352950868
+    second: TextBubble_59
+  - first:
+      213: -2842411688562807285
+    second: TextBubble_60
+  - first:
+      213: -2437387601838642594
+    second: TextBubble_61
+  - first:
+      213: 7440136777687498101
+    second: TextBubble_62
+  - first:
+      213: 800404409743688740
+    second: TextBubble_63
+  - first:
+      213: -3467696359902221956
+    second: TextBubble_64
+  - first:
+      213: 3749066627614600079
+    second: TextBubble_65
+  - first:
+      213: -4151909216724064918
+    second: TextBubble_66
+  - first:
+      213: -6114285377416003616
+    second: TextBubble_67
+  - first:
+      213: -2200437829622257052
+    second: TextBubble_68
+  - first:
+      213: 1178468793729479303
+    second: TextBubble_69
+  - first:
+      213: -1919926032300096504
+    second: TextBubble_70
+  - first:
+      213: -2093371960217142155
+    second: TextBubble_71
+  - first:
+      213: -5007419993459207223
+    second: TextBubble_72
+  - first:
+      213: -4749166187951252263
+    second: TextBubble_73
+  - first:
+      213: -918192338690128777
+    second: TextBubble_74
+  - first:
+      213: 17070966434965506
+    second: TextBubble_75
+  - first:
+      213: 5711680886382706713
+    second: TextBubble_76
+  - first:
+      213: 8700298925645325963
+    second: TextBubble_77
+  - first:
+      213: -8164831408860071346
+    second: TextBubble_78
+  - first:
+      213: 4565804157761479638
+    second: TextBubble_79
+  - first:
+      213: -210416098339353425
+    second: TextBubble_80
+  - first:
+      213: -4302316202523972604
+    second: TextBubble_81
+  - first:
+      213: -7245840436357045694
+    second: TextBubble_82
+  - first:
+      213: -1465398689918821227
+    second: TextBubble_83
+  - first:
+      213: -6978350545508590024
+    second: TextBubble_84
+  - first:
+      213: -7553908640561258029
+    second: TextBubble_85
+  - first:
+      213: 4027646308131151550
+    second: TextBubble_86
+  - first:
+      213: -8163499974662404975
+    second: TextBubble_87
+  - first:
+      213: 4569469387272000250
+    second: TextBubble_88
+  - first:
+      213: 2874547169552409671
+    second: TextBubble_89
+  - first:
+      213: -6359234493990934616
+    second: TextBubble_90
+  - first:
+      213: -3205973764763408524
+    second: TextBubble_91
+  - first:
+      213: 1983430152098831015
+    second: TextBubble_92
+  - first:
+      213: -5803297212734660767
+    second: TextBubble_93
+  - first:
+      213: -6079980675634293536
+    second: TextBubble_94
+  - first:
+      213: 5779236310130539862
+    second: TextBubble_95
+  - first:
+      213: 8608459225751310013
+    second: TextBubble_96
+  - first:
+      213: -7090465890961740723
+    second: TextBubble_97
+  - first:
+      213: -7539482894776852304
+    second: TextBubble_98
+  - first:
+      213: -5258503904265721291
+    second: TextBubble_99
+  - first:
+      213: -1796206076205970704
+    second: TextBubble_100
+  - first:
+      213: -1394604928479114550
+    second: TextBubble_101
+  - first:
+      213: -7035245766132588727
+    second: TextBubble_102
+  - first:
+      213: 8908984952477206716
+    second: TextBubble_103
+  - first:
+      213: 6744831751790428860
+    second: TextBubble_104
+  - first:
+      213: 1952650515542213696
+    second: TextBubble_105
+  - first:
+      213: 1152774045391032461
+    second: TextBubble_106
+  - first:
+      213: -580169229138095130
+    second: TextBubble_107
+  - first:
+      213: 8041618445886537613
+    second: TextBubble_108
+  - first:
+      213: -3400772140624951882
+    second: TextBubble_109
+  - first:
+      213: 6198387680352321112
+    second: TextBubble_110
+  - first:
+      213: 3824663221408654009
+    second: TextBubble_111
+  - first:
+      213: -832810103924643968
+    second: TextBubble_112
+  - first:
+      213: 825193760769538936
+    second: TextBubble_113
+  - first:
+      213: 144180315094890652
+    second: TextBubble_114
+  - first:
+      213: -152890150813101532
+    second: TextBubble_115
+  - first:
+      213: 636836798935409941
+    second: TextBubble_116
+  - first:
+      213: -859376477129175129
+    second: TextBubble_117
+  - first:
+      213: -1800826399010773586
+    second: TextBubble_118
+  - first:
+      213: 3979546999523036020
+    second: TextBubble_119
+  - first:
+      213: 4637932673879832363
+    second: TextBubble_120
+  - first:
+      213: 5903975234994904749
+    second: TextBubble_121
+  - first:
+      213: 4542468652859666286
+    second: TextBubble_122
+  - first:
+      213: 4456805022303080788
+    second: TextBubble_123
+  - first:
+      213: 7070534009490061911
+    second: TextBubble_124
+  - first:
+      213: 8294245902700514411
+    second: TextBubble_125
+  - first:
+      213: 3679035860871347483
+    second: TextBubble_126
+  - first:
+      213: -2091052669056059597
+    second: TextBubble_127
+  - first:
+      213: 8200911581237295457
+    second: TextBubble_128
+  - first:
+      213: 5807861080839463679
+    second: TextBubble_129
+  - first:
+      213: -6958789002269236910
+    second: TextBubble_130
+  - first:
+      213: 4538382721384593625
+    second: TextBubble_131
+  - first:
+      213: -8396310837751449976
+    second: TextBubble_132
+  - first:
+      213: 6261726471435018934
+    second: TextBubble_133
+  - first:
+      213: 4338240808990448120
+    second: TextBubble_134
+  - first:
+      213: 1067402969451365813
+    second: TextBubble_135
+  - first:
+      213: 7942122737266215915
+    second: TextBubble_136
+  - first:
+      213: -6153327446643538041
+    second: TextBubble_137
+  - first:
+      213: -1873060415670163755
+    second: TextBubble_138
+  - first:
+      213: -1511428033037574869
+    second: TextBubble_139
+  - first:
+      213: 4820828710889871471
+    second: TextBubble_140
+  - first:
+      213: -5424322655823895114
+    second: TextBubble_141
+  - first:
+      213: -4749083036694317990
+    second: TextBubble_142
+  - first:
+      213: -2637572686687883477
+    second: TextBubble_143
+  - first:
+      213: -3702110958585953133
+    second: TextBubble_144
+  - first:
+      213: 2754833590025114304
+    second: TextBubble_145
+  - first:
+      213: -2197346343675736281
+    second: TextBubble_146
+  - first:
+      213: 447030800447993034
+    second: TextBubble_147
+  - first:
+      213: 1315946659738158609
+    second: TextBubble_148
+  - first:
+      213: -4417723355925452773
+    second: TextBubble_149
+  - first:
+      213: -2886602254063040267
+    second: TextBubble_150
+  - first:
+      213: 4552538761799306857
+    second: TextBubble_151
+  - first:
+      213: -197762991454507501
+    second: TextBubble_152
+  - first:
+      213: 6478787147966346419
+    second: TextBubble_153
+  - first:
+      213: 8299896005631110085
+    second: TextBubble_154
+  - first:
+      213: -4083923540262455664
+    second: TextBubble_155
+  - first:
+      213: 4312164696663642688
+    second: TextBubble_156
+  - first:
+      213: -6058839341228029871
+    second: TextBubble_157
+  - first:
+      213: -7021150649307498959
+    second: TextBubble_158
+  - first:
+      213: -4618588580748586851
+    second: TextBubble_159
+  - first:
+      213: -4135190402921835771
+    second: TextBubble_160
+  - first:
+      213: 8274424111739302168
+    second: TextBubble_161
+  - first:
+      213: 7413162139709181935
+    second: TextBubble_162
+  - first:
+      213: -8907892928168361477
+    second: TextBubble_163
+  - first:
+      213: -8801456362362731977
+    second: TextBubble_164
+  - first:
+      213: 3206124987265170934
+    second: TextBubble_165
+  - first:
+      213: 9154072657570489741
+    second: TextBubble_166
+  - first:
+      213: -121602846226968669
+    second: TextBubble_167
+  - first:
+      213: 1976054583439389680
+    second: TextBubble_168
+  - first:
+      213: 3956380323485598783
+    second: TextBubble_169
+  - first:
+      213: -2194076429010545290
+    second: TextBubble_170
+  - first:
+      213: 4734598061142308897
+    second: TextBubble_171
+  - first:
+      213: -2768078513225477759
+    second: TextBubble_172
+  - first:
+      213: 3596917322323987215
+    second: TextBubble_173
+  - first:
+      213: 6250770413748113907
+    second: TextBubble_174
+  - first:
+      213: -2884894463036398073
+    second: TextBubble_175
+  - first:
+      213: -1037496313995019218
+    second: TextBubble_176
+  - first:
+      213: 2296839308566796424
+    second: TextBubble_177
+  - first:
+      213: 2374144634380492770
+    second: TextBubble_178
+  - first:
+      213: -2087960259487183345
+    second: TextBubble_179
+  - first:
+      213: 2870263260309676697
+    second: TextBubble_180
+  - first:
+      213: -4175803482915896670
+    second: TextBubble_181
+  - first:
+      213: -6731487093881408112
+    second: TextBubble_182
+  - first:
+      213: 4741249245873724484
+    second: TextBubble_183
+  - first:
+      213: -3838223266961193795
+    second: TextBubble_184
+  - first:
+      213: 1388911159834751701
+    second: TextBubble_185
+  - first:
+      213: 4326175053091139813
+    second: TextBubble_186
+  - first:
+      213: -2308860459837724072
+    second: TextBubble_187
+  - first:
+      213: -6073227368298690330
+    second: TextBubble_188
+  - first:
+      213: -4582572656928930883
+    second: TextBubble_189
+  - first:
+      213: -1275511109260309136
+    second: TextBubble_190
+  - first:
+      213: 4939124200945748049
+    second: TextBubble_191
+  - first:
+      213: 7127423587307458659
+    second: TextBubble_192
+  - first:
+      213: -2326760007337938957
+    second: TextBubble_193
+  - first:
+      213: 8332316685016154726
+    second: TextBubble_194
+  - first:
+      213: 2345678826182231495
+    second: TextBubble_195
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TextBubble_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1344
+        height: 756
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11e1cc57f3cac5a0800000000000000
+      internalID: -6500167644975341284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_1
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 751
+        width: 22
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff01fbc5f32d6020800000000000000
+      internalID: 2336563320270688246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_2
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 747
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66317b3c6ed845810800000000000000
+      internalID: 1753182177219515238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_3
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 749
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b525922a3339950800000000000000
+      internalID: 6454559462523034489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_4
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 741
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780deb08e6715f090800000000000000
+      internalID: -8001463399579987833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_5
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 738
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdc8c30d162c97c0800000000000000
+      internalID: -4063330857735631428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_6
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 725
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08a2e8ecdb41cc50800000000000000
+      internalID: 6683706734166583308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_7
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 739
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec640ca058c56fda0800000000000000
+      internalID: -5911435734396418354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_8
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 740
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce5bfeae9325b700800000000000000
+      internalID: 555389293497638604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 739
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 227295b46cfe43300800000000000000
+      internalID: 231073115849434914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_10
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 735
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088f5cb518ba5b060800000000000000
+      internalID: 6968664570504542336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_11
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 726
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7adc72032b3da8940800000000000000
+      internalID: 5299280673820364199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_12
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 737
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2125ee61d8341c680800000000000000
+      internalID: -8736627528867884526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_13
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 736
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0391a6069211672e0800000000000000
+      internalID: -2128494904477083344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_14
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 736
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66f3a45683be52c0800000000000000
+      internalID: -4440914793013709204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_15
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 733
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9688b034faf3beae0800000000000000
+      internalID: -1519050427330754455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_16
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 726
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e09c42fe042c910800000000000000
+      internalID: 1856117392288583276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_17
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 731
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf736cf250e17f80800000000000000
+      internalID: -8110454806891233335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_18
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 729
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735e9986f65befeb0800000000000000
+      internalID: -4684107072317823689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_19
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 732
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b704776852615b0800000000000000
+      internalID: -5398085843900400783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_20
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 727
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4521de43cf7a94a60800000000000000
+      internalID: 7658837342981788244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_21
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 718
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4922c271ad63100800000000000000
+      internalID: 87497035839870132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_22
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 721
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbaf8a6343107970800000000000000
+      internalID: 8750515256252410871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_23
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 682
+        width: 19
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099bb539f88f37d30800000000000000
+      internalID: 4428156154171603344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_24
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 724
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fb9e8c3277f1a90800000000000000
+      internalID: -7341017872012296442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_25
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 712
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b9b93633d04ea20800000000000000
+      internalID: 3090609758648638323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_26
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 719
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e080ff2711f732690800000000000000
+      internalID: -7628113630915000306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_27
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 720
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4653caa2b812b30800000000000000
+      internalID: 4260839737863267536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_28
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 720
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49303945c843a8d80800000000000000
+      internalID: -8247721990256655468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_29
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 716
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bd00492d1d98bc0800000000000000
+      internalID: -3780259709844399317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_30
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 703
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cd1d75cce1b4dc0800000000000000
+      internalID: -3653792809685492721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_31
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 707
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc250756d1bd2870800000000000000
+      internalID: 8659773192644406477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_32
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 707
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6935ead42a20d8d30800000000000000
+      internalID: 4435204104141034390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_33
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 692
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bca3300370ef6410800000000000000
+      internalID: 1472642387702688950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_34
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 702
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2020b62ae2bb940800000000000000
+      internalID: 5312891460528505547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_35
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 704
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c5b28e89f424ba0800000000000000
+      internalID: -6106230626612192204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_36
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 690
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a315c0e96d08e240800000000000000
+      internalID: 4821118149493855143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_37
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 693
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f6cadc7aa431910800000000000000
+      internalID: 1806869960076324717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_38
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 675
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f18c9baef861cd0800000000000000
+      internalID: -2587722697575751855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_39
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 696
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744cf2f18fa12c6e0800000000000000
+      internalID: -1818861646526823353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_40
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 680
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523591a7770562990800000000000000
+      internalID: -7411147662711762139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_41
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 677
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0d959ac06c736a0800000000000000
+      internalID: -6469484582011285322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_42
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 688
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca46ca5c1bbe3b6d0800000000000000
+      internalID: -2975775780003617620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_43
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 683
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a97f2654f442ec10800000000000000
+      internalID: 2081301794007251368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_44
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 684
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6114475cd6e9b30800000000000000
+      internalID: 4295991789384439487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_45
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 687
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba185af477a7447e0800000000000000
+      internalID: -1782164899675930197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_46
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 668
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8130fadc6da2b83f0800000000000000
+      internalID: -897576598668115176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_47
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 669
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0adbec2e2594550800000000000000
+      internalID: 6145534300608372911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_48
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 672
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6091cc4546f7cd990800000000000000
+      internalID: -7359867622134114042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_49
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 670
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b01585bfa20c7d0800000000000000
+      internalID: -2900270901019735154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_50
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 670
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25fdc7036463acb0800000000000000
+      internalID: -4853925596879784657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_51
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 672
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab2cbbecf8d9e900800000000000000
+      internalID: 714340596713270182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_52
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 673
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6c5357c3d82a2b0800000000000000
+      internalID: -5574738097927240015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_53
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 655
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d5a7619574e6b10800000000000000
+      internalID: 1976595734417005942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_54
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 678
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850a943fc82221e80800000000000000
+      internalID: -8209461181970538408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_55
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 677
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e46ce5f982d7230800000000000000
+      internalID: 3638108738940194315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_56
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 673
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347cb7c3fa7a55d90800000000000000
+      internalID: -7109592065658599613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_57
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 677
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00fdc4c87eefefe0800000000000000
+      internalID: -1157444376745611250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_58
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 673
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6ab6ac698cadc80800000000000000
+      internalID: -8297098813510015259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_59
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 676
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456ff6e4e22708830800000000000000
+      internalID: 4071379606352950868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_60
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 663
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0eabc501a9bd88d0800000000000000
+      internalID: -2842411688562807285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_61
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 669
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a6774d3e8ac2ed0800000000000000
+      internalID: -2437387601838642594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_62
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 671
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57df162dafca04760800000000000000
+      internalID: 7440136777687498101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_63
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 667
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424cd67e19b9b1b00800000000000000
+      internalID: 800404409743688740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_64
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 670
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79ec17888440efc0800000000000000
+      internalID: -3467696359902221956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_65
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 651
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b6d320c3c570430800000000000000
+      internalID: 3749066627614600079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_66
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 664
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65ed7da0947166c0800000000000000
+      internalID: -4151909216724064918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_67
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 663
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eff0c718d1b52ba0800000000000000
+      internalID: -6114285377416003616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_68
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 651
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46aa80fc3797671e0800000000000000
+      internalID: -2200437829622257052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_69
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 663
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782f025cf13ca5010800000000000000
+      internalID: 1178468793729479303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_70
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 662
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8044ab1227d0b55e0800000000000000
+      internalID: -1919926032300096504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_71
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 669
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c7e781b49d2f2e0800000000000000
+      internalID: -2093371960217142155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_72
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 661
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3dca0eb02128ab0800000000000000
+      internalID: -5007419993459207223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_73
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 653
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dc9ed3a382971eb0800000000000000
+      internalID: -4749166187951252263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_74
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 661
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774c3e8ceece143f0800000000000000
+      internalID: -918192338690128777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_75
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 649
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208245a14f5ac3000800000000000000
+      internalID: 17070966434965506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_76
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 662
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910ca3f1187f34f40800000000000000
+      internalID: 5711680886382706713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_77
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 660
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b866dc6d6cbadb870800000000000000
+      internalID: 8700298925645325963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_78
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 660
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a71ffb711b0be80800000000000000
+      internalID: -8164831408860071346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_79
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 657
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3ef59d0befc5f30800000000000000
+      internalID: 4565804157761479638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_80
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 661
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac85736ca3741df0800000000000000
+      internalID: -210416098339353425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_81
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 657
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ca62d553a1b44c0800000000000000
+      internalID: -4302316202523972604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_82
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 647
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242e6c3638a917b90800000000000000
+      internalID: -7245840436357045694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_83
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 656
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cd011d7abd9abe0800000000000000
+      internalID: -1465398689918821227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_84
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 654
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e9ec8d62be72f90800000000000000
+      internalID: -6978350545508590024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_85
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 645
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1a79d1d102b2790800000000000000
+      internalID: -7553908640561258029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_86
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 650
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe12155af215e730800000000000000
+      internalID: 4027646308131151550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_87
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 643
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194465e660c65be80800000000000000
+      internalID: -8163499974662404975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_88
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 651
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af29e5892340a6f30800000000000000
+      internalID: 4569469387272000250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_89
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 651
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744a643bb6174e720800000000000000
+      internalID: 2874547169552409671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_90
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 644
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7624e9be57fb7a0800000000000000
+      internalID: -6359234493990934616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_91
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 644
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4772e00d8d71283d0800000000000000
+      internalID: -3205973764763408524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_92
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 644
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aa56a4f63f868b10800000000000000
+      internalID: 1983430152098831015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_93
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 648
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f9fe4aeeb867fa0800000000000000
+      internalID: -5803297212734660767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_94
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 642
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e41493e9c19f9ba0800000000000000
+      internalID: -6079980675634293536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_95
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 639
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dbe5aedc8f33050800000000000000
+      internalID: 5779236310130539862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_96
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 638
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe47566e04677770800000000000000
+      internalID: 8608459225751310013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_97
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 641
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ca33dc6da999d90800000000000000
+      internalID: -7090465890961740723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_98
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 641
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b021bac0406e5790800000000000000
+      internalID: -7539482894776852304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_99
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 642
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53aac305f8a0607b0800000000000000
+      internalID: -5258503904265721291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_100
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 640
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa485427189217e0800000000000000
+      internalID: -1796206076205970704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_101
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 641
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca4efbd43e55ace0800000000000000
+      internalID: -1394604928479114550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_102
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 608
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94f98120049cd5e90800000000000000
+      internalID: -7035245766132588727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_103
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 589
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb844b9cc9213ab70800000000000000
+      internalID: 8908984952477206716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_104
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 585
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb28e3b1eb47a9d50800000000000000
+      internalID: 6744831751790428860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_105
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 583
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044806d5c45391b10800000000000000
+      internalID: 1952650515542213696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_106
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 577
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8092d9f2e97fff00800000000000000
+      internalID: 1152774045391032461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_107
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 573
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e39c93f823d2f7f0800000000000000
+      internalID: -580169229138095130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_108
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 576
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fbb46ce51999f60800000000000000
+      internalID: 8041618445886537613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_109
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 581
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5410491c70ec0d0800000000000000
+      internalID: -3400772140624951882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_110
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 572
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ebe8b31c8150650800000000000000
+      internalID: 6198387680352321112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_111
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 570
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b260999feee31530800000000000000
+      internalID: 3824663221408654009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_112
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 540
+        width: 47
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08727367f934174f0800000000000000
+      internalID: -832810103924643968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_113
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 560
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b79857a5da37b00800000000000000
+      internalID: 825193760769538936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_114
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 561
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98b5d09b3b300200800000000000000
+      internalID: 144180315094890652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_115
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 551
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4221127c733d0edf0800000000000000
+      internalID: -152890150813101532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_116
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 550
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 515217cc1bf76d800800000000000000
+      internalID: 636836798935409941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_117
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 542
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af8360b5a1e214f0800000000000000
+      internalID: -859376477129175129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_118
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 552
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea521d86eed2207e0800000000000000
+      internalID: -1800826399010773586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_119
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 544
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bca8959e03a3730800000000000000
+      internalID: 3979546999523036020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_120
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 533
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27f8cea13f3d5040800000000000000
+      internalID: 4637932673879832363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_121
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 540
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae139412322fe150800000000000000
+      internalID: 5903975234994904749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_122
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 543
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f2c093c271a0f30800000000000000
+      internalID: 4542468652859666286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_123
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 535
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4515d8bfd80c9dd30800000000000000
+      internalID: 4456805022303080788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_124
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 531
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a39f768359f1260800000000000000
+      internalID: 7070534009490061911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_125
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 511
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c043624b41b1370800000000000000
+      internalID: 8294245902700514411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_126
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 466
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1df8238f9f8e0330800000000000000
+      internalID: 3679035860871347483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_127
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 524
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337f7462da61bf2e0800000000000000
+      internalID: -2091052669056059597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_128
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 508
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169390202ad7fc170800000000000000
+      internalID: 8200911581237295457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_129
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 520
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2a044b1eaa99050800000000000000
+      internalID: 5807861080839463679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_130
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 513
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251e8dc854a6d6f90800000000000000
+      internalID: -6958789002269236910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_131
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 514
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d836ea2a039bfe30800000000000000
+      internalID: 4538382721384593625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_132
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 500
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886ff0457cf4a7b80800000000000000
+      internalID: -8396310837751449976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_133
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 492
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b26b8abc0f16e650800000000000000
+      internalID: 6261726471435018934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_134
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 499
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f99af1e707843c30800000000000000
+      internalID: 4338240808990448120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_135
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 504
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5885a685d20de00800000000000000
+      internalID: 1067402969451365813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_136
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 495
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb4e45ec86183e60800000000000000
+      internalID: 7942122737266215915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_137
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 476
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787862cf94dfa9aa0800000000000000
+      internalID: -6153327446643538041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_138
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 490
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d66221d97d8106e0800000000000000
+      internalID: -1873060415670163755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_139
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 478
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d5a3b3634560be0800000000000000
+      internalID: -1511428033037574869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_140
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 478
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f685893bb2607e240800000000000000
+      internalID: 4820828710889871471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_141
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 476
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b56388a84fe8b4b0800000000000000
+      internalID: -5424322655823895114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_142
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 485
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54700dc32ed71eb0800000000000000
+      internalID: -4749083036694317990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_143
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 469
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f22bcad95756bd0800000000000000
+      internalID: -2637572686687883477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_144
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 455
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3944762a2b57f9cc0800000000000000
+      internalID: -3702110958585953133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_145
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 472
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2d2cced822b3620800000000000000
+      internalID: 2754833590025114304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_146
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 467
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f44b874257181e0800000000000000
+      internalID: -2197346343675736281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_147
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 463
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac47c50052c243600800000000000000
+      internalID: 447030800447993034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_148
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 461
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1160e0dc38e234210800000000000000
+      internalID: 1315946659738158609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_149
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 444
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b18ed1e830811b2c0800000000000000
+      internalID: -4417723355925452773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_150
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 455
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f80bb63b8ab0f7d0800000000000000
+      internalID: -2886602254063040267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_151
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 439
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e8e3b22eddd2f30800000000000000
+      internalID: 4552538761799306857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_152
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 451
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ea2a86b97614df0800000000000000
+      internalID: -197762991454507501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_153
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 447
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b476e1c59649e950800000000000000
+      internalID: 6478787147966346419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_154
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 452
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb635041772f2370800000000000000
+      internalID: 8299896005631110085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_155
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 449
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 096fccc7d2df257c0800000000000000
+      internalID: -4083923540262455664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_156
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 442
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042dd9dd1f2e7db30800000000000000
+      internalID: 4312164696663642688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_157
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 447
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15801f268bdaaeba0800000000000000
+      internalID: -6058839341228029871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_158
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 429
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136f5812facdf8e90800000000000000
+      internalID: -7021150649307498959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_159
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 447
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d901ec8f72a77efb0800000000000000
+      internalID: -4618588580748586851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_160
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 442
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5035d3bdc3adc96c0800000000000000
+      internalID: -4135190402921835771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_161
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 443
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811f52dc3e8a4d270800000000000000
+      internalID: 8274424111739302168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_162
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 443
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef8dbf70b7d0e660800000000000000
+      internalID: 7413162139709181935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_163
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 442
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf18f4fe39ec06480800000000000000
+      internalID: -8907892928168361477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_164
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 436
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732844f0212fad580800000000000000
+      internalID: -8801456362362731977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_165
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 434
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fdb17b60b17e7c20800000000000000
+      internalID: 3206124987265170934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_166
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 427
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ea9ae49cc90f70800000000000000
+      internalID: 9154072657570489741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_167
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 437
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af07fa0bdaff4ef0800000000000000
+      internalID: -121602846226968669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_168
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 429
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3ffae8c2b5c6b10800000000000000
+      internalID: 1976054583439389680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_169
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 424
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3444b141f2e7e630800000000000000
+      internalID: 3956380323485598783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_170
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 431
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 675d4cecc131d81e0800000000000000
+      internalID: -2194076429010545290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_171
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 414
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128f3a40adba4b140800000000000000
+      internalID: 4734598061142308897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_172
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 411
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181ddc4124fc599d0800000000000000
+      internalID: -2768078513225477759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_173
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 416
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b02935f31dae130800000000000000
+      internalID: 3596917322323987215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_174
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 418
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f15af3c2923fb650800000000000000
+      internalID: 6250770413748113907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_175
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 416
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706693c45cbc6f7d0800000000000000
+      internalID: -2884894463036398073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_176
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 386
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cbc8c69921a91f0800000000000000
+      internalID: -1037496313995019218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_177
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 84
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88817459e2300ef10800000000000000
+      internalID: 2296839308566796424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_178
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 87
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef16a957f7a2f020800000000000000
+      internalID: 2374144634380492770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_179
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e422cd4331603e0800000000000000
+      internalID: -2087960259487183345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_180
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 64
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992ec9a5a3935d720800000000000000
+      internalID: 2870263260309676697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_181
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 73
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a285fc4bd09c06c0800000000000000
+      internalID: -4175803482915896670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_182
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 68
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095721f2724f492a0800000000000000
+      internalID: -6731487093881408112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_183
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 91
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c54e3a11d4cc140800000000000000
+      internalID: 4741249245873724484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_184
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 80
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db483244644ebbac0800000000000000
+      internalID: -3838223266961193795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_185
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 69
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2b6825757664310800000000000000
+      internalID: 1388911159834751701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_186
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 85
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e077ab2a49a90c30800000000000000
+      internalID: 4326175053091139813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_187
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 81
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a6d6705a745ffd0800000000000000
+      internalID: -2308860459837724072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_188
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 85
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e84068c2ef87bba0800000000000000
+      internalID: -6073227368298690330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_189
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 62
+        width: 137
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db34552b27e6760c0800000000000000
+      internalID: -4582572656928930883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_190
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 82
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d897177697c4ee0800000000000000
+      internalID: -1275511109260309136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_191
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 80
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15808eaca4b4b8440800000000000000
+      internalID: 4939124200945748049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_192
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 74
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360933d6df1b9e260800000000000000
+      internalID: 7127423587307458659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_193
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 80
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff690dd910b5bfd0800000000000000
+      internalID: -2326760007337938957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_194
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 81
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662c276e0e552a370800000000000000
+      internalID: 8332316685016154726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TextBubble_195
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 88
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c54fb7e6768d8020800000000000000
+      internalID: 2345678826182231495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TextBubble_0: -6500167644975341284
+      TextBubble_1: 2336563320270688246
+      TextBubble_10: 6968664570504542336
+      TextBubble_100: -1796206076205970704
+      TextBubble_101: -1394604928479114550
+      TextBubble_102: -7035245766132588727
+      TextBubble_103: 8908984952477206716
+      TextBubble_104: 6744831751790428860
+      TextBubble_105: 1952650515542213696
+      TextBubble_106: 1152774045391032461
+      TextBubble_107: -580169229138095130
+      TextBubble_108: 8041618445886537613
+      TextBubble_109: -3400772140624951882
+      TextBubble_11: 5299280673820364199
+      TextBubble_110: 6198387680352321112
+      TextBubble_111: 3824663221408654009
+      TextBubble_112: -832810103924643968
+      TextBubble_113: 825193760769538936
+      TextBubble_114: 144180315094890652
+      TextBubble_115: -152890150813101532
+      TextBubble_116: 636836798935409941
+      TextBubble_117: -859376477129175129
+      TextBubble_118: -1800826399010773586
+      TextBubble_119: 3979546999523036020
+      TextBubble_12: -8736627528867884526
+      TextBubble_120: 4637932673879832363
+      TextBubble_121: 5903975234994904749
+      TextBubble_122: 4542468652859666286
+      TextBubble_123: 4456805022303080788
+      TextBubble_124: 7070534009490061911
+      TextBubble_125: 8294245902700514411
+      TextBubble_126: 3679035860871347483
+      TextBubble_127: -2091052669056059597
+      TextBubble_128: 8200911581237295457
+      TextBubble_129: 5807861080839463679
+      TextBubble_13: -2128494904477083344
+      TextBubble_130: -6958789002269236910
+      TextBubble_131: 4538382721384593625
+      TextBubble_132: -8396310837751449976
+      TextBubble_133: 6261726471435018934
+      TextBubble_134: 4338240808990448120
+      TextBubble_135: 1067402969451365813
+      TextBubble_136: 7942122737266215915
+      TextBubble_137: -6153327446643538041
+      TextBubble_138: -1873060415670163755
+      TextBubble_139: -1511428033037574869
+      TextBubble_14: -4440914793013709204
+      TextBubble_140: 4820828710889871471
+      TextBubble_141: -5424322655823895114
+      TextBubble_142: -4749083036694317990
+      TextBubble_143: -2637572686687883477
+      TextBubble_144: -3702110958585953133
+      TextBubble_145: 2754833590025114304
+      TextBubble_146: -2197346343675736281
+      TextBubble_147: 447030800447993034
+      TextBubble_148: 1315946659738158609
+      TextBubble_149: -4417723355925452773
+      TextBubble_15: -1519050427330754455
+      TextBubble_150: -2886602254063040267
+      TextBubble_151: 4552538761799306857
+      TextBubble_152: -197762991454507501
+      TextBubble_153: 6478787147966346419
+      TextBubble_154: 8299896005631110085
+      TextBubble_155: -4083923540262455664
+      TextBubble_156: 4312164696663642688
+      TextBubble_157: -6058839341228029871
+      TextBubble_158: -7021150649307498959
+      TextBubble_159: -4618588580748586851
+      TextBubble_16: 1856117392288583276
+      TextBubble_160: -4135190402921835771
+      TextBubble_161: 8274424111739302168
+      TextBubble_162: 7413162139709181935
+      TextBubble_163: -8907892928168361477
+      TextBubble_164: -8801456362362731977
+      TextBubble_165: 3206124987265170934
+      TextBubble_166: 9154072657570489741
+      TextBubble_167: -121602846226968669
+      TextBubble_168: 1976054583439389680
+      TextBubble_169: 3956380323485598783
+      TextBubble_17: -8110454806891233335
+      TextBubble_170: -2194076429010545290
+      TextBubble_171: 4734598061142308897
+      TextBubble_172: -2768078513225477759
+      TextBubble_173: 3596917322323987215
+      TextBubble_174: 6250770413748113907
+      TextBubble_175: -2884894463036398073
+      TextBubble_176: -1037496313995019218
+      TextBubble_177: 2296839308566796424
+      TextBubble_178: 2374144634380492770
+      TextBubble_179: -2087960259487183345
+      TextBubble_18: -4684107072317823689
+      TextBubble_180: 2870263260309676697
+      TextBubble_181: -4175803482915896670
+      TextBubble_182: -6731487093881408112
+      TextBubble_183: 4741249245873724484
+      TextBubble_184: -3838223266961193795
+      TextBubble_185: 1388911159834751701
+      TextBubble_186: 4326175053091139813
+      TextBubble_187: -2308860459837724072
+      TextBubble_188: -6073227368298690330
+      TextBubble_189: -4582572656928930883
+      TextBubble_19: -5398085843900400783
+      TextBubble_190: -1275511109260309136
+      TextBubble_191: 4939124200945748049
+      TextBubble_192: 7127423587307458659
+      TextBubble_193: -2326760007337938957
+      TextBubble_194: 8332316685016154726
+      TextBubble_195: 2345678826182231495
+      TextBubble_2: 1753182177219515238
+      TextBubble_20: 7658837342981788244
+      TextBubble_21: 87497035839870132
+      TextBubble_22: 8750515256252410871
+      TextBubble_23: 4428156154171603344
+      TextBubble_24: -7341017872012296442
+      TextBubble_25: 3090609758648638323
+      TextBubble_26: -7628113630915000306
+      TextBubble_27: 4260839737863267536
+      TextBubble_28: -8247721990256655468
+      TextBubble_29: -3780259709844399317
+      TextBubble_3: 6454559462523034489
+      TextBubble_30: -3653792809685492721
+      TextBubble_31: 8659773192644406477
+      TextBubble_32: 4435204104141034390
+      TextBubble_33: 1472642387702688950
+      TextBubble_34: 5312891460528505547
+      TextBubble_35: -6106230626612192204
+      TextBubble_36: 4821118149493855143
+      TextBubble_37: 1806869960076324717
+      TextBubble_38: -2587722697575751855
+      TextBubble_39: -1818861646526823353
+      TextBubble_4: -8001463399579987833
+      TextBubble_40: -7411147662711762139
+      TextBubble_41: -6469484582011285322
+      TextBubble_42: -2975775780003617620
+      TextBubble_43: 2081301794007251368
+      TextBubble_44: 4295991789384439487
+      TextBubble_45: -1782164899675930197
+      TextBubble_46: -897576598668115176
+      TextBubble_47: 6145534300608372911
+      TextBubble_48: -7359867622134114042
+      TextBubble_49: -2900270901019735154
+      TextBubble_5: -4063330857735631428
+      TextBubble_50: -4853925596879784657
+      TextBubble_51: 714340596713270182
+      TextBubble_52: -5574738097927240015
+      TextBubble_53: 1976595734417005942
+      TextBubble_54: -8209461181970538408
+      TextBubble_55: 3638108738940194315
+      TextBubble_56: -7109592065658599613
+      TextBubble_57: -1157444376745611250
+      TextBubble_58: -8297098813510015259
+      TextBubble_59: 4071379606352950868
+      TextBubble_6: 6683706734166583308
+      TextBubble_60: -2842411688562807285
+      TextBubble_61: -2437387601838642594
+      TextBubble_62: 7440136777687498101
+      TextBubble_63: 800404409743688740
+      TextBubble_64: -3467696359902221956
+      TextBubble_65: 3749066627614600079
+      TextBubble_66: -4151909216724064918
+      TextBubble_67: -6114285377416003616
+      TextBubble_68: -2200437829622257052
+      TextBubble_69: 1178468793729479303
+      TextBubble_7: -5911435734396418354
+      TextBubble_70: -1919926032300096504
+      TextBubble_71: -2093371960217142155
+      TextBubble_72: -5007419993459207223
+      TextBubble_73: -4749166187951252263
+      TextBubble_74: -918192338690128777
+      TextBubble_75: 17070966434965506
+      TextBubble_76: 5711680886382706713
+      TextBubble_77: 8700298925645325963
+      TextBubble_78: -8164831408860071346
+      TextBubble_79: 4565804157761479638
+      TextBubble_8: 555389293497638604
+      TextBubble_80: -210416098339353425
+      TextBubble_81: -4302316202523972604
+      TextBubble_82: -7245840436357045694
+      TextBubble_83: -1465398689918821227
+      TextBubble_84: -6978350545508590024
+      TextBubble_85: -7553908640561258029
+      TextBubble_86: 4027646308131151550
+      TextBubble_87: -8163499974662404975
+      TextBubble_88: 4569469387272000250
+      TextBubble_89: 2874547169552409671
+      TextBubble_9: 231073115849434914
+      TextBubble_90: -6359234493990934616
+      TextBubble_91: -3205973764763408524
+      TextBubble_92: 1983430152098831015
+      TextBubble_93: -5803297212734660767
+      TextBubble_94: -6079980675634293536
+      TextBubble_95: 5779236310130539862
+      TextBubble_96: 8608459225751310013
+      TextBubble_97: -7090465890961740723
+      TextBubble_98: -7539482894776852304
+      TextBubble_99: -5258503904265721291
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -61,6 +61,12 @@ namespace Obydzennik
             Angle = 0f;
         }
 
+        public void ResetManual()
+        {
+            keyboardAngle = 0f;
+            swipeAngle = 0f;
+        }
+
         private Source ResolveSource()
         {
             if (GameSettings.SpoolControl == SpoolControl.Swipe) return Source.Swipe;
@@ -70,16 +76,16 @@ namespace Obydzennik
 
         private void Update()
         {
-            if (ActiveSource == Source.Keyboard) UpdateKeyboard();
+            UpdateKeyboard();
 
             var raw = ActiveSource switch
             {
                 Source.Sensor => Mathf.DeltaAngle(neutral, ReadSensor()) * (invertSensor ? -1f : 1f),
-                Source.Keyboard => keyboardAngle,
-                _ => swipeAngle
+                Source.Swipe => swipeAngle,
+                _ => 0f
             };
 
-            var target = Mathf.Clamp(raw, -maxAngle, maxAngle);
+            var target = Mathf.Clamp(raw + keyboardAngle, -maxAngle, maxAngle);
             Angle = Mathf.Lerp(Angle, target, 1f - Mathf.Exp(-smoothing * Time.deltaTime));
         }
 

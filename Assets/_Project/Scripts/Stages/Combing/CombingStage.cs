@@ -200,7 +200,7 @@ namespace Obydzennik
             dragging = false;
             Unsubscribe();
             if (rustleLoop != null) rustleLoop.Stop();
-            comb.SetParent(towRoot, true);
+            comb.gameObject.SetActive(false);
             towRenderer.sprite = smoothSprite;
             towRenderer.transform.DOPunchScale(Vector3.one * 0.08f, 0.3f, 6, 0.5f).SetLink(gameObject);
             AudioManager.PlaySfx(Sfx.StageComplete);

@@ -25,13 +25,13 @@ sorting.wrong.2	Гэтая кудзеля нікуды не варта.	Эта �
 sorting.wrong.3	Не туды!	Не туда!	Wrong way!
 sorting.good	Добрая	Хорошая	Good
 sorting.bad	Дрэнная	Плохая	Bad
-combing.hint	Павольна, зверху ўніз!	Медленно, сверху вниз!	Slowly, from the top down!
+combing.hint	Павольна, знізу ўверх!	Медленно, снизу вверх!	Slowly, from the bottom up!
 combing.order	Пачынай з канцоў — спачатку расчэсвай ніжнія калтуны.	Начинай с кончиков — распутывай нижние колтуны первыми.	Start from the tips — untangle the lowest knots first.
 spinning.hint	Націскай у такт музыцы!	Тапай в такт музыке!	Tap to the beat!
 weaving.hint	Націскай у такт — чаўнок паляціць!	Тапай в такт — челнок полетит!	Tap to the beat — the shuttle will fly!
 spool.hint.tilt	Трымай цэўку роўна — нахіляй тэлефон!	Держи цевку ровно — наклоняй телефон!	Keep the bobbin straight — tilt your phone!
 spool.hint.swipe	Трымай цэўку роўна — свайпай улева і ўправа!	Держи цевку ровно — свайпай влево и вправо!	Keep the bobbin straight — swipe left and right!
-spool.hint.keys	Трымай цэўку роўна — стрэлкі ← →!	Держи цевку ровно — стрелки ← →!	Keep the bobbin straight — arrow keys ← →!
+spool.hint.keys	Трымай цэўку роўна — стрэлкі <- ->!	Держи цевку ровно — стрелки <- ->!	Keep the bobbin straight — arrow keys <- ->!
 judge.perfect	Выдатна!	Отлично!	Perfect!
 judge.good	Добра!	Хорошо!	Good!
 judge.miss	Міма	Мимо	Miss

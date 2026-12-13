@@ -1,10 +1,19 @@
 fileFormatVersion: 2
-guid: 0587707db4b37e74b8a9ac19a706e995
+guid: f092036dccc2f1a4cbed7c7211bc4660
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8022386734101692603
-    second: 5.1_0
+      213: 3326971659086699885
+    second: 4 1_0
+  - first:
+      213: -2653751099161169466
+    second: 4 1_1
+  - first:
+      213: 2329872182419607211
+    second: 4 1_2
+  - first:
+      213: 8120329561093857895
+    second: 4 1_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -128,13 +137,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: 5.1_0
+      name: 4 1_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 864
-        height: 1152
+        x: 15
+        y: 57
+        width: 533
+        height: 587
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -143,8 +152,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: bb000f0fa3e355f60800000000000000
-      internalID: 8022386734101692603
+      spriteID: d6d97adc817cb2e20800000000000000
+      internalID: 3326971659086699885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 4 1_1
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 356
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1323c7f6bfb2bd0800000000000000
+      internalID: -2653751099161169466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 4 1_2
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 153
+        width: 10
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae4f2dd76e555020800000000000000
+      internalID: 2329872182419607211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 4 1_3
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 164
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7626a1466b431b070800000000000000
+      internalID: 8120329561093857895
       vertices: []
       indices: 
       edges: []
@@ -163,7 +238,10 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      5.1_0: 8022386734101692603
+      4 1_0: 3326971659086699885
+      4 1_1: -2653751099161169466
+      4 1_2: 2329872182419607211
+      4 1_3: 8120329561093857895
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

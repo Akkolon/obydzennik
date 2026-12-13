@@ -11,6 +11,7 @@ namespace Obydzennik
 
         [SerializeField] private RhythmEngine engine;
         [SerializeField] private RhythmNoteView notePrefab;
+        [SerializeField] private Sprite[] noteSprites;
         [SerializeField] private Transform noteSpawn;
         [SerializeField] private Transform hitPoint;
         [SerializeField] private SpriteRenderer thread;
@@ -26,6 +27,8 @@ namespace Obydzennik
 
         private readonly Dictionary<RhythmNote, RhythmNoteView> views = new();
         private float length;
+        private float shownLength;
+        private int noteSpriteIndex;
         private Tween lengthTween;
 
         protected override void OnBegin()
@@ -37,7 +40,7 @@ namespace Obydzennik
                 return;
             }
 
-            thread.drawMode = SpriteDrawMode.Tiled;
+            thread.drawMode = SpriteDrawMode.Simple;
             length = startLength;
             SetThreadLength(length);
             engine.NoteSpawned += OnSpawned;
@@ -68,7 +71,7 @@ namespace Obydzennik
 
         private void Update()
         {
-            if (spindle != null) spindle.position = thread.transform.TransformPoint(new Vector3(0f, -thread.size.y, 0f));
+            if (spindle != null) spindle.position = thread.transform.TransformPoint(new Vector3(0f, thread.sprite.bounds.min.y, 0f));
             if (!engine.IsPlaying) return;
             foreach (var pair in views)
             {
@@ -77,8 +80,14 @@ namespace Obydzennik
             }
         }
 
-        private void OnSpawned(RhythmNote note) =>
-            views[note] = Instantiate(notePrefab, noteSpawn.position, Quaternion.identity, transform);
+        private void OnSpawned(RhythmNote note)
+        {
+            var view = Instantiate(notePrefab, noteSpawn.position, Quaternion.identity, transform);
+            views[note] = view;
+            if (noteSprites is not { Length: > 0 }) return;
+            noteSpriteIndex = (noteSpriteIndex + Random.Range(1, noteSprites.Length)) % noteSprites.Length;
+            view.SetSprite(noteSprites[noteSpriteIndex]);
+        }
 
         private void OnJudged(RhythmNote note, Judgement judgement, double offset)
         {
@@ -126,10 +135,16 @@ namespace Obydzennik
         {
             length = Mathf.Clamp(length + delta, startLength * 0.5f, maxLength);
             lengthTween.KillSafe();
-            lengthTween = DOTween.To(() => thread.size.y, SetThreadLength, length, 0.15f).SetLink(gameObject);
+            lengthTween = DOTween.To(() => shownLength, SetThreadLength, length, 0.15f).SetLink(gameObject);
         }
 
-        private void SetThreadLength(float value) => thread.size = new Vector2(thread.size.x, value);
+        private void SetThreadLength(float value)
+        {
+            shownLength = value;
+            var scale = thread.transform.localScale;
+            scale.y = value / thread.sprite.bounds.size.y;
+            thread.transform.localScale = scale;
+        }
 
         private void OnFinished() => StartCoroutine(Finish());
 

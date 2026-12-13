@@ -11,11 +11,14 @@ namespace Obydzennik
         [SerializeField, Min(0.05f)] private float hitCooldown = 0.25f;
 
         private Tween pulse;
+        private Vector3 baseScale;
         private int strength;
         private float nextHitTime;
 
         public bool IsUntied => strength <= 0;
         public bool CanBeHit => !IsUntied && Time.time >= nextHitTime;
+
+        private void Awake() => baseScale = transform.localScale;
 
         public void Setup()
         {
@@ -29,9 +32,9 @@ namespace Obydzennik
             pulse.KillSafe();
             if (IsUntied) return;
             body.color = ready ? Color.white : new Color(0.7f, 0.7f, 0.7f, 0.85f);
-            transform.localScale = Vector3.one;
+            transform.localScale = baseScale;
             if (!ready) return;
-            pulse = transform.DOScale(1.12f, 0.5f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
+            pulse = transform.DOScale(baseScale * 1.12f, 0.5f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
         }
 
         public void Cooldown(float seconds) => nextHitTime = Time.time + seconds;
@@ -61,9 +64,9 @@ namespace Obydzennik
 
             ApplySprite();
             pulse.KillSafe();
-            transform.localScale = Vector3.one;
+            transform.localScale = baseScale;
             transform.DOComplete();
-            transform.DOPunchScale(Vector3.one * 0.2f, 0.2f, 6, 0.5f).SetLink(gameObject);
+            transform.DOPunchScale(baseScale * 0.2f, 0.2f, 6, 0.5f).SetLink(gameObject);
         }
 
         private void ApplySprite()

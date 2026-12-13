@@ -13,6 +13,8 @@ namespace Obydzennik
         [SerializeField] private CanvasGroup bubbleGroup;
         [SerializeField] private TMP_Text bubbleText;
         [SerializeField] private Transform pointer;
+        [SerializeField, Min(0f)] private float slideDistance = 700f;
+        [SerializeField, Min(0.05f)] private float slideDuration = 0.35f;
         [SerializeField, Min(0.5f)] private float defaultSayDuration = 2.5f;
         [SerializeField, Min(1f)] private float charactersPerSecond = 45f;
         [SerializeField, Min(0f)] private float voiceFrequency = Voice.MascotFrequency;
@@ -28,11 +30,18 @@ namespace Obydzennik
         private Vector3 pulseBaseScale;
         private Func<Transform> idleTarget;
         private float lastActivity;
+        private Vector2 shownPosition;
+        private bool chibiShown;
+
+        private Vector2 HiddenPosition => shownPosition + Vector2.down * slideDistance;
 
         private void Awake()
         {
             bubbleGroup.alpha = 0f;
             bubbleGroup.blocksRaycasts = false;
+            shownPosition = chibiRoot.anchoredPosition;
+            chibiRoot.anchoredPosition = HiddenPosition;
+            chibiGroup.alpha = 0f;
             chibiGroup.blocksRaycasts = false;
             if (pointer != null) pointer.gameObject.SetActive(false);
         }
@@ -54,8 +63,6 @@ namespace Obydzennik
 
         public void ShowChibi(bool show)
         {
-            chibiTween.KillSafe();
-            chibiTween = chibiGroup.DOFade(show ? 1f : 0f, 0.3f).SetLink(gameObject);
             if (!show) HideBubble();
         }
 
@@ -66,14 +73,17 @@ namespace Obydzennik
             if (string.IsNullOrWhiteSpace(text)) return;
             StopSaying();
             chibiRoot.DOComplete();
+            var delay = chibiShown ? 0f : slideDuration;
+            SlideChibi(true);
             chibiRoot.DOPunchScale(Vector3.one * 0.08f, 0.25f, 6, 0.5f).SetLink(gameObject);
-            sayRoutine = StartCoroutine(SayRoutine(text, duration > 0f ? duration : defaultSayDuration));
+            sayRoutine = StartCoroutine(SayRoutine(text, duration > 0f ? duration : defaultSayDuration, delay));
         }
 
         public void HideBubble()
         {
             StopSaying();
             bubbleGroup.alpha = 0f;
+            SlideChibi(false);
         }
 
         public void PointAt(Vector3 world)
@@ -139,12 +149,16 @@ namespace Obydzennik
             StopPulse();
         }
 
-        private IEnumerator SayRoutine(string text, float hold)
+        private IEnumerator SayRoutine(string text, float hold, float delay)
         {
+            bubbleText.text = string.Empty;
+            yield return new WaitForSeconds(delay);
             bubbleTween = bubbleGroup.DOFade(1f, 0.2f).SetLink(gameObject);
             yield return Typewriter.Run(bubbleText, text, charactersPerSecond, voiceFrequency, null);
             yield return new WaitForSeconds(hold);
             bubbleTween = bubbleGroup.DOFade(0f, 0.25f).SetLink(gameObject);
+            yield return bubbleTween.WaitForCompletion();
+            SlideChibi(false);
             sayRoutine = null;
         }
 
@@ -153,6 +167,17 @@ namespace Obydzennik
             if (sayRoutine != null) StopCoroutine(sayRoutine);
             sayRoutine = null;
             bubbleTween.KillSafe();
+        }
+
+        private void SlideChibi(bool visible)
+        {
+            chibiTween.KillSafe();
+            chibiShown = visible;
+            if (visible) chibiGroup.alpha = 1f;
+            chibiTween = chibiRoot.DOAnchorPos(visible ? shownPosition : HiddenPosition, slideDuration)
+                .SetEase(visible ? Ease.OutBack : Ease.InBack)
+                .SetLink(gameObject);
+            if (!visible) chibiTween.OnComplete(() => chibiGroup.alpha = 0f);
         }
 
         private void RestorePulse()

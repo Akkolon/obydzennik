@@ -8,6 +8,8 @@ namespace Obydzennik
         [SerializeField] private SpriteRenderer body;
         [SerializeField] private Color missColor = new(0.6f, 0.2f, 0.2f);
 
+        public void SetSprite(Sprite sprite) => body.sprite = sprite;
+
         public void Pop()
         {
             transform.DOScale(transform.localScale * 1.6f, 0.15f).SetLink(gameObject);
