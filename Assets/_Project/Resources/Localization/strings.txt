@@ -60,7 +60,7 @@ map.kufar	Куфар	Куфар	Kufar
 map.settings	Налады	Настройки	Settings
 kufar.title	Куфар	Куфар	Kufar
 kufar.tab.hair	Валасы	Волосы	Hair
-kufar.tab.eyes	Вочы	Глаза	Eyes
+kufar.tab.eyes	Абутак	Обувь	Shoes
 kufar.tab.top	Верх	Верх	Top
 kufar.tab.bottom	Ніз	Низ	Bottom
 kufar.item.equipped	Надзета	Надето	Worn
