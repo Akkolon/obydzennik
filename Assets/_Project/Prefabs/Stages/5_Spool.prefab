@@ -264,6 +264,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1166065778521129571}
   - component: {fileID: 4363483913303509908}
+  - component: {fileID: 4961469510200919972}
   m_Layer: 0
   m_Name: 5_Spool
   m_TagString: Untagged
@@ -338,6 +339,19 @@ MonoBehaviour:
   tiltKey: spool.hint.tilt
   swipeKey: spool.hint.swipe
   keysKey: spool.hint.keys
+--- !u!114 &4961469510200919972
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4703879164020219587}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31b87cd5b1b936a4bbdea326fe5c3b03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.StageBackdrop
+  sprite: {fileID: -8635233584502960418, guid: dcfd62492d6a9d44f9a009d1e7564cff, type: 3}
 --- !u!1 &5257525234413016993
 GameObject:
   m_ObjectHideFlags: 0

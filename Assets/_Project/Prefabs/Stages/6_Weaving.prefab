@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4452784419105531980}
   - component: {fileID: 2167759185346290903}
+  - component: {fileID: 4139931751259676062}
   m_Layer: 0
   m_Name: 6_Weaving
   m_TagString: Untagged
@@ -80,6 +81,19 @@ MonoBehaviour:
   throwDuration: 0.22
   rollTarget: {fileID: 8309453884914716539}
   hintKey: weaving.hint
+--- !u!114 &4139931751259676062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 191643251885272996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31b87cd5b1b936a4bbdea326fe5c3b03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Obydzennik.StageBackdrop
+  sprite: {fileID: -8635233584502960418, guid: dcfd62492d6a9d44f9a009d1e7564cff, type: 3}
 --- !u!1 &1095601636558945728
 GameObject:
   m_ObjectHideFlags: 0
