@@ -22,6 +22,9 @@ namespace Obydzennik
         public Sprite icon;
         [Min(0)] public int price;
         public bool isDefault;
+        public Vector2 offset;
+        public Vector2 scale = Vector2.one;
+
 
         public Sprite Icon => icon != null ? icon : sprite;
         public bool IsFree => price <= 0;

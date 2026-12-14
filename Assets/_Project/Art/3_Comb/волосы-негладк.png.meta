@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 2652b988963a87a4e80d789162215138
+=======
+guid: 6998bb534e0da4a4eae07e408baf9a78
+>>>>>>> 6f127f04305f62db3939037254e7fbd311aad44d
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -131,12 +135,21 @@ TextureImporter:
       name: "\u0432\u043E\u043B\u043E\u0441\u044B-\u043D\u0435\u0433\u043B\u0430\u0434\u043A_0"
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 46
         y: 28
         width: 655
         height: 1258
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
+=======
+        x: 0
+        y: 28
+        width: 701
+        height: 1293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 6f127f04305f62db3939037254e7fbd311aad44d
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -153,7 +166,11 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
     spriteID: b2d1bf55346b63e469145f1c6d0c40a8
+=======
+    spriteID: 
+>>>>>>> 6f127f04305f62db3939037254e7fbd311aad44d
     internalID: 0
     vertices: []
     indices: 

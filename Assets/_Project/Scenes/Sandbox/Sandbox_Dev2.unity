@@ -480,6 +480,7 @@ GameObject:
   - component: {fileID: 838084566}
   - component: {fileID: 838084565}
   - component: {fileID: 838084568}
+  - component: {fileID: 838084569}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera

@@ -32,6 +32,7 @@ namespace Obydzennik
         [SerializeField] private List<LanguageButton> languages = new();
 
         [Header("Управление цевкой")]
+        [SerializeField] private Slider tiltSensitivitySlider;
         [SerializeField] private Button tiltButton;
         [SerializeField] private Image tiltBackground;
         [SerializeField] private Button swipeButton;
@@ -53,24 +54,44 @@ namespace Obydzennik
 
         public event Action Closed;
 
-        public bool IsOpen => group.blocksRaycasts;
+        public bool IsOpen => group != null && group.blocksRaycasts;
 
         private void Awake()
         {
-            Panels.HideInstant(group);
-            closeButton.onClick.AddListener(Close);
+            if (group != null) Panels.HideInstant(group);
+            if (closeButton != null) closeButton.onClick.AddListener(Close);
 
-            musicSlider.onValueChanged.AddListener(value => AudioManager.SetVolume(AudioChannel.Music, value));
-            sfxSlider.onValueChanged.AddListener(value => AudioManager.SetVolume(AudioChannel.Sfx, value));
-            voiceSlider.onValueChanged.AddListener(value =>
+            if (musicSlider != null)
             {
-                AudioManager.SetVolume(AudioChannel.Voice, value);
-                Voice.Preview(Voice.MascotFrequency);
-            });
-            AddReleaseSound(sfxSlider);
+                musicSlider.onValueChanged.AddListener(value => AudioManager.SetVolume(AudioChannel.Music, value));
+                AddReleaseSound(musicSlider);
+            }
+            if (sfxSlider != null)
+            {
+                sfxSlider.onValueChanged.AddListener(value => AudioManager.SetVolume(AudioChannel.Sfx, value));
+                AddReleaseSound(sfxSlider);
+            }
+            if (voiceSlider != null)
+            {
+                voiceSlider.onValueChanged.AddListener(value =>
+                {
+                    AudioManager.SetVolume(AudioChannel.Voice, value);
+                    Voice.Preview(Voice.MascotFrequency);
+                });
+                AddReleaseSound(voiceSlider);
+            }
+
+            if (tiltSensitivitySlider != null)
+            {
+                tiltSensitivitySlider.minValue = 0.5f;
+                tiltSensitivitySlider.maxValue = 2f;
+                tiltSensitivitySlider.onValueChanged.AddListener(value => GameSettings.TiltSensitivity = value);
+                AddReleaseSound(tiltSensitivitySlider);
+            }
 
             foreach (var entry in languages)
             {
+                if (entry.button == null) continue;
                 var language = entry.language;
                 entry.button.onClick.AddListener(() =>
                 {
@@ -80,8 +101,8 @@ namespace Obydzennik
                 });
             }
 
-            tiltButton.onClick.AddListener(() => SetControl(SpoolControl.Tilt));
-            swipeButton.onClick.AddListener(() => SetControl(SpoolControl.Swipe));
+            if (tiltButton != null) tiltButton.onClick.AddListener(() => SetControl(SpoolControl.Tilt));
+            if (swipeButton != null) swipeButton.onClick.AddListener(() => SetControl(SpoolControl.Swipe));
 
             if (hapticsToggle != null)
             {
@@ -105,9 +126,10 @@ namespace Obydzennik
 
         public void Open()
         {
-            musicSlider.SetValueWithoutNotify(GameSettings.GetVolume(AudioChannel.Music));
-            sfxSlider.SetValueWithoutNotify(GameSettings.GetVolume(AudioChannel.Sfx));
-            voiceSlider.SetValueWithoutNotify(GameSettings.GetVolume(AudioChannel.Voice));
+            if (musicSlider != null) musicSlider.SetValueWithoutNotify(GameSettings.GetVolume(AudioChannel.Music));
+            if (sfxSlider != null) sfxSlider.SetValueWithoutNotify(GameSettings.GetVolume(AudioChannel.Sfx));
+            if (voiceSlider != null) voiceSlider.SetValueWithoutNotify(GameSettings.GetVolume(AudioChannel.Voice));
+            if (tiltSensitivitySlider != null) tiltSensitivitySlider.SetValueWithoutNotify(GameSettings.TiltSensitivity);
             if (hapticsToggle != null) hapticsToggle.SetIsOnWithoutNotify(GameSettings.Haptics);
             RefreshSelections();
             RefreshCalibration();
@@ -155,7 +177,7 @@ namespace Obydzennik
             var sensor = TiltInput.SensorAvailable;
             var control = GameSettings.SpoolControl;
             var tiltActive = sensor && control == SpoolControl.Tilt;
-            tiltButton.interactable = sensor;
+            if (tiltButton != null) tiltButton.interactable = sensor;
             if (tiltBackground != null) tiltBackground.color = tiltActive ? selectedColor : normalColor;
             if (swipeBackground != null) swipeBackground.color = tiltActive ? normalColor : selectedColor;
             if (noSensorNote != null) noSensorNote.SetActive(!sensor);
