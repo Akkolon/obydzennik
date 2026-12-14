@@ -16,6 +16,7 @@ namespace Obydzennik
         [SerializeField] private Camera worldCamera;
         [SerializeField] private Transform hutRoot;
         [SerializeField] private SpriteRenderer background;
+        [SerializeField] private BackdropTransition transition;
         [SerializeField] private TowelProgress towel;
         [SerializeField] private PauseMenu pauseMenu;
         [SerializeField] private ResultsScreen results;
@@ -102,6 +103,20 @@ namespace Obydzennik
             }
 
             var stage = stages[current];
+            if (transition != null && stage.TryGetComponent<StageBackdrop>(out var backdrop))
+                StartCoroutine(BeginAfterTransition(stage, backdrop.Sprite));
+            else
+                BeginStage(stage);
+        }
+
+        private System.Collections.IEnumerator BeginAfterTransition(StageBase stage, Sprite sprite)
+        {
+            yield return transition.Play(sprite);
+            BeginStage(stage);
+        }
+
+        private void BeginStage(StageBase stage)
+        {
             stage.Completed += OnStageCompleted;
             stage.Begin(level, context);
         }

@@ -23,8 +23,8 @@ MonoBehaviour:
   - fact.together
   - fact.flax
   - fact.red
-  hutBackground: {fileID: -8635233584502960418, guid: dcfd62492d6a9d44f9a009d1e7564cff, type: 3}
-  clutterLayout: {fileID: 0}
+  hutBackground: {fileID: 133053461863418257, guid: 90d8218dd46be2946a64145c14222ec7, type: 3}
+  clutterLayout: {fileID: 8772770991589719089, guid: 218949bcb31d1fc48acdceee00a47a8c, type: 3}
   overrideDifficulty: 0
   difficulty: 0
   spoolDuration: 20

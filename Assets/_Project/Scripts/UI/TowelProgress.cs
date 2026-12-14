@@ -6,41 +6,48 @@ namespace Obydzennik
 {
     public sealed class TowelProgress : MonoBehaviour
     {
-        [SerializeField] private Image[] cells;
-        [SerializeField] private Sprite[] pieces;
-        [SerializeField] private Color revealedColor = Color.white;
-        [SerializeField] private Color hiddenColor = new(1f, 1f, 1f, 0f);
+        [SerializeField] private Image fill;
+        [SerializeField] private RectTransform handle;
+        [SerializeField, Min(1)] private int steps = 6;
+        [SerializeField, Range(0f, 0.5f)] private float handleEdge = 0.12f;
+        [SerializeField, Min(0.1f)] private float duration = 0.6f;
+
+        private Tween fillTween;
 
         public int Revealed { get; private set; }
 
         public void ResetProgress()
         {
+            fillTween.KillSafe();
             Revealed = 0;
-            for (var i = 0; i < cells.Length; i++)
-            {
-                cells[i].DOKill();
-                if (pieces is { Length: > 0 }) cells[i].sprite = pieces[i % pieces.Length];
-                cells[i].color = hiddenColor;
-                cells[i].rectTransform.localScale = Vector3.one;
-            }
+            SetFill(0f);
         }
 
         public void Reveal(bool instant)
         {
-            if (Revealed >= cells.Length) return;
-            var cell = cells[Revealed++];
+            if (Revealed >= steps) return;
+            Revealed++;
+            var target = (float)Revealed / steps;
+            fillTween.KillSafe();
             if (instant)
             {
-                cell.color = revealedColor;
+                SetFill(target);
                 return;
             }
 
             AudioManager.PlaySfx(Sfx.TowelPiece);
-            cell.rectTransform.localScale = Vector3.one * 1.6f;
-            DOTween.Sequence()
-                .SetLink(cell.gameObject)
-                .Append(cell.DOColor(revealedColor, 0.3f))
-                .Join(cell.rectTransform.DOScale(1f, 0.35f).SetEase(Ease.OutBack));
+            fillTween = DOTween.To(() => fill.fillAmount, SetFill, target, duration)
+                .SetEase(Ease.InOutSine)
+                .SetLink(gameObject);
+        }
+
+        private void SetFill(float value)
+        {
+            fill.fillAmount = value;
+            var x = Mathf.Clamp(value, handleEdge, 1f - handleEdge);
+            handle.anchorMin = new Vector2(x, 0.5f);
+            handle.anchorMax = new Vector2(x, 0.5f);
+            handle.anchoredPosition = Vector2.zero;
         }
     }
 }

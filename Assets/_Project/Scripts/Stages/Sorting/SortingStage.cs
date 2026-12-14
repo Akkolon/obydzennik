@@ -39,6 +39,8 @@ namespace Obydzennik
             tutorialActive = false;
             finishing = false;
             flying = 0;
+            if (!Context.GoodBasket.gameObject.activeSelf) Context.GoodBasket.ShowInstant();
+            if (!Context.BadBasket.gameObject.activeSelf) Context.BadBasket.ShowInstant();
             BuildStack();
             InputService.Instance.Swiped += OnSwipe;
             if (Context.IsFirstLevel) StartCoroutine(Tutorial());

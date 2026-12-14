@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: e484e6b9bf0a6f44faf2dba05955021a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7600872652282376241
+    second: Towel_0
+  - first:
+      213: -7597734415151676039
+    second: Towel_1
+  - first:
+      213: 8394131307432718534
+    second: Towel_2
+  - first:
+      213: -7387575320356903778
+    second: Towel_3
+  - first:
+      213: -1718007419987339733
+    second: Towel_4
+  - first:
+      213: -7562943683684872742
+    second: Towel_5
+  - first:
+      213: -4445616700075967455
+    second: Towel_6
+  - first:
+      213: 276057346945402597
+    second: Towel_7
+  - first:
+      213: 5675726739927674034
+    second: Towel_8
+  - first:
+      213: 3193855731736937524
+    second: Towel_9
+  - first:
+      213: -907685771265392661
+    second: Towel_10
+  - first:
+      213: -3033080490645742803
+    second: Towel_11
+  - first:
+      213: 789354992592172571
+    second: Towel_12
+  - first:
+      213: -2568340754627551442
+    second: Towel_13
+  - first:
+      213: -5892197920650288318
+    second: Towel_14
+  - first:
+      213: 540248684976160353
+    second: Towel_15
+  - first:
+      213: 4219469830190789915
+    second: Towel_16
+  - first:
+      213: 2728696695868568751
+    second: Towel_17
+  - first:
+      213: 443687661798669730
+    second: Towel_18
+  - first:
+      213: 959502840948053299
+    second: Towel_19
+  - first:
+      213: 8501258584792415003
+    second: Towel_20
+  - first:
+      213: 890659115875134429
+    second: Towel_21
+  - first:
+      213: 1945542201138477737
+    second: Towel_22
+  - first:
+      213: 5202019357741657123
+    second: Towel_23
+  - first:
+      213: 1436246758844780748
+    second: Towel_24
+  - first:
+      213: -8360812736587166343
+    second: Towel_25
+  - first:
+      213: -4923810764860025728
+    second: Towel_26
+  - first:
+      213: -4760903117725275233
+    second: Towel_27
+  - first:
+      213: -843214840067314323
+    second: Towel_28
+  - first:
+      213: -1821609801629087545
+    second: Towel_29
+  - first:
+      213: -6570772141865072683
+    second: Towel_30
+  - first:
+      213: -568591640333991320
+    second: Towel_31
+  - first:
+      213: -8602474709804414523
+    second: Towel_32
+  - first:
+      213: -7481043394492600874
+    second: Towel_33
+  - first:
+      213: -8190252307336245593
+    second: Towel_34
+  - first:
+      213: 9070273882218542752
+    second: Towel_35
+  - first:
+      213: 1629440470915347441
+    second: Towel_36
+  - first:
+      213: -8023608998297245399
+    second: Towel_37
+  - first:
+      213: 4367417332923465494
+    second: Towel_38
+  - first:
+      213: -1722484687072664802
+    second: Towel_39
+  - first:
+      213: -6856895044471959514
+    second: Towel_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Towel_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1343
+        height: 756
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcf4ab90896448690800000000000000
+      internalID: -7600872652282376241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_1
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 726
+        width: 200
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975cf1fcdcc6f8690800000000000000
+      internalID: -7597734415151676039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_2
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 728
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c0338933f1fd7470800000000000000
+      internalID: 8394131307432718534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_3
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 720
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e942fae136f0a7990800000000000000
+      internalID: -7387575320356903778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_4
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 744
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b265b2a9a596828e0800000000000000
+      internalID: -1718007419987339733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_5
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 734
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addcda53ac60b0790800000000000000
+      internalID: -7562943683684872742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_6
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 741
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c7d684a2ffd42c0800000000000000
+      internalID: -4445616700075967455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_7
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 741
+        width: 53
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e64156c1b0c4d300800000000000000
+      internalID: 276057346945402597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_8
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 708
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc239f066b34ce40800000000000000
+      internalID: 5675726739927674034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_9
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 678
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4348602cddad25c20800000000000000
+      internalID: 3193855731736937524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_10
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 730
+        width: 68
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befbc04a9904763f0800000000000000
+      internalID: -907685771265392661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_11
+      rect:
+        serializedVersion: 2
+        x: 1255
+        y: 632
+        width: 88
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b94eb1d5558e5d0800000000000000
+      internalID: -3033080490645742803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_12
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 734
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16332ffe2a54fa00800000000000000
+      internalID: 789354992592172571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_13
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 722
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f144af0bb6b5cd0800000000000000
+      internalID: -2568340754627551442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_14
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 701
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24328599535ba3ea0800000000000000
+      internalID: -5892197920650288318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_15
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 714
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e306e01595f7700800000000000000
+      internalID: 540248684976160353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_16
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 192
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15fff074719e8a30800000000000000
+      internalID: 4219469830190789915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_17
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 179
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4370900374ed520800000000000000
+      internalID: 2728696695868568751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_18
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 166
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2adbbb0e39b482600800000000000000
+      internalID: 443687661798669730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_19
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 152
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335dfab00c6d05d00800000000000000
+      internalID: 959502840948053299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_20
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 129
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bba4a24a98af570800000000000000
+      internalID: 8501258584792415003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_21
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 122
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb63b93fb14c5c00800000000000000
+      internalID: 890659115875134429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_22
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 115
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aaf362f254fffa10800000000000000
+      internalID: 1945542201138477737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_23
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 112
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ca5ec5b09413840800000000000000
+      internalID: 5202019357741657123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_24
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 101
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0dfbe41d29ee310800000000000000
+      internalID: 1436246758844780748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_25
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 96
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d09221d1d68fb80800000000000000
+      internalID: -8360812736587166343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_26
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 97
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0841643623c1babb0800000000000000
+      internalID: -4923810764860025728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_27
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 100
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b6fe9b6dfddedb0800000000000000
+      internalID: -4760903117725275233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_28
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d237c029c4c44f0800000000000000
+      internalID: -843214840067314323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_29
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 64
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c84786698758b6e0800000000000000
+      internalID: -1821609801629087545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_30
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 66
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d78918ec8defc4a0800000000000000
+      internalID: -6570772141865072683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_31
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 70
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862c2a76ae4fb18f0800000000000000
+      internalID: -568591640333991320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_32
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 53
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c983dc44dedd9880800000000000000
+      internalID: -8602474709804414523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_33
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 54
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd6cf14baefd2890800000000000000
+      internalID: -7481043394492600874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_34
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ae46689be0665e80800000000000000
+      internalID: -8190252307336245593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_35
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 41
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6b32d1a0610ed70800000000000000
+      internalID: 9070273882218542752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_36
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3fd83a97fec9610800000000000000
+      internalID: 1629440470915347441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_37
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 25
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9296ddf702a66a090800000000000000
+      internalID: -8023608998297245399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_38
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 31
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f79cabcee2c9c30800000000000000
+      internalID: 4367417332923465494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_39
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 5
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13ebff9d418818e0800000000000000
+      internalID: -1722484687072664802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Towel_40
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620dc14594a67d0a0800000000000000
+      internalID: -6856895044471959514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Towel_0: -7600872652282376241
+      Towel_1: -7597734415151676039
+      Towel_10: -907685771265392661
+      Towel_11: -3033080490645742803
+      Towel_12: 789354992592172571
+      Towel_13: -2568340754627551442
+      Towel_14: -5892197920650288318
+      Towel_15: 540248684976160353
+      Towel_16: 4219469830190789915
+      Towel_17: 2728696695868568751
+      Towel_18: 443687661798669730
+      Towel_19: 959502840948053299
+      Towel_2: 8394131307432718534
+      Towel_20: 8501258584792415003
+      Towel_21: 890659115875134429
+      Towel_22: 1945542201138477737
+      Towel_23: 5202019357741657123
+      Towel_24: 1436246758844780748
+      Towel_25: -8360812736587166343
+      Towel_26: -4923810764860025728
+      Towel_27: -4760903117725275233
+      Towel_28: -843214840067314323
+      Towel_29: -1821609801629087545
+      Towel_3: -7387575320356903778
+      Towel_30: -6570772141865072683
+      Towel_31: -568591640333991320
+      Towel_32: -8602474709804414523
+      Towel_33: -7481043394492600874
+      Towel_34: -8190252307336245593
+      Towel_35: 9070273882218542752
+      Towel_36: 1629440470915347441
+      Towel_37: -8023608998297245399
+      Towel_38: 4367417332923465494
+      Towel_39: -1722484687072664802
+      Towel_4: -1718007419987339733
+      Towel_40: -6856895044471959514
+      Towel_5: -7562943683684872742
+      Towel_6: -4445616700075967455
+      Towel_7: 276057346945402597
+      Towel_8: 5675726739927674034
+      Towel_9: 3193855731736937524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
