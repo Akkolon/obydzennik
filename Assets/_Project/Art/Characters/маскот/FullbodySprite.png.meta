@@ -1,0 +1,1367 @@
+fileFormatVersion: 2
+guid: 758d3934195439242a0dae555006d844
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -574327501570437639
+    second: FullbodySprite_0
+  - first:
+      213: 5517066174840903615
+    second: FullbodySprite_1
+  - first:
+      213: 7914124415570934554
+    second: FullbodySprite_2
+  - first:
+      213: -7733853865999633294
+    second: FullbodySprite_3
+  - first:
+      213: -5662563300736920965
+    second: FullbodySprite_4
+  - first:
+      213: -2391115756508062935
+    second: FullbodySprite_5
+  - first:
+      213: -731401283261593041
+    second: FullbodySprite_6
+  - first:
+      213: -8742563840616028350
+    second: FullbodySprite_7
+  - first:
+      213: -4159599596167656506
+    second: FullbodySprite_8
+  - first:
+      213: 2706189182348112336
+    second: FullbodySprite_9
+  - first:
+      213: 9011401918885628842
+    second: FullbodySprite_10
+  - first:
+      213: -3109176300033926474
+    second: FullbodySprite_11
+  - first:
+      213: 922040559212364544
+    second: FullbodySprite_12
+  - first:
+      213: -2834127134083014078
+    second: FullbodySprite_13
+  - first:
+      213: -8502000741843244610
+    second: FullbodySprite_14
+  - first:
+      213: -8674929772688295122
+    second: FullbodySprite_15
+  - first:
+      213: -9095838112559326207
+    second: FullbodySprite_16
+  - first:
+      213: 1345350950071170787
+    second: FullbodySprite_17
+  - first:
+      213: 3686383020648543955
+    second: FullbodySprite_18
+  - first:
+      213: 1264747882037459836
+    second: FullbodySprite_19
+  - first:
+      213: 7977533732321355219
+    second: FullbodySprite_20
+  - first:
+      213: -6116112904653286603
+    second: FullbodySprite_21
+  - first:
+      213: 6708205206957313906
+    second: FullbodySprite_22
+  - first:
+      213: 7304793234603076920
+    second: FullbodySprite_23
+  - first:
+      213: -5902389633905057373
+    second: FullbodySprite_24
+  - first:
+      213: 3051987403187113161
+    second: FullbodySprite_25
+  - first:
+      213: -5939631358027261780
+    second: FullbodySprite_26
+  - first:
+      213: -1214730943559040946
+    second: FullbodySprite_27
+  - first:
+      213: -4929442870091131744
+    second: FullbodySprite_28
+  - first:
+      213: 3164051796370184413
+    second: FullbodySprite_29
+  - first:
+      213: -7061789251402765979
+    second: FullbodySprite_30
+  - first:
+      213: 5962403014513200280
+    second: FullbodySprite_31
+  - first:
+      213: -7621951027104023337
+    second: FullbodySprite_32
+  - first:
+      213: -2823117123660137097
+    second: FullbodySprite_33
+  - first:
+      213: -830713131736362526
+    second: FullbodySprite_34
+  - first:
+      213: -3942285583436526094
+    second: FullbodySprite_35
+  - first:
+      213: 6810123180361030540
+    second: FullbodySprite_36
+  - first:
+      213: 3224012701419115138
+    second: FullbodySprite_37
+  - first:
+      213: -584125129257732866
+    second: FullbodySprite_38
+  - first:
+      213: -7056422999149768342
+    second: FullbodySprite_39
+  - first:
+      213: -8567808412021249008
+    second: FullbodySprite_40
+  - first:
+      213: -5349335266772212
+    second: FullbodySprite_41
+  - first:
+      213: -801950656447310440
+    second: FullbodySprite_42
+  - first:
+      213: -314061170457779535
+    second: FullbodySprite_43
+  - first:
+      213: -7240092651235778267
+    second: FullbodySprite_44
+  - first:
+      213: 703383948322809314
+    second: FullbodySprite_45
+  - first:
+      213: -496570191263633277
+    second: FullbodySprite_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FullbodySprite_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 142
+        height: 1141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd08242e249708f0800000000000000
+      internalID: -574327501570437639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1045
+        width: 5
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb717b1947e809c40800000000000000
+      internalID: 5517066174840903615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1bf952a93e94dd60800000000000000
+      internalID: 7914124415570934554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1011
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2747f4472e4dba490800000000000000
+      internalID: -7733853865999633294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 992
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b729965fda88a61b0800000000000000
+      internalID: -5662563300736920965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_5
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 1044
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b5f7c53ec01ded0800000000000000
+      internalID: -2391115756508062935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 386
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a8de2786a89d5f0800000000000000
+      internalID: -731401283261593041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_7
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1048
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24728edc18c2ca680800000000000000
+      internalID: -8742563840616028350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 350
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb819ea4322646c0800000000000000
+      internalID: -4159599596167656506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_9
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1010
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d13ddc29b05e8520800000000000000
+      internalID: 2706189182348112336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_10
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1055
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab837ffc4eee0d70800000000000000
+      internalID: 9011401918885628842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_11
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 210
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ba1a64d0acf9d4d0800000000000000
+      internalID: -3109176300033926474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1016
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0030b50e00fbbcc00800000000000000
+      internalID: 922040559212364544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_13
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1055
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242afac23682ba8d0800000000000000
+      internalID: -2834127134083014078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1009
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9635eee53d20a80800000000000000
+      internalID: -8502000741843244610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_15
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 132
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b347f55557c9780800000000000000
+      internalID: -8674929772688295122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_16
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 257
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c117ead6715c180800000000000000
+      internalID: -9095838112559326207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_17
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6f935af85aba210800000000000000
+      internalID: 1345350950071170787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_18
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1040
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6b9c373d9a82330800000000000000
+      internalID: 3686383020648543955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_19
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 731
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b354f6f794d8110800000000000000
+      internalID: 1264747882037459836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_20
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 191
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d5e5baa9a4e5be60800000000000000
+      internalID: 7977533732321355219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_21
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 985
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53355ffb7b33f1ba0800000000000000
+      internalID: -6116112904653286603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_22
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 972
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fcd191815581d50800000000000000
+      internalID: 6708205206957313906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_23
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 169
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d61329eb6df5560800000000000000
+      internalID: 7304793234603076920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_24
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 196
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a1242176ef761ea0800000000000000
+      internalID: -5902389633905057373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_25
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 288
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc4fe18f56da5a20800000000000000
+      internalID: 3051987403187113161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_26
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 242
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca89308dfb0329da0800000000000000
+      internalID: -5939631358027261780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_27
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 272
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e400d7b84a8642fe0800000000000000
+      internalID: -1214730943559040946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_28
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 54
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4d2a3b3d9179bb0800000000000000
+      internalID: -4929442870091131744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_29
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 90
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8d49d4858f8eb20800000000000000
+      internalID: 3164051796370184413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_30
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 74
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 569677f371c7ffd90800000000000000
+      internalID: -7061789251402765979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_31
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 92
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c07c793f5beb250800000000000000
+      internalID: 5962403014513200280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_32
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 68
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc7a067ce3693690800000000000000
+      internalID: -7621951027104023337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_33
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 88
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d3aecfee542d8d0800000000000000
+      internalID: -2823117123660137097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_34
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 94
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e11a98dec6b874f0800000000000000
+      internalID: -830713131736362526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_35
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 54
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd4f1426203a49c0800000000000000
+      internalID: -3942285583436526094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_36
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 46
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b921273fa628e50800000000000000
+      internalID: 6810123180361030540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_37
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 36
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2821f6b687efdbc20800000000000000
+      internalID: 3224012701419115138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_38
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 354
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4b63e2a45c4e7f0800000000000000
+      internalID: -584125129257732866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_39
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6118c63bac821e90800000000000000
+      internalID: -7056422999149768342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_40
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 20
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01caed9b4a7091980800000000000000
+      internalID: -8567808412021249008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_41
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 39
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bb3a3decefceff0800000000000000
+      internalID: -5349335266772212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_42
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895111b7026eed4f0800000000000000
+      internalID: -801950656447310440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_43
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 48
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2ee19870b34abf0800000000000000
+      internalID: -314061170457779535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_44
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 62
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521ec26e716068b90800000000000000
+      internalID: -7240092651235778267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_45
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 6
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e52e7c69fbe2c900800000000000000
+      internalID: 703383948322809314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FullbodySprite_46
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 13
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380feafba04db19f0800000000000000
+      internalID: -496570191263633277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FullbodySprite_0: -574327501570437639
+      FullbodySprite_1: 5517066174840903615
+      FullbodySprite_10: 9011401918885628842
+      FullbodySprite_11: -3109176300033926474
+      FullbodySprite_12: 922040559212364544
+      FullbodySprite_13: -2834127134083014078
+      FullbodySprite_14: -8502000741843244610
+      FullbodySprite_15: -8674929772688295122
+      FullbodySprite_16: -9095838112559326207
+      FullbodySprite_17: 1345350950071170787
+      FullbodySprite_18: 3686383020648543955
+      FullbodySprite_19: 1264747882037459836
+      FullbodySprite_2: 7914124415570934554
+      FullbodySprite_20: 7977533732321355219
+      FullbodySprite_21: -6116112904653286603
+      FullbodySprite_22: 6708205206957313906
+      FullbodySprite_23: 7304793234603076920
+      FullbodySprite_24: -5902389633905057373
+      FullbodySprite_25: 3051987403187113161
+      FullbodySprite_26: -5939631358027261780
+      FullbodySprite_27: -1214730943559040946
+      FullbodySprite_28: -4929442870091131744
+      FullbodySprite_29: 3164051796370184413
+      FullbodySprite_3: -7733853865999633294
+      FullbodySprite_30: -7061789251402765979
+      FullbodySprite_31: 5962403014513200280
+      FullbodySprite_32: -7621951027104023337
+      FullbodySprite_33: -2823117123660137097
+      FullbodySprite_34: -830713131736362526
+      FullbodySprite_35: -3942285583436526094
+      FullbodySprite_36: 6810123180361030540
+      FullbodySprite_37: 3224012701419115138
+      FullbodySprite_38: -584125129257732866
+      FullbodySprite_39: -7056422999149768342
+      FullbodySprite_4: -5662563300736920965
+      FullbodySprite_40: -8567808412021249008
+      FullbodySprite_41: -5349335266772212
+      FullbodySprite_42: -801950656447310440
+      FullbodySprite_43: -314061170457779535
+      FullbodySprite_44: -7240092651235778267
+      FullbodySprite_45: 703383948322809314
+      FullbodySprite_46: -496570191263633277
+      FullbodySprite_5: -2391115756508062935
+      FullbodySprite_6: -731401283261593041
+      FullbodySprite_7: -8742563840616028350
+      FullbodySprite_8: -4159599596167656506
+      FullbodySprite_9: 2706189182348112336
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

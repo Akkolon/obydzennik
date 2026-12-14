@@ -15,7 +15,7 @@ MonoBehaviour:
   titleKey: village.zalesse
   disaster: 0
   disasterIcon: {fileID: 0}
-  villageGray: {fileID: 21300000, guid: ac71fb17669d71143b6571f351c67bda, type: 3}
+  villageGray: {fileID: 21300000, guid: ac08d6f7bacf734449d75525d27be514, type: 3}
   villageColor: {fileID: 21300000, guid: 5daf7fe7a83e78645a9705b1876a563c, type: 3}
   intro: {fileID: 11400000, guid: 2a96103fa425e3c4fb906ea5c38ad3c1, type: 2}
   factKeys:

@@ -1,0 +1,4487 @@
+fileFormatVersion: 2
+guid: 3419927f204e99b49a9cfbf509ca78d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6489936797094817297
+    second: Tow_3_0
+  - first:
+      213: 535128918332274018
+    second: Tow_3_1
+  - first:
+      213: -129463926547198214
+    second: Tow_3_2
+  - first:
+      213: -246841730383446787
+    second: Tow_3_3
+  - first:
+      213: -9158883061774487805
+    second: Tow_3_4
+  - first:
+      213: 6310187528486235144
+    second: Tow_3_5
+  - first:
+      213: 2492413865595130157
+    second: Tow_3_6
+  - first:
+      213: -6698947625648623990
+    second: Tow_3_7
+  - first:
+      213: -5977467581370730271
+    second: Tow_3_8
+  - first:
+      213: 1531867791694038652
+    second: Tow_3_9
+  - first:
+      213: 6006595356608933359
+    second: Tow_3_10
+  - first:
+      213: -158894829639826552
+    second: Tow_3_11
+  - first:
+      213: -7547185958188610194
+    second: Tow_3_12
+  - first:
+      213: 3196908118897539504
+    second: Tow_3_13
+  - first:
+      213: 7506386377648468231
+    second: Tow_3_14
+  - first:
+      213: -5371155844914883023
+    second: Tow_3_15
+  - first:
+      213: 149720642962310715
+    second: Tow_3_16
+  - first:
+      213: -3285359996916054017
+    second: Tow_3_17
+  - first:
+      213: -7203211344817852149
+    second: Tow_3_18
+  - first:
+      213: 3746799298144069775
+    second: Tow_3_19
+  - first:
+      213: 7763053535845507330
+    second: Tow_3_20
+  - first:
+      213: 5267227805676106656
+    second: Tow_3_21
+  - first:
+      213: 1894247463459988661
+    second: Tow_3_22
+  - first:
+      213: -1819064717062816565
+    second: Tow_3_23
+  - first:
+      213: -5567254803032239358
+    second: Tow_3_24
+  - first:
+      213: -7244942307120498602
+    second: Tow_3_25
+  - first:
+      213: -4525822087880924166
+    second: Tow_3_26
+  - first:
+      213: 2715014747231161354
+    second: Tow_3_27
+  - first:
+      213: -5304310319254902880
+    second: Tow_3_28
+  - first:
+      213: -4918695303861087279
+    second: Tow_3_29
+  - first:
+      213: 2666635867748219628
+    second: Tow_3_30
+  - first:
+      213: -6776073359552162104
+    second: Tow_3_31
+  - first:
+      213: 5697053037283655968
+    second: Tow_3_32
+  - first:
+      213: 3061631977644679770
+    second: Tow_3_33
+  - first:
+      213: 7316633365511399133
+    second: Tow_3_34
+  - first:
+      213: -7840532967337616796
+    second: Tow_3_35
+  - first:
+      213: -6829068054015947652
+    second: Tow_3_36
+  - first:
+      213: 4168129643628892376
+    second: Tow_3_37
+  - first:
+      213: -2553325756573264662
+    second: Tow_3_38
+  - first:
+      213: -447532004876477306
+    second: Tow_3_39
+  - first:
+      213: 49405058777249953
+    second: Tow_3_40
+  - first:
+      213: 2235852706224174440
+    second: Tow_3_41
+  - first:
+      213: 8395463284752193642
+    second: Tow_3_42
+  - first:
+      213: -8124727750862663657
+    second: Tow_3_43
+  - first:
+      213: 1739085063553600535
+    second: Tow_3_44
+  - first:
+      213: 1919013461624047347
+    second: Tow_3_45
+  - first:
+      213: -3401647265357369793
+    second: Tow_3_46
+  - first:
+      213: 4072395880633911368
+    second: Tow_3_47
+  - first:
+      213: 4265018948463418551
+    second: Tow_3_48
+  - first:
+      213: -2571232291142156646
+    second: Tow_3_49
+  - first:
+      213: -5315414038014530589
+    second: Tow_3_50
+  - first:
+      213: 569174400736131415
+    second: Tow_3_51
+  - first:
+      213: -5779607584580629275
+    second: Tow_3_52
+  - first:
+      213: 9056700164667009840
+    second: Tow_3_53
+  - first:
+      213: 771889341771901796
+    second: Tow_3_54
+  - first:
+      213: 370625838901431417
+    second: Tow_3_55
+  - first:
+      213: 1933619258159352649
+    second: Tow_3_56
+  - first:
+      213: 1165656408606886100
+    second: Tow_3_57
+  - first:
+      213: -5553787841711031021
+    second: Tow_3_58
+  - first:
+      213: -5602846031212237149
+    second: Tow_3_59
+  - first:
+      213: 8968086441657559289
+    second: Tow_3_60
+  - first:
+      213: -1815543900331440563
+    second: Tow_3_61
+  - first:
+      213: 2359240400103410931
+    second: Tow_3_62
+  - first:
+      213: -6880792585499893312
+    second: Tow_3_63
+  - first:
+      213: 5066833888288255048
+    second: Tow_3_64
+  - first:
+      213: -6852615051952237815
+    second: Tow_3_65
+  - first:
+      213: -5250712277301674999
+    second: Tow_3_66
+  - first:
+      213: -7208265278963385002
+    second: Tow_3_67
+  - first:
+      213: 896213868914758216
+    second: Tow_3_68
+  - first:
+      213: -4472623867727456649
+    second: Tow_3_69
+  - first:
+      213: 4579559369817009172
+    second: Tow_3_70
+  - first:
+      213: -2893096604475837812
+    second: Tow_3_71
+  - first:
+      213: 5032267977773831135
+    second: Tow_3_72
+  - first:
+      213: 5646300809090819326
+    second: Tow_3_73
+  - first:
+      213: -7941193045196773725
+    second: Tow_3_74
+  - first:
+      213: -8134681082303875539
+    second: Tow_3_75
+  - first:
+      213: 7304814385604189480
+    second: Tow_3_76
+  - first:
+      213: 6527845811056658204
+    second: Tow_3_77
+  - first:
+      213: 5296441463714805582
+    second: Tow_3_78
+  - first:
+      213: -8355596361803801682
+    second: Tow_3_79
+  - first:
+      213: 3174519638420443881
+    second: Tow_3_80
+  - first:
+      213: -2649903445643638172
+    second: Tow_3_81
+  - first:
+      213: -5171277740877796732
+    second: Tow_3_82
+  - first:
+      213: 8837812198126459696
+    second: Tow_3_83
+  - first:
+      213: -2400243717651622425
+    second: Tow_3_84
+  - first:
+      213: -2867970521848464204
+    second: Tow_3_85
+  - first:
+      213: -8363703289231969961
+    second: Tow_3_86
+  - first:
+      213: -2754118638307309186
+    second: Tow_3_87
+  - first:
+      213: 636357648487432378
+    second: Tow_3_88
+  - first:
+      213: 2798175716639198779
+    second: Tow_3_89
+  - first:
+      213: -389920938658938021
+    second: Tow_3_90
+  - first:
+      213: -1173296334905648147
+    second: Tow_3_91
+  - first:
+      213: -3594991557828839645
+    second: Tow_3_92
+  - first:
+      213: -8336621634786672563
+    second: Tow_3_93
+  - first:
+      213: 359137305253460125
+    second: Tow_3_94
+  - first:
+      213: 1786298080635033016
+    second: Tow_3_95
+  - first:
+      213: -1125442379595295285
+    second: Tow_3_96
+  - first:
+      213: -5498032034774967358
+    second: Tow_3_97
+  - first:
+      213: -6909474357690947214
+    second: Tow_3_98
+  - first:
+      213: -4175786652627965216
+    second: Tow_3_99
+  - first:
+      213: -6359661257009613061
+    second: Tow_3_100
+  - first:
+      213: 4043971159277416367
+    second: Tow_3_101
+  - first:
+      213: 8796275563007142542
+    second: Tow_3_102
+  - first:
+      213: 6013671779988791079
+    second: Tow_3_103
+  - first:
+      213: 7935941577991097307
+    second: Tow_3_104
+  - first:
+      213: -6682260176003716415
+    second: Tow_3_105
+  - first:
+      213: 5939627072937078563
+    second: Tow_3_106
+  - first:
+      213: -7229860997533560378
+    second: Tow_3_107
+  - first:
+      213: 4970442672157676935
+    second: Tow_3_108
+  - first:
+      213: -1617020766160288395
+    second: Tow_3_109
+  - first:
+      213: -3829949246695694963
+    second: Tow_3_110
+  - first:
+      213: 3056938584274082431
+    second: Tow_3_111
+  - first:
+      213: 3042056567900586190
+    second: Tow_3_112
+  - first:
+      213: 626880559205886367
+    second: Tow_3_113
+  - first:
+      213: 5717154665543607236
+    second: Tow_3_114
+  - first:
+      213: -4888627236655654985
+    second: Tow_3_115
+  - first:
+      213: 4650899380850424747
+    second: Tow_3_116
+  - first:
+      213: -2533831867902989951
+    second: Tow_3_117
+  - first:
+      213: -228864988788206139
+    second: Tow_3_118
+  - first:
+      213: 5942782926851125833
+    second: Tow_3_119
+  - first:
+      213: 7205922705799417444
+    second: Tow_3_120
+  - first:
+      213: -2530130443413265344
+    second: Tow_3_121
+  - first:
+      213: -3560393398164995019
+    second: Tow_3_122
+  - first:
+      213: -4613057766849538468
+    second: Tow_3_123
+  - first:
+      213: -1607868796565616293
+    second: Tow_3_124
+  - first:
+      213: 6460731241713798316
+    second: Tow_3_125
+  - first:
+      213: 8522332690512596477
+    second: Tow_3_126
+  - first:
+      213: 2105355957378028497
+    second: Tow_3_127
+  - first:
+      213: -1967071039303070499
+    second: Tow_3_128
+  - first:
+      213: -7624052105999082436
+    second: Tow_3_129
+  - first:
+      213: -2182432324346604327
+    second: Tow_3_130
+  - first:
+      213: -2085479222666810541
+    second: Tow_3_131
+  - first:
+      213: 4091450726461814012
+    second: Tow_3_132
+  - first:
+      213: 3673531452007277606
+    second: Tow_3_133
+  - first:
+      213: 90416509324270899
+    second: Tow_3_134
+  - first:
+      213: -5989875445156352410
+    second: Tow_3_135
+  - first:
+      213: 748704090757287622
+    second: Tow_3_136
+  - first:
+      213: -5922521619093659583
+    second: Tow_3_137
+  - first:
+      213: 1039449136151803662
+    second: Tow_3_138
+  - first:
+      213: 2987519997173371199
+    second: Tow_3_139
+  - first:
+      213: -3902473093764596476
+    second: Tow_3_140
+  - first:
+      213: -2243956937306838974
+    second: Tow_3_141
+  - first:
+      213: -227779532032965414
+    second: Tow_3_142
+  - first:
+      213: 6995089170022742451
+    second: Tow_3_143
+  - first:
+      213: -6925556354347681950
+    second: Tow_3_144
+  - first:
+      213: -3155277231018906041
+    second: Tow_3_145
+  - first:
+      213: -6345036644988499263
+    second: Tow_3_146
+  - first:
+      213: -3895593089739626625
+    second: Tow_3_147
+  - first:
+      213: 3020322223837419195
+    second: Tow_3_148
+  - first:
+      213: 8221423515263497897
+    second: Tow_3_149
+  - first:
+      213: -7054000889872952812
+    second: Tow_3_150
+  - first:
+      213: -7937698856727326855
+    second: Tow_3_151
+  - first:
+      213: -7154596364054655151
+    second: Tow_3_152
+  - first:
+      213: -8681874491061579549
+    second: Tow_3_153
+  - first:
+      213: -246230605159400727
+    second: Tow_3_154
+  - first:
+      213: -1086960962932337781
+    second: Tow_3_155
+  - first:
+      213: -4758807817494754197
+    second: Tow_3_156
+  - first:
+      213: 1382887006822527577
+    second: Tow_3_157
+  - first:
+      213: -4710208125552837532
+    second: Tow_3_158
+  - first:
+      213: -5393551116086826868
+    second: Tow_3_159
+  - first:
+      213: -3295164811515252097
+    second: Tow_3_160
+  - first:
+      213: -3016169526415156012
+    second: Tow_3_161
+  - first:
+      213: 718076156150979601
+    second: Tow_3_162
+  - first:
+      213: 4817908447364980467
+    second: Tow_3_163
+  - first:
+      213: -3283024391686074558
+    second: Tow_3_164
+  - first:
+      213: -4602404992889383389
+    second: Tow_3_165
+  - first:
+      213: 7637930469960880472
+    second: Tow_3_166
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Tow_3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 984
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ea29db123e01a50800000000000000
+      internalID: 6489936797094817297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 978
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265fb3e7ae82d6700800000000000000
+      internalID: 535128918332274018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1024
+        height: 985
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe4de6ae3d043ef0800000000000000
+      internalID: -129463926547198214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 970
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc70c801ca039cf0800000000000000
+      internalID: -246841730383446787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 944
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fe693916c15e080800000000000000
+      internalID: -9158883061774487805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_5
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 979
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ca585df1a429750800000000000000
+      internalID: 6310187528486235144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 976
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d215e049435d69220800000000000000
+      internalID: 2492413865595130157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_7
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 979
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e644480ae8803a0800000000000000
+      internalID: -6698947625648623990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_8
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 961
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e8fbfb97e4cb0da0800000000000000
+      internalID: -5977467581370730271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 978
+        width: 74
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7609cee3a9424510800000000000000
+      internalID: 1531867791694038652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_10
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 918
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fedaf2c07a6bb5350800000000000000
+      internalID: 6006595356608933359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_11
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 986
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8830caa8efd7bcdf0800000000000000
+      internalID: -158894829639826552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_12
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 988
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d0a549b52034790800000000000000
+      internalID: -7547185958188610194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_13
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 982
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b933760ff2bd5c20800000000000000
+      internalID: 3196908118897539504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_14
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 978
+        width: 65
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7017192d3aa0c2860800000000000000
+      internalID: 7506386377648468231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_15
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 978
+        width: 66
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136d5967732d575b0800000000000000
+      internalID: -5371155844914883023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_16
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1012
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b36cf4ba12ae31200800000000000000
+      internalID: 149720642962310715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_17
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 991
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff74a884d7e0862d0800000000000000
+      internalID: -3285359996916054017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_18
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1016
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b017116327d090c90800000000000000
+      internalID: -7203211344817852149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_19
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 998
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f886f8a3c1e4ff330800000000000000
+      internalID: 3746799298144069775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1009
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20169687f08ebbb60800000000000000
+      internalID: 7763053535845507330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_21
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 978
+        width: 24
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3726448c3f81940800000000000000
+      internalID: 5267227805676106656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_22
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1008
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4a7382808b94a10800000000000000
+      internalID: 1894247463459988661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_23
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 999
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc3604174261c6e0800000000000000
+      internalID: -1819064717062816565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_24
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1004
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2031d23d0432db2b0800000000000000
+      internalID: -5567254803032239358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_25
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1011
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65832e56b5bc47b90800000000000000
+      internalID: -7244942307120498602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_26
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1016
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3ad373acc0131c0800000000000000
+      internalID: -4525822087880924166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_27
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 993
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c09a0278bada520800000000000000
+      internalID: 2715014747231161354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_28
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1007
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a76f5a3edd4366b0800000000000000
+      internalID: -5304310319254902880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_29
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 987
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d35af67ea84dbbb0800000000000000
+      internalID: -4918695303861087279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_30
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1008
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceab27a713bc10520800000000000000
+      internalID: 2666635867748219628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_31
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1013
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6d7ef3e2d86f1a0800000000000000
+      internalID: -6776073359552162104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_32
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 979
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0214ad99d8fff0f40800000000000000
+      internalID: 5697053037283655968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_33
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1005
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52ec7cff0a1d7a20800000000000000
+      internalID: 3061631977644679770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_34
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 1000
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6e31fd747e98560800000000000000
+      internalID: 7316633365511399133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_35
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 991
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a1a10aec4d03390800000000000000
+      internalID: -7840532967337616796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_36
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1008
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c496d69c64a31a0800000000000000
+      internalID: -6829068054015947652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_37
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1014
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d09642c3db28d930800000000000000
+      internalID: 4168129643628892376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_38
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 979
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae45893a0c3c09cd0800000000000000
+      internalID: -2553325756573264662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_39
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 985
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c18bf330c0ac9f0800000000000000
+      internalID: -447532004876477306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_40
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 982
+        width: 79
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a87682a3a58fa000800000000000000
+      internalID: 49405058777249953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_41
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 988
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8657694b038570f10800000000000000
+      internalID: 2235852706224174440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_42
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 991
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a681d7c506da28470800000000000000
+      internalID: 8395463284752193642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_43
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 990
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7109211482b2f3f80800000000000000
+      internalID: -8124727750862663657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_44
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 989
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ccc47b6a8722810800000000000000
+      internalID: 1739085063553600535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_45
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 991
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f64b437394b1aa10800000000000000
+      internalID: 1919013461624047347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_46
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 988
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ee139b5dbeac0d0800000000000000
+      internalID: -3401647265357369793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_47
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 977
+        width: 101
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848c2f91a7e048830800000000000000
+      internalID: 4072395880633911368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_48
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1014
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bcd877f224603b30800000000000000
+      internalID: 4265018948463418551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_49
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 988
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e357baad5215cd0800000000000000
+      internalID: -2571232291142156646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_50
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1011
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebe40e381bdb36b0800000000000000
+      internalID: -5315414038014530589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_51
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 995
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7597f131a1d16e700800000000000000
+      internalID: 569174400736131415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_52
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 1017
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec0be30685bacfa0800000000000000
+      internalID: -5779607584580629275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_53
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 999
+        width: 51
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03be238b0dcdfad70800000000000000
+      internalID: 9056700164667009840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_54
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 984
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b6936444d46ba00800000000000000
+      internalID: 771889341771901796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_55
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 977
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c0d40ac3ab42500800000000000000
+      internalID: 370625838901431417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_56
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 987
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b4175787895da10800000000000000
+      internalID: 1933619258159352649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_57
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 979
+        width: 62
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8cb25e35e3d2010800000000000000
+      internalID: 1165656408606886100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_58
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 990
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d3ee8126bfce2b0800000000000000
+      internalID: -5553787841711031021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_59
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 991
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae23624831be32b0800000000000000
+      internalID: -5602846031212237149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_60
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 983
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f8eefd8a1b057c70800000000000000
+      internalID: 8968086441657559289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_61
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 983
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d460e9a1174edc6e0800000000000000
+      internalID: -1815543900331440563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_62
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1002
+        width: 44
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc0ae3e4a4bdb020800000000000000
+      internalID: 2359240400103410931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_63
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 979
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1232879938280a0800000000000000
+      internalID: -6880792585499893312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_64
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1003
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c255f7392015640800000000000000
+      internalID: 5066833888288255048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_65
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 997
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90354edbaee96e0a0800000000000000
+      internalID: -6852615051952237815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_66
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 995
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90cb6a5d009b127b0800000000000000
+      internalID: -5250712277301674999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_67
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 984
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65dfa987be817fb90800000000000000
+      internalID: -7208265278963385002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_68
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 977
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8425173f3cdff6c00800000000000000
+      internalID: 896213868914758216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_69
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 987
+        width: 25
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776db2e0a4c0ee1c0800000000000000
+      internalID: -4472623867727456649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_70
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 977
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41c21c9bbfcdd8f30800000000000000
+      internalID: 4579559369817009172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_71
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 995
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82345d67f7a9d7d0800000000000000
+      internalID: -2893096604475837812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_72
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 983
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd358cd401536d540800000000000000
+      internalID: 5032267977773831135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_73
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1007
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4ebd4aba0bb5e40800000000000000
+      internalID: 5646300809090819326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_74
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 1001
+        width: 36
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a66e38eff63bc190800000000000000
+      internalID: -7941193045196773725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_75
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 990
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26ff20b7aecb1f80800000000000000
+      internalID: -8134681082303875539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_76
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 978
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dd91c2bf9ef5560800000000000000
+      internalID: 7304814385604189480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_77
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1018
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17cd8cdd21979a50800000000000000
+      internalID: 6527845811056658204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_78
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 991
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47fe52137db08940800000000000000
+      internalID: 5296441463714805582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_79
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 997
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab5328f065fa0c80800000000000000
+      internalID: -8355596361803801682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_80
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 989
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e25d84bac82e0c20800000000000000
+      internalID: 3174519638420443881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_81
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1003
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ac3512bd6a93bd0800000000000000
+      internalID: -2649903445643638172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_82
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 980
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a28141b4eeb38b0800000000000000
+      internalID: -5171277740877796732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_83
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1010
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b11f49e5736aa70800000000000000
+      internalID: 8837812198126459696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_84
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 991
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5130b4e0f90bed0800000000000000
+      internalID: -2400243717651622425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_85
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1001
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc3eea610ce238d0800000000000000
+      internalID: -2867970521848464204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_86
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 997
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751ff86db282eeb80800000000000000
+      internalID: -8363703289231969961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_87
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 974
+        width: 224
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79096eb0b767c9d0800000000000000
+      internalID: -2754118638307309186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_88
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 990
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab04234e8ebc4d800800000000000000
+      internalID: 636357648487432378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_89
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 969
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e47692dfd15d620800000000000000
+      internalID: 2798175716639198779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_90
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 970
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b534fb0e8f8b69af0800000000000000
+      internalID: -389920938658938021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_91
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 964
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb5ea5233d97bfe0800000000000000
+      internalID: -1173296334905648147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_92
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 965
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3277519a9360c1ec0800000000000000
+      internalID: -3594991557828839645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_93
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 986
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4044bfdace5e4c80800000000000000
+      internalID: -8336621634786672563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_94
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1003
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d983931f979ebf400800000000000000
+      internalID: 359137305253460125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_95
+      rect:
+        serializedVersion: 2
+        x: 891
+        y: 994
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5963fd3a43ac810800000000000000
+      internalID: 1786298080635033016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_96
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 972
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc55d0d5e10a160f0800000000000000
+      internalID: -1125442379595295285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_97
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 967
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb15838ef013b3b0800000000000000
+      internalID: -5498032034774967358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_98
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1007
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279292dfdad9c10a0800000000000000
+      internalID: -6909474357690947214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_99
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 992
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eaea48e920ac06c0800000000000000
+      internalID: -4175786652627965216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_100
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 951
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6b02c18c1fdb7a0800000000000000
+      internalID: -6359661257009613061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_101
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1007
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafa7aee7521f1830800000000000000
+      internalID: 4043971159277416367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_102
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 988
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a6d771506a21a70800000000000000
+      internalID: 8796275563007142542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_103
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 966
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fd5024f9ad47350800000000000000
+      internalID: 6013671779988791079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_104
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 994
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb896a91d0222e60800000000000000
+      internalID: 7935941577991097307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_105
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 978
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca2f8826c7d343a0800000000000000
+      internalID: -6682260176003716415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_106
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 986
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f25b47a5bcd6250800000000000000
+      internalID: 5939627072937078563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_107
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1014
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c19f8a6abf5aab90800000000000000
+      internalID: -7229860997533560378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_108
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 975
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785d66a964f8af440800000000000000
+      internalID: 4970442672157676935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_109
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 970
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57506963e203f89e0800000000000000
+      internalID: -1617020766160288395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_110
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 1002
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d9deab37949dac0800000000000000
+      internalID: -3829949246695694963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_111
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 992
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a97df227d6c6a20800000000000000
+      internalID: 3056938584274082431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_112
+      rect:
+        serializedVersion: 2
+        x: 929
+        y: 977
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0cb5cb45e873a20800000000000000
+      internalID: 3042056567900586190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_113
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1007
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99a0181c8023b800800000000000000
+      internalID: 626880559205886367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_114
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 992
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3a1b5a0e9675f40800000000000000
+      internalID: 5717154665543607236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_115
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1006
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b717d7ed6b182cb0800000000000000
+      internalID: -4888627236655654985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_116
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 978
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab7ca968505b8040800000000000000
+      internalID: 4650899380850424747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_117
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1018
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189e319475506dcd0800000000000000
+      internalID: -2533831867902989951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_118
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 1002
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c551c95188e2dcf0800000000000000
+      internalID: -228864988788206139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_119
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 991
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942b734f591097250800000000000000
+      internalID: 5942782926851125833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_120
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 986
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e8816b584900460800000000000000
+      internalID: 7205922705799417444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_121
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 947
+        width: 70
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04463f454cb23ecd0800000000000000
+      internalID: -2530130443413265344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_122
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 986
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534cab17111f69ec0800000000000000
+      internalID: -3560393398164995019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_123
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 997
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56939ee6602bffb0800000000000000
+      internalID: -4613057766849538468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_124
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 1003
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59854f29d3bfa9e0800000000000000
+      internalID: -1607868796565616293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_125
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 992
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac8e9b75d029a950800000000000000
+      internalID: 6460731241713798316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_126
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 974
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdc3b3cd68654670800000000000000
+      internalID: 8522332690512596477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_127
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 995
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d3154da61ab73d10800000000000000
+      internalID: 2105355957378028497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_128
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 1008
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcc16ecf4f83b4e0800000000000000
+      internalID: -1967071039303070499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_129
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 968
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3c1bd8e00de13690800000000000000
+      internalID: -7624052105999082436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_130
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 975
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d49df03d5176b1e0800000000000000
+      internalID: -2182432324346604327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_131
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 939
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bac7242b3ee03e0800000000000000
+      internalID: -2085479222666810541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_132
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 930
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf435ce12c0c7c830800000000000000
+      internalID: 4091450726461814012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_133
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 933
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6246e1474610bf230800000000000000
+      internalID: 3673531452007277606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_134
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 937
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d9a101659314100800000000000000
+      internalID: 90416509324270899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_135
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 919
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eee92b400bfdca0800000000000000
+      internalID: -5989875445156352410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_136
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 926
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce487b576ee36a00800000000000000
+      internalID: 748704090757287622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_137
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 920
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140e95f57f9fecda0800000000000000
+      internalID: -5922521619093659583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_138
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 874
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e073a6a6b7ddc6e00800000000000000
+      internalID: 1039449136151803662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_139
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 917
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3115eedb9dc57920800000000000000
+      internalID: 2987519997173371199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_140
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 863
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d34acb561a7d9c0800000000000000
+      internalID: -3902473093764596476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_141
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 858
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2486d84fd0ddbd0e0800000000000000
+      internalID: -2243956937306838974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_142
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 845
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad40212f8b3c6dcf0800000000000000
+      internalID: -227779532032965414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_143
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 850
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9336fd98c831160800000000000000
+      internalID: 6995089170022742451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_144
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 848
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 267382b503b73ef90800000000000000
+      internalID: -6925556354347681950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_145
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 832
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e6d3563143634d0800000000000000
+      internalID: -3155277231018906041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_146
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 830
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cacf90f9c6e1f7a0800000000000000
+      internalID: -6345036644988499263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_147
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 752
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f776a9089b210f9c0800000000000000
+      internalID: -3895593089739626625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_148
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 726
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb61c0b6f075ae920800000000000000
+      internalID: 3020322223837419195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_149
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 697
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6f25fc02d581270800000000000000
+      internalID: 8221423515263497897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_150
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 702
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41255d970972b1e90800000000000000
+      internalID: -7054000889872952812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_151
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 690
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f4ebe02f0a7d190800000000000000
+      internalID: -7937698856727326855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_152
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 687
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f88397384c5bc90800000000000000
+      internalID: -7154596364054655151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_153
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 671
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0dfbf1629c38780800000000000000
+      internalID: -8681874491061579549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_154
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eaf4a6b196359cf0800000000000000
+      internalID: -246230605159400727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_155
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8393bf53c65ae0f0800000000000000
+      internalID: -1086960962932337781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_156
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 623
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c8fd3d08155fdb0800000000000000
+      internalID: -4758807817494754197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_157
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 610
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952f826e760013310800000000000000
+      internalID: 1382887006822527577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_158
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 611
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cb3426aaaf1aeb0800000000000000
+      internalID: -4710208125552837532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_159
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 601
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88abbf06d14625b0800000000000000
+      internalID: -5393551116086826868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_160
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 576
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72344dff093542d0800000000000000
+      internalID: -3295164811515252097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_161
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 143
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc9aabcbc96426d0800000000000000
+      internalID: -3016169526415156012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_162
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 137
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c9e01a57e17f900800000000000000
+      internalID: 718076156150979601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_163
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 134
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe1b8dd436acd240800000000000000
+      internalID: 4817908447364980467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_164
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 129
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fcb90c5ba5072d0800000000000000
+      internalID: -3283024391686074558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_165
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 74
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32618562b09f020c0800000000000000
+      internalID: -4602404992889383389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Tow_3_166
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 0
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85196218b416ff960800000000000000
+      internalID: 7637930469960880472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Tow_3_0: 6489936797094817297
+      Tow_3_1: 535128918332274018
+      Tow_3_10: 6006595356608933359
+      Tow_3_100: -6359661257009613061
+      Tow_3_101: 4043971159277416367
+      Tow_3_102: 8796275563007142542
+      Tow_3_103: 6013671779988791079
+      Tow_3_104: 7935941577991097307
+      Tow_3_105: -6682260176003716415
+      Tow_3_106: 5939627072937078563
+      Tow_3_107: -7229860997533560378
+      Tow_3_108: 4970442672157676935
+      Tow_3_109: -1617020766160288395
+      Tow_3_11: -158894829639826552
+      Tow_3_110: -3829949246695694963
+      Tow_3_111: 3056938584274082431
+      Tow_3_112: 3042056567900586190
+      Tow_3_113: 626880559205886367
+      Tow_3_114: 5717154665543607236
+      Tow_3_115: -4888627236655654985
+      Tow_3_116: 4650899380850424747
+      Tow_3_117: -2533831867902989951
+      Tow_3_118: -228864988788206139
+      Tow_3_119: 5942782926851125833
+      Tow_3_12: -7547185958188610194
+      Tow_3_120: 7205922705799417444
+      Tow_3_121: -2530130443413265344
+      Tow_3_122: -3560393398164995019
+      Tow_3_123: -4613057766849538468
+      Tow_3_124: -1607868796565616293
+      Tow_3_125: 6460731241713798316
+      Tow_3_126: 8522332690512596477
+      Tow_3_127: 2105355957378028497
+      Tow_3_128: -1967071039303070499
+      Tow_3_129: -7624052105999082436
+      Tow_3_13: 3196908118897539504
+      Tow_3_130: -2182432324346604327
+      Tow_3_131: -2085479222666810541
+      Tow_3_132: 4091450726461814012
+      Tow_3_133: 3673531452007277606
+      Tow_3_134: 90416509324270899
+      Tow_3_135: -5989875445156352410
+      Tow_3_136: 748704090757287622
+      Tow_3_137: -5922521619093659583
+      Tow_3_138: 1039449136151803662
+      Tow_3_139: 2987519997173371199
+      Tow_3_14: 7506386377648468231
+      Tow_3_140: -3902473093764596476
+      Tow_3_141: -2243956937306838974
+      Tow_3_142: -227779532032965414
+      Tow_3_143: 6995089170022742451
+      Tow_3_144: -6925556354347681950
+      Tow_3_145: -3155277231018906041
+      Tow_3_146: -6345036644988499263
+      Tow_3_147: -3895593089739626625
+      Tow_3_148: 3020322223837419195
+      Tow_3_149: 8221423515263497897
+      Tow_3_15: -5371155844914883023
+      Tow_3_150: -7054000889872952812
+      Tow_3_151: -7937698856727326855
+      Tow_3_152: -7154596364054655151
+      Tow_3_153: -8681874491061579549
+      Tow_3_154: -246230605159400727
+      Tow_3_155: -1086960962932337781
+      Tow_3_156: -4758807817494754197
+      Tow_3_157: 1382887006822527577
+      Tow_3_158: -4710208125552837532
+      Tow_3_159: -5393551116086826868
+      Tow_3_16: 149720642962310715
+      Tow_3_160: -3295164811515252097
+      Tow_3_161: -3016169526415156012
+      Tow_3_162: 718076156150979601
+      Tow_3_163: 4817908447364980467
+      Tow_3_164: -3283024391686074558
+      Tow_3_165: -4602404992889383389
+      Tow_3_166: 7637930469960880472
+      Tow_3_17: -3285359996916054017
+      Tow_3_18: -7203211344817852149
+      Tow_3_19: 3746799298144069775
+      Tow_3_2: -129463926547198214
+      Tow_3_20: 7763053535845507330
+      Tow_3_21: 5267227805676106656
+      Tow_3_22: 1894247463459988661
+      Tow_3_23: -1819064717062816565
+      Tow_3_24: -5567254803032239358
+      Tow_3_25: -7244942307120498602
+      Tow_3_26: -4525822087880924166
+      Tow_3_27: 2715014747231161354
+      Tow_3_28: -5304310319254902880
+      Tow_3_29: -4918695303861087279
+      Tow_3_3: -246841730383446787
+      Tow_3_30: 2666635867748219628
+      Tow_3_31: -6776073359552162104
+      Tow_3_32: 5697053037283655968
+      Tow_3_33: 3061631977644679770
+      Tow_3_34: 7316633365511399133
+      Tow_3_35: -7840532967337616796
+      Tow_3_36: -6829068054015947652
+      Tow_3_37: 4168129643628892376
+      Tow_3_38: -2553325756573264662
+      Tow_3_39: -447532004876477306
+      Tow_3_4: -9158883061774487805
+      Tow_3_40: 49405058777249953
+      Tow_3_41: 2235852706224174440
+      Tow_3_42: 8395463284752193642
+      Tow_3_43: -8124727750862663657
+      Tow_3_44: 1739085063553600535
+      Tow_3_45: 1919013461624047347
+      Tow_3_46: -3401647265357369793
+      Tow_3_47: 4072395880633911368
+      Tow_3_48: 4265018948463418551
+      Tow_3_49: -2571232291142156646
+      Tow_3_5: 6310187528486235144
+      Tow_3_50: -5315414038014530589
+      Tow_3_51: 569174400736131415
+      Tow_3_52: -5779607584580629275
+      Tow_3_53: 9056700164667009840
+      Tow_3_54: 771889341771901796
+      Tow_3_55: 370625838901431417
+      Tow_3_56: 1933619258159352649
+      Tow_3_57: 1165656408606886100
+      Tow_3_58: -5553787841711031021
+      Tow_3_59: -5602846031212237149
+      Tow_3_6: 2492413865595130157
+      Tow_3_60: 8968086441657559289
+      Tow_3_61: -1815543900331440563
+      Tow_3_62: 2359240400103410931
+      Tow_3_63: -6880792585499893312
+      Tow_3_64: 5066833888288255048
+      Tow_3_65: -6852615051952237815
+      Tow_3_66: -5250712277301674999
+      Tow_3_67: -7208265278963385002
+      Tow_3_68: 896213868914758216
+      Tow_3_69: -4472623867727456649
+      Tow_3_7: -6698947625648623990
+      Tow_3_70: 4579559369817009172
+      Tow_3_71: -2893096604475837812
+      Tow_3_72: 5032267977773831135
+      Tow_3_73: 5646300809090819326
+      Tow_3_74: -7941193045196773725
+      Tow_3_75: -8134681082303875539
+      Tow_3_76: 7304814385604189480
+      Tow_3_77: 6527845811056658204
+      Tow_3_78: 5296441463714805582
+      Tow_3_79: -8355596361803801682
+      Tow_3_8: -5977467581370730271
+      Tow_3_80: 3174519638420443881
+      Tow_3_81: -2649903445643638172
+      Tow_3_82: -5171277740877796732
+      Tow_3_83: 8837812198126459696
+      Tow_3_84: -2400243717651622425
+      Tow_3_85: -2867970521848464204
+      Tow_3_86: -8363703289231969961
+      Tow_3_87: -2754118638307309186
+      Tow_3_88: 636357648487432378
+      Tow_3_89: 2798175716639198779
+      Tow_3_9: 1531867791694038652
+      Tow_3_90: -389920938658938021
+      Tow_3_91: -1173296334905648147
+      Tow_3_92: -3594991557828839645
+      Tow_3_93: -8336621634786672563
+      Tow_3_94: 359137305253460125
+      Tow_3_95: 1786298080635033016
+      Tow_3_96: -1125442379595295285
+      Tow_3_97: -5498032034774967358
+      Tow_3_98: -6909474357690947214
+      Tow_3_99: -4175786652627965216
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

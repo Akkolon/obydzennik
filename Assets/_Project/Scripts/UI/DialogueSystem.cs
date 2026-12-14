@@ -46,6 +46,8 @@ namespace Obydzennik
 
         public bool IsPlaying => routine != null;
 
+        public event Action<DialogueLine> LineStarted;
+
         private void Awake() => SetVisible(false, true);
 
         public void Play(DialogueData data, Action completed) => Play(data != null ? data.lines : null, completed);
@@ -84,6 +86,7 @@ namespace Obydzennik
             foreach (var line in lines)
             {
                 var view = speakers.Find(s => s.speaker == line.speaker);
+                LineStarted?.Invoke(line);
                 ShowSpeaker(view, line.emotion);
                 if (continueMarker != null) continueMarker.SetActive(false);
                 typing = true;

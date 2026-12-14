@@ -349,6 +349,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 294811050}
     m_Modifications:
+    - target: {fileID: 243541244067851093, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
+      propertyPath: key
+      value: kufar.tab.shoes
+      objectReference: {fileID: 0}
     - target: {fileID: 714411702445657216, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -448,6 +452,10 @@ PrefabInstance:
     - target: {fileID: 1619580988887792824, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 2101592539513108356, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
+      propertyPath: key
+      value: kufar.tab.bottom
       objectReference: {fileID: 0}
     - target: {fileID: 2115836237756239997, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
       propertyPath: m_AnchorMax.x
@@ -920,6 +928,10 @@ PrefabInstance:
     - target: {fileID: 6969049880834872320, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6991189271068311934, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
+      propertyPath: key
+      value: kufar.tab.top
       objectReference: {fileID: 0}
     - target: {fileID: 7608688631665972981, guid: 00cf28bf88ccdf343bc447cca34161a2, type: 3}
       propertyPath: m_Type
@@ -1519,7 +1531,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -65, y: 1490}
+  m_AnchoredPosition: {x: 138, y: 1722}
   m_SizeDelta: {x: 350, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &427014800
@@ -1539,9 +1551,9 @@ MonoBehaviour:
   icon: {fileID: 1671641277}
   lockIcon: {fileID: 1877260284}
   numberLabel: {fileID: 1581729965}
-  lockedSprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
-  availableSprite: {fileID: -1047347308234439057, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
-  completedSprite: {fileID: -1047347308234439057, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
+  lockedSprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
+  availableSprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
+  completedSprite: {fileID: 21300000, guid: 7dc217b424597d749bc4c1569d17a2c5, type: 3}
   towBonusMark: {fileID: 0}
   rhythmBonusMark: {fileID: 0}
   selectionGlow: {fileID: 0}
@@ -1610,7 +1622,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 95b23eea8a424104a8d068ed81b74dd0, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -1792,7 +1804,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
   m_AnchoredPosition: {x: 0, y: 150}
-  m_SizeDelta: {x: -260, y: 120}
+  m_SizeDelta: {x: -260, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &515108666
 MonoBehaviour:
@@ -1941,7 +1953,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -190, y: 210}
+  m_AnchoredPosition: {x: 23, y: 210}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &580952330
@@ -2552,7 +2564,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 180, y: 776}
+  m_AnchoredPosition: {x: -130, y: 1186}
   m_SizeDelta: {x: 350, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &779563582
@@ -2572,9 +2584,9 @@ MonoBehaviour:
   icon: {fileID: 1164746894}
   lockIcon: {fileID: 1095751137}
   numberLabel: {fileID: 1608933183}
-  lockedSprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
-  availableSprite: {fileID: 7461153502816413515, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
-  completedSprite: {fileID: 496458641648274054, guid: 3d9364f72e04192479fe38f1bc038571, type: 3}
+  lockedSprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
+  availableSprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
+  completedSprite: {fileID: 21300000, guid: 3d9364f72e04192479fe38f1bc038571, type: 3}
   towBonusMark: {fileID: 0}
   rhythmBonusMark: {fileID: 0}
   selectionGlow: {fileID: 0}
@@ -2643,7 +2655,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -2969,7 +2981,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -110, y: 360}
+  m_AnchoredPosition: {x: 263, y: 640}
   m_SizeDelta: {x: 350, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &952010968
@@ -2989,9 +3001,9 @@ MonoBehaviour:
   icon: {fileID: 616301759}
   lockIcon: {fileID: 2063061678}
   numberLabel: {fileID: 753492902}
-  lockedSprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
-  availableSprite: {fileID: -3563708427093657211, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
-  completedSprite: {fileID: -1047347308234439057, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
+  lockedSprite: {fileID: 21300000, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
+  availableSprite: {fileID: 21300000, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
+  completedSprite: {fileID: 21300000, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
   towBonusMark: {fileID: 0}
   rhythmBonusMark: {fileID: 0}
   selectionGlow: {fileID: 0}
@@ -3060,7 +3072,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1047347308234439057, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -3704,7 +3716,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
   m_AnchoredPosition: {x: -300, y: -400}
-  m_SizeDelta: {x: 170, y: 220}
+  m_SizeDelta: {x: 150, y: 220}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &1317667186
 MonoBehaviour:
@@ -4925,7 +4937,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: -170, y: 3000}
+  m_AnchoredPosition: {x: 177, y: 2984}
   m_SizeDelta: {x: 350, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1633167176
@@ -4945,9 +4957,9 @@ MonoBehaviour:
   icon: {fileID: 1174576718}
   lockIcon: {fileID: 1176209605}
   numberLabel: {fileID: 630539675}
-  lockedSprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
-  availableSprite: {fileID: -3563708427093657211, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
-  completedSprite: {fileID: -1047347308234439057, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
+  lockedSprite: {fileID: 21300000, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
+  availableSprite: {fileID: 21300000, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
+  completedSprite: {fileID: 21300000, guid: 890a18730d439de44b5c94425daadbaf, type: 3}
   towBonusMark: {fileID: 0}
   rhythmBonusMark: {fileID: 0}
   selectionGlow: {fileID: 0}
@@ -5016,7 +5028,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 782c0b481ca1ac5439d2cec883df9a18, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -5435,7 +5447,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 240, y: 2300}
+  m_AnchoredPosition: {x: -103, y: 2300}
   m_SizeDelta: {x: 350, y: 350}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2072512741
@@ -5455,9 +5467,9 @@ MonoBehaviour:
   icon: {fileID: 1020008374}
   lockIcon: {fileID: 872035807}
   numberLabel: {fileID: 972873898}
-  lockedSprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
-  availableSprite: {fileID: 6393210725307440613, guid: 95b23eea8a424104a8d068ed81b74dd0, type: 3}
-  completedSprite: {fileID: -6709071360685302223, guid: 7dc217b424597d749bc4c1569d17a2c5, type: 3}
+  lockedSprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
+  availableSprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
+  completedSprite: {fileID: 21300000, guid: 3d9364f72e04192479fe38f1bc038571, type: 3}
   towBonusMark: {fileID: 0}
   rhythmBonusMark: {fileID: 0}
   selectionGlow: {fileID: 0}
@@ -5526,7 +5538,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7597444291858900640, guid: a5125ec0871a96b4bb934a3a0e500283, type: 3}
+  m_Sprite: {fileID: 21300000, guid: cf9ced15be0d0a04da1694d63b127972, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -5589,7 +5601,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 3840}
+  m_SizeDelta: {x: 0, y: 3350}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &2095315602
 MonoBehaviour:

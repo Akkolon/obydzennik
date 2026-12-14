@@ -25,6 +25,8 @@ namespace Obydzennik
 
         private Vector2 mascotRest;
         private bool restCaptured;
+        private bool mascotVisible;
+        private Tween mascotTween;
 
         protected override void OnBegin()
         {
@@ -38,6 +40,8 @@ namespace Obydzennik
             slidesGroup.gameObject.SetActive(true);
             slidesGroup.alpha = 0f;
             mascotFullGroup.alpha = 0f;
+            mascotVisible = false;
+            dialogue.LineStarted += OnLineStarted;
             skipButton.gameObject.SetActive(true);
             skipButton.onClick.AddListener(Skip);
             AudioManager.PlayMusic(music);
@@ -47,6 +51,8 @@ namespace Obydzennik
         protected override void OnEnd()
         {
             StopAllCoroutines();
+            mascotTween?.Kill();
+            dialogue.LineStarted -= OnLineStarted;
             skipButton.onClick.RemoveListener(Skip);
             skipButton.gameObject.SetActive(false);
             DOTween.Sequence()
@@ -61,28 +67,39 @@ namespace Obydzennik
         {
             var slides = new List<Sprite>(openingSlides);
             if (Level.villageGray != null) slides.Add(Level.villageGray);
-            for (var i = 0; i < slides.Count; i++)
+
+            slidesGroup.alpha = 1f;
+            foreach (var slide in slides)
             {
-                slideImage.sprite = slides[i];
-                yield return slidesGroup.DOFade(1f, fadeDuration).SetLink(gameObject).WaitForCompletion();
+                slideImage.sprite = slide;
                 yield return new WaitForSeconds(slideDuration);
-                if (i < slides.Count - 1) yield return slidesGroup.DOFade(0f, fadeDuration).SetLink(gameObject).WaitForCompletion();
             }
-
-            if (slides.Count == 0) slidesGroup.alpha = 1f;
-
-            AudioManager.PlaySfx(Sfx.MascotAppear);
-            mascotFull.anchoredPosition = mascotRest + mascotEnterOffset;
-            yield return DOTween.Sequence()
-                .SetLink(gameObject)
-                .Append(mascotFullGroup.DOFade(1f, 0.5f))
-                .Join(mascotFull.DOAnchorPos(mascotRest, 0.5f).SetEase(Ease.OutCubic))
-                .WaitForCompletion();
 
             var done = false;
             dialogue.Play(BuildLines(), () => done = true);
             yield return new WaitUntil(() => done);
             Complete(StageResult.Empty);
+        }
+
+        private void OnLineStarted(DialogueLine line)
+        {
+            var visible = line.speaker == Speaker.Mascot;
+            if (visible == mascotVisible) return;
+
+            mascotVisible = visible;
+            mascotTween?.Kill();
+
+            if (visible)
+            {
+                AudioManager.PlaySfx(Sfx.MascotAppear);
+                mascotFull.anchoredPosition = mascotRest + mascotEnterOffset;
+            }
+
+            var position = visible ? mascotRest : mascotRest + mascotEnterOffset;
+            mascotTween = DOTween.Sequence()
+                .SetLink(gameObject)
+                .Append(mascotFullGroup.DOFade(visible ? 1f : 0f, 0.5f))
+                .Join(mascotFull.DOAnchorPos(position, 0.5f).SetEase(Ease.OutCubic));
         }
 
         private List<DialogueLine> BuildLines()
@@ -92,7 +109,7 @@ namespace Obydzennik
             var fact = Level.FactFor(Context.LevelIndex);
             if (!string.IsNullOrWhiteSpace(fact))
             {
-                lines.Add(new DialogueLine { speaker = Speaker.Mascot, emotion = Emotion.Happy, key = fact });
+                lines.Add(new DialogueLine { speaker = Speaker.Narrator, emotion = Emotion.Happy, key = fact });
             }
 
             return lines;
