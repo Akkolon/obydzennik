@@ -28,6 +28,7 @@ namespace Obydzennik
         private const string LanguageKey = "settings_language";
         private const string HapticsKey = "settings_haptics";
         private const string SpoolControlKey = "settings_spool_control";
+        private const string TiltSensitivityKey = "settings_tilt_sensitivity";
         private const string VolumePrefix = "settings_volume_";
 
         public static event Action Changed;
@@ -50,6 +51,12 @@ namespace Obydzennik
             set => SetInt(SpoolControlKey, (int)value);
         }
 
+        public static float TiltSensitivity
+        {
+            get => PlayerPrefs.GetFloat(TiltSensitivityKey, 1f);
+            set => SetFloat(TiltSensitivityKey, Mathf.Clamp(value, 0.5f, 2f));
+        }
+
         public static float GetVolume(AudioChannel channel) =>
             PlayerPrefs.GetFloat(VolumePrefix + channel, channel == AudioChannel.Music ? 0.8f : 1f);
 
@@ -64,6 +71,13 @@ namespace Obydzennik
         private static void SetInt(string key, int value)
         {
             PlayerPrefs.SetInt(key, value);
+            PlayerPrefs.Save();
+            Changed?.Invoke();
+        }
+
+        private static void SetFloat(string key, float value)
+        {
+            PlayerPrefs.SetFloat(key, value);
             PlayerPrefs.Save();
             Changed?.Invoke();
         }

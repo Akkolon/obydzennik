@@ -40,25 +40,34 @@ namespace Obydzennik
         {
             CurrentState = state;
             if (numberLabel != null) numberLabel.text = (index + 1).ToString();
-            background.sprite = state switch
+
+            if (background != null)
             {
-                State.Locked => lockedSprite,
-                State.Available => availableSprite,
-                _ => completedSprite
-            };
+                var targetSprite = state switch
+                {
+                    State.Locked => lockedSprite,
+                    State.Available => availableSprite,
+                    _ => completedSprite
+                };
+                if (targetSprite != null) background.sprite = targetSprite;
+            }
 
             if (icon != null)
             {
                 icon.sprite = disasterIcon;
                 icon.enabled = disasterIcon != null && state != State.Locked;
+                icon.gameObject.SetActive(disasterIcon != null && state != State.Locked);
             }
 
-            if (lockIcon != null) lockIcon.SetActive(state == State.Locked);
+            if (lockIcon != null) lockIcon.SetActive(false); // На макете замков нет, закрытый уровень — серый домик
             if (towBonusMark != null) towBonusMark.SetActive(SaveSystem.HasTowBonus(index));
             if (rhythmBonusMark != null) rhythmBonusMark.SetActive(SaveSystem.HasRhythmBonus(index));
 
-            button.onClick.RemoveAllListeners();
-            button.onClick.AddListener(() => onClick(index));
+            if (button != null)
+            {
+                button.onClick.RemoveAllListeners();
+                button.onClick.AddListener(() => onClick(index));
+            }
             SetSelected(false);
         }
 
@@ -68,7 +77,7 @@ namespace Obydzennik
             AnimatedRoot.localScale = Vector3.one;
             if (selectionGlow != null) selectionGlow.SetActive(selected);
             if (!selected) return;
-            pulse = AnimatedRoot.DOScale(1.08f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
+            pulse = AnimatedRoot.DOScale(1.06f, 0.6f).SetLoops(-1, LoopType.Yoyo).SetEase(Ease.InOutSine).SetLink(gameObject);
         }
 
         public void ShakeLocked()

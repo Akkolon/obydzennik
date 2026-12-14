@@ -72,11 +72,12 @@ namespace Obydzennik
         {
             if (ActiveSource == Source.Keyboard) UpdateKeyboard();
 
+            var sens = GameSettings.TiltSensitivity;
             var raw = ActiveSource switch
             {
-                Source.Sensor => Mathf.DeltaAngle(neutral, ReadSensor()) * (invertSensor ? -1f : 1f),
-                Source.Keyboard => keyboardAngle,
-                _ => swipeAngle
+                Source.Sensor => Mathf.DeltaAngle(neutral, ReadSensor()) * (invertSensor ? -1f : 1f) * sens,
+                Source.Keyboard => keyboardAngle * sens,
+                _ => swipeAngle * sens
             };
 
             var target = Mathf.Clamp(raw, -maxAngle, maxAngle);

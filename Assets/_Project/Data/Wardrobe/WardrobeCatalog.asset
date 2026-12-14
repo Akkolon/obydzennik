@@ -20,6 +20,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 0
     isDefault: 1
+    offset: {x: 0, y: 0}
+    scale: {x: 1, y: 1}
   - id: hair_02
     slot: 0
     sprite: {fileID: 21300000, guid: 6f74c2dc0738e9f40b16c92c9addc5f8, type: 3}
@@ -27,6 +29,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 66}
+    scale: {x: 1, y: 1}
   - id: hair_03
     slot: 0
     sprite: {fileID: 21300000, guid: df797215b31ac024cae07b5d6a47d6ef, type: 3}
@@ -34,6 +38,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 46}
+    scale: {x: 1, y: 1}
   - id: hair_04
     slot: 0
     sprite: {fileID: 21300000, guid: 2537b20527bc0ae4ea7a4731d047dfb9, type: 3}
@@ -41,6 +47,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: -10}
+    scale: {x: 1, y: 1}
   - id: hair_05
     slot: 0
     sprite: {fileID: 21300000, guid: e7ebf5a596122de4fa51dce3bdc9fc9a, type: 3}
@@ -48,6 +56,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 0}
+    scale: {x: 1, y: 1}
   - id: hair_06
     slot: 0
     sprite: {fileID: 21300000, guid: 1e464e425f6356243b00152ad0731013, type: 3}
@@ -55,6 +65,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 46}
+    scale: {x: 1, y: 1}
   - id: hair_07
     slot: 0
     sprite: {fileID: 21300000, guid: 851cd06af60b9f64e93044367c674011, type: 3}
@@ -62,6 +74,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: -2, y: 52}
+    scale: {x: 1, y: 1}
   - id: hair_08
     slot: 0
     sprite: {fileID: 21300000, guid: 93cc919f3cd385043809d6b547c6b980, type: 3}
@@ -69,6 +83,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 52}
+    scale: {x: 1, y: 1}
   - id: top_01
     slot: 2
     sprite: {fileID: 21300000, guid: 2e01d796a1f7df545a3280f67bf0165b, type: 3}
@@ -76,6 +92,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 0
     isDefault: 1
+    offset: {x: 0, y: 0}
+    scale: {x: 1, y: 1}
   - id: top_02
     slot: 2
     sprite: {fileID: 21300000, guid: 2c8c75f52f6395b45b6d11515dea59fa, type: 3}
@@ -83,13 +101,17 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 5}
+    scale: {x: 1, y: 1}
   - id: top_03
     slot: 2
     sprite: {fileID: 21300000, guid: 2cb1aa53a5510ea47a09ba3fe125ef5d, type: 3}
     tint: {r: 1, g: 1, b: 1, a: 1}
     icon: {fileID: 0}
     price: 40
-    isDefault: 0
+    isDefault: 1
+    offset: {x: 0, y: 0}
+    scale: {x: 0.65, y: 0.73}
   - id: top_04
     slot: 2
     sprite: {fileID: 21300000, guid: aca13f390ebf118449ea1e6373869a30, type: 3}
@@ -97,20 +119,17 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: 0}
+    scale: {x: 0.755, y: 0.855}
   - id: top_05
-    slot: 2
-    sprite: {fileID: 4199940938615847203, guid: a8936ca943bda9645aa6967a307e7ae7, type: 3}
-    tint: {r: 1, g: 1, b: 1, a: 1}
-    icon: {fileID: 21300000, guid: a8936ca943bda9645aa6967a307e7ae7, type: 3}
-    price: 40
-    isDefault: 0
-  - id: top_06
     slot: 2
     sprite: {fileID: 21300000, guid: c423fa985f7699743ae522f621bc7823, type: 3}
     tint: {r: 1, g: 1, b: 1, a: 1}
     icon: {fileID: 0}
     price: 50
     isDefault: 0
+    offset: {x: 0, y: -14}
+    scale: {x: 1.05, y: 1.05}
   - id: bottom_01
     slot: 3
     sprite: {fileID: 21300000, guid: d10a1a3c415e1684cb0480377f09309d, type: 3}
@@ -118,6 +137,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 0
     isDefault: 1
+    offset: {x: -1, y: -45}
+    scale: {x: 1.1, y: 1.2}
   - id: bottom_02
     slot: 3
     sprite: {fileID: 21300000, guid: b620dafdb9cf76b4d9f48180757cf607, type: 3}
@@ -125,13 +146,17 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 1, y: -45}
+    scale: {x: 1.1, y: 1.2}
   - id: bottom_03
     slot: 3
     sprite: {fileID: 21300000, guid: 9c39a110546a6b7498103c1e7b622ca9, type: 3}
     tint: {r: 1, g: 1, b: 1, a: 1}
     icon: {fileID: 0}
     price: 40
-    isDefault: 0
+    isDefault: 1
+    offset: {x: 3, y: -45}
+    scale: {x: 0.95, y: 1.15}
   - id: bottom_04
     slot: 3
     sprite: {fileID: 21300000, guid: c9639278f6d2fe54cb9bc14c2c71f0f8, type: 3}
@@ -139,6 +164,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 40
     isDefault: 0
+    offset: {x: 0, y: -45}
+    scale: {x: 1.16, y: 1.2}
   - id: bottom_05
     slot: 3
     sprite: {fileID: 21300000, guid: 255babea505b35141b1fd26dcd4becaa, type: 3}
@@ -146,6 +173,8 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 50
     isDefault: 0
+    offset: {x: 0, y: -45}
+    scale: {x: 0.84, y: 1.1}
   - id: shoes_01
     slot: 1
     sprite: {fileID: 21300000, guid: 3c63f3ff6f05d81408c18e6d722f566e, type: 3}
@@ -153,17 +182,23 @@ MonoBehaviour:
     icon: {fileID: 0}
     price: 0
     isDefault: 1
+    offset: {x: 0, y: -186}
+    scale: {x: 0.8, y: 0.8}
   - id: shoes_02
     slot: 1
     sprite: {fileID: 21300000, guid: 6591f5a73710eca469d1c8e10f8b3a28, type: 3}
     tint: {r: 1, g: 1, b: 1, a: 1}
     icon: {fileID: 0}
     price: 50
-    isDefault: 0
+    isDefault: 1
+    offset: {x: 0, y: -195}
+    scale: {x: 0.8, y: 0.8}
   - id: shoes_03
     slot: 1
     sprite: {fileID: 21300000, guid: 7d634f1992dd6414c93a0e444489356c, type: 3}
     tint: {r: 1, g: 1, b: 1, a: 1}
     icon: {fileID: 0}
     price: 50
-    isDefault: 0
+    isDefault: 1
+    offset: {x: 0, y: -200}
+    scale: {x: 0.8, y: 0.8}
