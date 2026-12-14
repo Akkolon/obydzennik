@@ -24,7 +24,7 @@ MonoBehaviour:
   - fact.flax
   - fact.red
   hutBackground: {fileID: 21300000, guid: b2964d235cac3564eb4d3a35852db4a9, type: 3}
-  clutterLayout: {fileID: 0}
+  clutterLayout: {fileID: 6804836030253149808, guid: 496091b4ce82605468fbd91b887f5048, type: 3}
   overrideDifficulty: 0
   difficulty: 0
   spoolDuration: 20
